@@ -5,31 +5,207 @@
 <link>https://HuanMoovo.github.io/gecko/</link>
 <description>按事件热度筛选：独立来源越多越靠前（半衰期 18h）</description>
 <language>zh-cn</language>
-<lastBuildDate>Mon, 30 Nov 2026 05:28:00 +0000</lastBuildDate>
+<lastBuildDate>Tue, 01 Dec 2026 13:22:42 +0000</lastBuildDate>
 <atom:link href="https://HuanMoovo.github.io/gecko/data/feed-top.xml" rel="self" type="application/rss+xml"/>
 <item>
-<title>earthtojake/text-to-cad — Design physical products with AI</title>
-<link>https://HuanMoovo.github.io/gecko/#/event/evt_9a65825a20a4</link>
-<guid isPermaLink="false">evt_9a65825a20a4</guid>
-<pubDate>Sun, 29 Nov 2026 23:58:09 +0000</pubDate>
+<title>From Factory Floors to Farm Fields, Robots Take On the Heavy Lifting With NVIDIA Technologies</title>
+<link>https://HuanMoovo.github.io/gecko/#/event/evt_8048c6442552</link>
+<guid isPermaLink="false">evt_8048c6442552</guid>
+<pubDate>Tue, 01 Dec 2026 10:00:08 +0000</pubDate>
+<category>robotics</category>
+<description>Robots are expanding what American workers can accomplish, with advancements in physical AI — and a focus on safety engineered into every layer — helping these machines take on demanding work and offload dangerous tasks. For developers building robots, NVIDIA Halos is the only full-stack safety platform for physical AI, combining the NVIDIA IGX Thor […] — 来源：nvidia_blog · techcrunch_ai — 原文：https://blogs.nvidia.com/blog/america-safer-robots-grow-build-produce/</description>
+</item>
+<item>
+<title>America’s Industrial Expansion Accelerates With NVIDIA and Partners, Supporting Chip Production, Jobs and Local Suppliers</title>
+<link>https://HuanMoovo.github.io/gecko/#/event/evt_edb895ec3c37</link>
+<guid isPermaLink="false">evt_edb895ec3c37</guid>
+<pubDate>Tue, 01 Dec 2026 10:00:05 +0000</pubDate>
+<category>infrastructure</category>
+<description>Across the U.S., NVIDIA and its partners are expanding manufacturing capacity to meet demand for accelerated computing. In addition, NVIDIA is working with industrial software partners to help reinvent American manufacturing — from how engineers design products and factories to how workers improve production, quality and safety. These investments are creating jobs across skilled trades, […] — 来源：nvidia_blog · verge_ai — 原文：https://blogs.nvidia.com/blog/america-industrial-expansion-chip-production-jobs-local-suppliers/</description>
+</item>
+<item>
+<title>NVIDIA GeoNeMo Helps Developers Build Agents to Speed Geospatial Intelligence from Earth to Orbit</title>
+<link>https://HuanMoovo.github.io/gecko/#/event/evt_d1e5c84e59e9</link>
+<guid isPermaLink="false">evt_d1e5c84e59e9</guid>
+<pubDate>Tue, 01 Dec 2026 10:00:47 +0000</pubDate>
+<category>agents</category>
+<description>Satellite data helps communities detect wildfires, monitor crops and respond to disasters, but turning observations into actionable insights can take hours or days, delaying response and potentially putting lives at risk. NVIDIA GeoNeMo is a new open toolkit that helps developers build geospatial foundation models and agents to speed satellite data analysis across ground and […] — 来源：nvidia_blog — 原文：https://blogs.nvidia.com/blog/geonemo-open-toolkit/</description>
+</item>
+<item>
+<title>mistralai/Mistral-Multimodal-Embed-1B</title>
+<link>https://HuanMoovo.github.io/gecko/#/event/evt_b966e1ab603c</link>
+<guid isPermaLink="false">evt_b966e1ab603c</guid>
+<pubDate>Tue, 01 Dec 2026 09:39:22 +0000</pubDate>
+<category>foundation_models</category>
+<description>Hugging Face 模型 · feature-extraction · 下载 932 · 收藏 165 — 来源：huggingface · mit_tr_ai — 原文：https://huggingface.co/mistralai/Mistral-Multimodal-Embed-1B</description>
+</item>
+<item>
+<title>Anthropic’s bombshell cryptography breakthrough is kind of fine, actually</title>
+<link>https://HuanMoovo.github.io/gecko/#/event/evt_f85e2047fdfb</link>
+<guid isPermaLink="false">evt_f85e2047fdfb</guid>
+<pubDate>Tue, 01 Dec 2026 10:25:16 +0000</pubDate>
+<category>research</category>
+<description>Anthropic has published new breakthroughs in a form of cryptography that has potential implications for algorithms designed to secure data against attacks run on quantum computers. The news, which comes after days of speculation among AI and security researchers about a “bombshell” breakthrough in encryption, will come as something of a relief to those who… — 来源：hackernews · mit_tr_ai · verge_ai · hn_frontpage — 原文：https://www.technologyreview.com/2026/12/01/1150237/anthropics-bombshell-cryptography-breakthrough-is-kind-of-fine-actually/</description>
+</item>
+<item>
+<title>How agents are reshaping software engineering</title>
+<link>https://HuanMoovo.github.io/gecko/#/event/evt_5f305d13d7da</link>
+<guid isPermaLink="false">evt_5f305d13d7da</guid>
+<pubDate>Tue, 01 Dec 2026 08:57:09 +0000</pubDate>
+<category>agents</category>
+<description>Google Antigravity lead Varun Mohan shares how autonomous agents and Gemini 4 are reshaping everyday software engineering. — 来源：hackernews · qbitai · google_ai_blog — 原文：https://blog.google/innovation-and-ai/technology/developers-tools/google-antigravity-varun-mohan/</description>
+</item>
+<item>
+<title>Forgotten, or just hidden? Stress testing how AI models unlearn</title>
+<link>https://HuanMoovo.github.io/gecko/#/event/evt_c4edadac23ce</link>
+<guid isPermaLink="false">evt_c4edadac23ce</guid>
+<pubDate>Mon, 30 Nov 2026 20:32:52 +0000</pubDate>
+<category>research</category>
+<description>When AI “forgets,” is the information really gone? Standard tests can suggest an AI model has successfully forgotten specific information. A controlled Microsoft Research study found a different picture when researchers changed the questions and used strategic prompts. The findings point to a gap between looking like information is forgotten and making it resistant to recovery. The post Forgotten, or just hidden? Stress testing how AI models unlearn appeared first on Microsoft Research . — 来源：microsoft_research · verge_ai — 原文：https://www.microsoft.com/en-us/research/blog/forgotten-or-just-hidden-stress-testing-how-ai-models-unlearn/</description>
+</item>
+<item>
+<title>poseljacob/Inkling-2-Mini-tweet-v5</title>
+<link>https://HuanMoovo.github.io/gecko/#/event/evt_6a82a1a92880</link>
+<guid isPermaLink="false">evt_6a82a1a92880</guid>
+<pubDate>Tue, 01 Dec 2026 09:48:07 +0000</pubDate>
 <category>open_source</category>
-<description>Design physical products with AI · topics: agents, ai-agents, cad, mechanical-engineering, robotics, step · ⭐ 27,536 · Python — 来源：hackernews · techcrunch_ai · qbitai · github · verge_ai · arxiv — 原文：https://github.com/earthtojake/text-to-cad</description>
+<description>Hugging Face 模型 · model · 下载 0 · 收藏 123 — 来源：huggingface — 原文：https://huggingface.co/poseljacob/Inkling-2-Mini-tweet-v5</description>
 </item>
 <item>
-<title>Claude may be putting a negative weight on solutions that are too correct</title>
-<link>https://HuanMoovo.github.io/gecko/#/event/evt_68cfb35a007a</link>
-<guid isPermaLink="false">evt_68cfb35a007a</guid>
-<pubDate>Sun, 29 Nov 2026 20:39:57 +0000</pubDate>
-<category>foundation_models</category>
-<description>来源：simonwillison · qbitai · hackernews — 原文：https://twitter.com/PatrickToulme/status/2126897383137071544</description>
+<title>Securing the enterprise with AI detection and response</title>
+<link>https://HuanMoovo.github.io/gecko/#/event/evt_37528cf87bf2</link>
+<guid isPermaLink="false">evt_37528cf87bf2</guid>
+<pubDate>Tue, 01 Dec 2026 13:00:00 +0000</pubDate>
+<category>agents</category>
+<description>A sales manager asks an AI agent to prepare a customer briefing. It searches internal files, the customer relationship management (CRM) system, and email threads, then invokes productivity tools and summarizes the results. The results look credible, but no one can explain which files, identities, applications, or permissions the agent used, or whether it crossed… — 来源：mit_tr_ai · hn_frontpage — 原文：https://www.technologyreview.com/2026/12/01/1149847/securing-the-enterprise-with-ai-detection-and-response/</description>
 </item>
 <item>
-<title>GPT Sol 6.2 feels Nerfed</title>
-<link>https://HuanMoovo.github.io/gecko/#/event/evt_ec442b764e04</link>
-<guid isPermaLink="false">evt_ec442b764e04</guid>
-<pubDate>Sun, 29 Nov 2026 19:41:23 +0000</pubDate>
+<title>We're rolling out a new model training control for Search Services History.</title>
+<link>https://HuanMoovo.github.io/gecko/#/event/evt_edc6d3799d60</link>
+<guid isPermaLink="false">evt_edc6d3799d60</guid>
+<pubDate>Mon, 30 Nov 2026 16:44:41 +0000</pubDate>
+<category>infrastructure</category>
+<description>Manage your Google data with a new setting that lets you opt out of AI training while keeping your Search, Maps, and Shopping history. Update yours. — 来源：google_ai_blog · techcrunch_ai — 原文：https://blog.google/products-and-platforms/products/search/search-services-history-controls/</description>
+</item>
+<item>
+<title>密码学突发大地震！Claude内部模型连发4篇论文，385个定理全部通过Lean验证</title>
+<link>https://HuanMoovo.github.io/gecko/#/event/evt_66e0b9c90302</link>
+<guid isPermaLink="false">evt_66e0b9c90302</guid>
+<pubDate>Tue, 01 Dec 2026 04:01:15 +0000</pubDate>
 <category>foundation_models</category>
-<description>来源：openai_blog · qbitai · arxiv · latent_space · hackernews · github — 原文：https://taoofmac.com/space/notes/2026/11/29/1133</description>
+<description>直接瞄准“后量子密码”，并非传闻中的RSA/ECC问题 — 来源：hackernews · qbitai · simonwillison — 原文：https://www.qbitai.com/2026/12/514115.html</description>
+</item>
+<item>
+<title>People must remain in control of the future</title>
+<link>https://HuanMoovo.github.io/gecko/#/event/evt_42e75c4eeacc</link>
+<guid isPermaLink="false">evt_42e75c4eeacc</guid>
+<pubDate>Mon, 30 Nov 2026 20:09:28 +0000</pubDate>
+<category>safety</category>
+<description>OpenAI proposes a starting point for shared AI safety standards to help ensure people remain in control as AI becomes more capable. — 来源：openai_blog · techcrunch_ai · hn_frontpage — 原文：https://openai.com/index/people-must-remain-in-control-of-the-future</description>
+</item>
+<item>
+<title>State of Open Source on Hugging Face: Fall 2026</title>
+<link>https://HuanMoovo.github.io/gecko/#/event/evt_e093bb0035b6</link>
+<guid isPermaLink="false">evt_e093bb0035b6</guid>
+<pubDate>Mon, 30 Nov 2026 22:15:02 +0000</pubDate>
+<category>open_source</category>
+<description>来源：hf_blog — 原文：https://huggingface.co/blog/huggingface/state-of-os-hf-fall-2026</description>
+</item>
+<item>
+<title>DiffNeuSim: A Differentiable Neuromechanical Simulator for Full-Body Musculoskeletal Motion</title>
+<link>https://HuanMoovo.github.io/gecko/#/event/evt_a42f8f9ae299</link>
+<guid isPermaLink="false">evt_a42f8f9ae299</guid>
+<pubDate>Tue, 01 Dec 2026 00:22:06 +0000</pubDate>
+<category>research</category>
+<description>Neuromechanical simulation can advance research in human biomechanics and motor control, but detailed models remain computationally expensive. We present DiffNeuSim, a GPU-accelerated differentiable simulator of full-body musculoskeletal dynamics with 356 Hill-type muscles, elastic tendons, skeletal dynamics and ground contact. Across 4,096 parallel worlds, one RTX 4090 runs simulations at approximately 8,800 times real time in aggregate, or 3,800 times with gradients. We used a common gradient-based policy learning algorithm and neural network architecture across all muscle-driven tasks. Imit — 来源：arxiv · hackernews — 原文：https://arxiv.org/abs/2611.41579v1</description>
+</item>
+<item>
+<title>Amazon launches AI office apps to challenge Microsoft and Google</title>
+<link>https://HuanMoovo.github.io/gecko/#/event/evt_f433b8597cc3</link>
+<guid isPermaLink="false">evt_f433b8597cc3</guid>
+<pubDate>Mon, 30 Nov 2026 13:47:50 +0000</pubDate>
+<category>industry</category>
+<description>Amazon has introduced a new suite of office apps for documents, spreadsheets, and slideshows in its latest effort to challenge Microsoft 365 and Google Workspace. The Quick Docs, Quick Sheets, and Quick Slides tools announced by Amazon Web Services (AWS) on Monday are specifically designed to support people and agents working together in the cloud, […] — 来源：hackernews · verge_ai · techcrunch_ai — 原文：https://www.theverge.com/tech/1046293/amazon-aws-quick-workspace-apps-docs-sheets-slides</description>
+</item>
+<item>
+<title>Sampler Replay: Train The Sampler Not The Trainer in Reinforcement Learning with Verifiable Rewards</title>
+<link>https://HuanMoovo.github.io/gecko/#/event/evt_c7313b0268e1</link>
+<guid isPermaLink="false">evt_c7313b0268e1</guid>
+<pubDate>Mon, 30 Nov 2026 18:55:21 +0000</pubDate>
+<category>research</category>
+<description>Train-inference mismatch is a well-known problem that degrades reinforcement learning with verifiable rewards (RLVR) performance. This problem is currently framed as training the trainer with samples coming from an imperfect version of itself: a sampler optimized to meet some efficiency criteria. Therefore, current RLVR algorithms are designed to account for the discrepancy in the trainer's gradient due to the sampler's off-policy rollouts. In this paper, we reframe the problem: we argue that RLVR should strive to \emph{train the sampler}, since it is the sampler's performance at test time tha — 来源：arxiv — 原文：https://arxiv.org/abs/2611.41862v1</description>
+</item>
+<item>
+<title>Can Small Language Models Be Fine-Tuned to Reliably Reason about Cardinal Directions?</title>
+<link>https://HuanMoovo.github.io/gecko/#/event/evt_b35ce5f99dbb</link>
+<guid isPermaLink="false">evt_b35ce5f99dbb</guid>
+<pubDate>Mon, 30 Nov 2026 18:24:02 +0000</pubDate>
+<category>research</category>
+<description>Cohn and Blackwell (2024, 2025) found that small language models achieve substantially lower accuracy than large language models on cardinal direction reasoning tasks. This capability gap poses a substantial barrier to deploying spatially-aware autonomous agents on resource-constrained edge devices (e.g., real-time embodied robotics and local navigation agents). In this paper, we investigate whether small language models can be fine-tuned to reliably perform cardinal direction reasoning. Through a controlled, 11-part diagnostic ablation study on the benchmark of Cohn and Blackwell (2024) (here — 来源：arxiv — 原文：https://arxiv.org/abs/2611.41807v1</description>
+</item>
+<item>
+<title>WorldOlympiad 2.0: Evaluating Embodied World Models with a Self-Evolving Agent Harness and Continuous Action Evaluation</title>
+<link>https://HuanMoovo.github.io/gecko/#/event/evt_06cbf7463175</link>
+<guid isPermaLink="false">evt_06cbf7463175</guid>
+<pubDate>Mon, 30 Nov 2026 17:59:09 +0000</pubDate>
+<category>research</category>
+<description>Evaluating embodied world models requires assessing physical plausibility, 3D geometry, and instruction-aligned behavior across diverse simulators, embodiments, and rollout modes. Existing benchmarks rely on fixed task sets or passive-video judges, which cannot generate new physics-verified tasks or reliably adapt them across incompatible model interfaces--where subtle setup or conversion errors can bias evaluation scores. Meanwhile, prior motion metrics discretize rollouts: action-chunk metrics require explicit action heads and matched control rates, whereas frame judges and 2D tracks cannot  — 来源：arxiv — 原文：https://arxiv.org/abs/2611.41757v1</description>
+</item>
+<item>
+<title>FrontierCowork: Benchmarking LLM Agents at the Frontier of Real-World Professional Work</title>
+<link>https://HuanMoovo.github.io/gecko/#/event/evt_95a3d283c043</link>
+<guid isPermaLink="false">evt_95a3d283c043</guid>
+<pubDate>Mon, 30 Nov 2026 17:46:11 +0000</pubDate>
+<category>research</category>
+<description>LLM agents are increasingly asked to carry out professional work rather than answer questions about it. Real assignments often require agents to continue existing work under evolving requirements and coordinate information across heterogeneous resources. Existing benchmarks capture these demands only partially, leaving the limitations of current agents insufficiently understood. We characterize six cowork challenges along temporal and spatial axes: work continuation, long-horizon execution, dynamic adaptation, requirement discovery, cross-resource dependency, and multimodal grounding. We prese — 来源：arxiv — 原文：https://arxiv.org/abs/2611.41685v1</description>
+</item>
+<item>
+<title>Dark-Zero: Learning to Illuminate via Evolving Degradations for Zero-Shot Low-Light Enhancement</title>
+<link>https://HuanMoovo.github.io/gecko/#/event/evt_e50df69e58e6</link>
+<guid isPermaLink="false">evt_e50df69e58e6</guid>
+<pubDate>Mon, 30 Nov 2026 17:40:11 +0000</pubDate>
+<category>research</category>
+<description>Low-light image enhancement aims to improve visibility and perceptual quality in dark scenes. To avoid collecting low-light training data, normal-light-only training relies on transferable synthetic supervision for real low-light enhancement. However, existing approaches synthesize image pairs from fixed degradation distributions throughout training, failing to adapt as the restoration model improves. We therefore propose Dark-Zero, a Challenger-Solver framework that dynamically adapts synthetic supervision according to the Solver's measured learning progress. Specifically, the Challenger netw — 来源：arxiv — 原文：https://arxiv.org/abs/2611.41583v1</description>
+</item>
+<item>
+<title>Dynamics-Claw: Harnessing Streaming Video in the Physical 4D World</title>
+<link>https://HuanMoovo.github.io/gecko/#/event/evt_1c54d4159ea1</link>
+<guid isPermaLink="false">evt_1c54d4159ea1</guid>
+<pubDate>Mon, 30 Nov 2026 17:31:44 +0000</pubDate>
+<category>research</category>
+<description>Understanding a physical scene from streaming egocentric video requires following how objects are handled, moved, and related to one another while the observer moves, often after the relevant objects have left view. Past observations may remain accurate records yet no longer describe the scene at the moment a question is asked. We introduce Dynamics-Claw, an agentic framework for streaming video understanding in the physical 4D world. Its core is an event-and-object-aware 4D state graph, in which persistent object identities link time-scoped spatial states, interaction events, and supporting e — 来源：arxiv — 原文：https://arxiv.org/abs/2611.41695v1</description>
+</item>
+<item>
+<title>HumanDec: Are System One Decision Models Better Predictors of Human Visual Choices?</title>
+<link>https://HuanMoovo.github.io/gecko/#/event/evt_10755e3cfd2f</link>
+<guid isPermaLink="false">evt_10755e3cfd2f</guid>
+<pubDate>Mon, 30 Nov 2026 17:20:21 +0000</pubDate>
+<category>research</category>
+<description>Adapting pretrained visual models to human behavior requires choosing an initialization and supervision that capture systematic errors. We ask whether System One decision models offer a transferable advantage over their base counterparts. Using two matched model pairs, we assess (1) starting performance, (2) the effect of human-choice training and (3) transfer from model-vs-human to ImageNet16H. With source-validation temperature calibration, decision checkpoints start ahead in human-choice negative log-likelihood (NLL) in six external settings. Human-choice adaptation reduces or reverses this — 来源：arxiv — 原文：https://arxiv.org/abs/2611.41675v1</description>
+</item>
+<item>
+<title>What Makes Decoder-Based Sentence Embeddings Strong? Rethinking Encoder and Decoder Architectures for Sentence Embeddings</title>
+<link>https://HuanMoovo.github.io/gecko/#/event/evt_9dd48880a1ad</link>
+<guid isPermaLink="false">evt_9dd48880a1ad</guid>
+<pubDate>Mon, 30 Nov 2026 16:28:12 +0000</pubDate>
+<category>research</category>
+<description>It is known that adapting large pre-trained decoder models for sentence embeddings achieves strong performance. However, it remains unclear whether this advantage comes from the decoder itself or from substantially larger pre-training. In this study, we systematically align encoder and decoder pairs with identical parameter counts, tokenizers, training data, and training procedures, and evaluate them in Japanese and English at 0.5B and 1B parameters. Under these controlled settings, the randomly initialized encoder consistently outperforms the randomly initialized decoder on average across all — 来源：arxiv — 原文：https://arxiv.org/abs/2611.41554v1</description>
+</item>
+<item>
+<title>New AI-driven chemistry discovery points the way to ‘alien science’</title>
+<link>https://HuanMoovo.github.io/gecko/#/event/evt_bb93a523288f</link>
+<guid isPermaLink="false">evt_bb93a523288f</guid>
+<pubDate>Mon, 30 Nov 2026 18:51:36 +0000</pubDate>
+<category>science</category>
+<description>Google and Molecule.one used AI to discover a commercially relevant chemical reaction, showing the potential for automated laboratories to upend everything from drug discovery to materials science. — 来源：techcrunch_ai · latent_space — 原文：https://techcrunch.com/2026/11/30/new-ai-driven-chemistry-discovery-points-the-way-to-alien-science/</description>
+</item>
+<item>
+<title>Netomi unlocks the agentic web for the enterprise</title>
+<link>https://HuanMoovo.github.io/gecko/#/event/evt_f297ee04fbdf</link>
+<guid isPermaLink="false">evt_f297ee04fbdf</guid>
+<pubDate>Mon, 30 Nov 2026 08:00:00 +0000</pubDate>
+<category>agents</category>
+<description>Netomi’s Agentic Digital Experience Studio uses OpenAI’s frontier intelligence to shape a brand’s digital world as each customer explores it. — 来源：github · openai_blog — 原文：https://openai.com/business/customer-stories/netomi-2026</description>
 </item>
 </channel>
 </rss>

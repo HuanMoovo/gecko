@@ -5,8 +5,24 @@
 <link>https://HuanMoovo.github.io/gecko/</link>
 <description>AI 前沿情报聚合 · 事件追踪 · 趋势雷达 · 每日智能报告（中/英/日）</description>
 <language>zh-cn</language>
-<lastBuildDate>Sat, 05 Dec 2026 16:43:28 +0000</lastBuildDate>
+<lastBuildDate>Sun, 06 Dec 2026 01:23:01 +0000</lastBuildDate>
 <atom:link href="https://HuanMoovo.github.io/gecko/data/feed.xml" rel="self" type="application/rss+xml"/>
+<item>
+<title>OpenAI and Anthropic found ‘weaknesses’ in internet cryptography</title>
+<link>https://HuanMoovo.github.io/gecko/#/event/evt_61444d911f5b</link>
+<guid isPermaLink="false">evt_61444d911f5b</guid>
+<pubDate>Sat, 05 Dec 2026 20:22:40 +0000</pubDate>
+<category>open_source</category>
+<description>OpenAI and Anthropic released a joint statement saying they had separately identified weaknesses in the cryptography that underlies internet security. These flaws are baked into the mathematics of our current cryptographic systems. The companies say they immediately disclosed these weaknesses to the US government and acknowledged that they were the "frontier SI companies" referred to […] — 来源：hackernews · latent_space · verge_ai · techcrunch_ai — 原文：https://www.theverge.com/ai-artificial-intelligence/1050928/openai-anthropic-weaknesses-internet-cryptography</description>
+</item>
+<item>
+<title>AICon 北京 2026 开幕在即｜当 AI 开始承担工作，13 大专题、58 场演讲回答 Agent 落地生产的真问题</title>
+<link>https://HuanMoovo.github.io/gecko/#/event/evt_37528cf87bf2</link>
+<guid isPermaLink="false">evt_37528cf87bf2</guid>
+<pubDate>Sun, 06 Dec 2026 00:06:28 +0000</pubDate>
+<category>agents</category>
+<description>AICon 北京 2026 ：一张 Agent 进入企业生产系统的完整工程地图 — 来源：mit_tr_ai · hn_frontpage · qbitai · hackernews · github · techcrunch_ai — 原文：https://www.qbitai.com/2026/12/514926.html</description>
+</item>
 <item>
 <title>Fears over OpenAI missing revenue targets prompt tech sell-off</title>
 <link>https://HuanMoovo.github.io/gecko/#/event/evt_42e75c4eeacc</link>
@@ -14,14 +30,6 @@
 <pubDate>Sat, 05 Dec 2026 09:05:18 +0000</pubDate>
 <category>industry</category>
 <description>来源：openai_blog · techcrunch_ai · hn_frontpage · verge_ai · hackernews · qbitai — 原文：https://www.theguardian.com/technology/2026/dec/04/openai-missing-revenue-targets-tech-sell-off</description>
-</item>
-<item>
-<title>AICon 北京 2026 开幕在即｜当 AI 开始承担工作，13 大专题、58 场演讲回答 Agent 落地生产的真问题</title>
-<link>https://HuanMoovo.github.io/gecko/#/event/evt_37528cf87bf2</link>
-<guid isPermaLink="false">evt_37528cf87bf2</guid>
-<pubDate>Sat, 05 Dec 2026 09:13:19 +0000</pubDate>
-<category>agents</category>
-<description>AICon 北京 2026 ：一张 Agent 进入企业生产系统的完整工程地图 — 来源：mit_tr_ai · hn_frontpage · qbitai · hackernews · github · techcrunch_ai — 原文：https://www.qbitai.com/2026/12/514926.html</description>
 </item>
 <item>
 <title>[Dataset] nvidia/USDCraft-Daily-10K</title>
@@ -32,12 +40,44 @@
 <description>Hugging Face 数据集 · 下载 217 · 收藏 13 — 来源：nvidia_blog · techcrunch_ai · huggingface · verge_ai · hackernews · qbitai — 原文：https://huggingface.co/datasets/nvidia/USDCraft-Daily-10K</description>
 </item>
 <item>
+<title>Google sent me to collections: GCP's 20-min AI alert fired 10h late ($76K bill)</title>
+<link>https://HuanMoovo.github.io/gecko/#/event/evt_bb93a523288f</link>
+<guid isPermaLink="false">evt_bb93a523288f</guid>
+<pubDate>Sat, 05 Dec 2026 22:28:08 +0000</pubDate>
+<category>industry</category>
+<description>来源：techcrunch_ai · latent_space · huggingface · deepmind_blog · verge_ai · google_ai_blog — 原文：https://www.reddit.com/r/googlecloud/comments/1yazk1p/google_sent_me_to_collections_20min_vertex_ai/</description>
+</item>
+<item>
 <title>jesdga/Qwen4-35B-A3B-Basalt</title>
 <link>https://HuanMoovo.github.io/gecko/#/event/evt_7e8ec09429d0</link>
 <guid isPermaLink="false">evt_7e8ec09429d0</guid>
-<pubDate>Sat, 05 Dec 2026 08:10:03 +0000</pubDate>
+<pubDate>Sat, 05 Dec 2026 12:47:14 +0000</pubDate>
 <category>open_source</category>
 <description>Hugging Face 模型 · model · 下载 324,936 · 收藏 131 — 来源：huggingface · hackernews — 原文：https://huggingface.co/jesdga/Qwen4-35B-A3B-Basalt</description>
+</item>
+<item>
+<title>Quoting Joint statement from OpenAI and Anthropic</title>
+<link>https://HuanMoovo.github.io/gecko/#/event/evt_97eeb16efc6f</link>
+<guid isPermaLink="false">evt_97eeb16efc6f</guid>
+<pubDate>Sat, 05 Dec 2026 18:13:53 +0000</pubDate>
+<category>research</category>
+<description>In recent months, while testing unreleased models, researchers at OpenAI and Anthropic separately found weaknesses in some of the cryptography that protects the internet. The weaknesses are in the underlying mathematics and have always existed. These findings do not affect NIST’s post-quantum standards and they aren’t an immediate threat to the public. [...] We strongly support the government’s call⁠ to speed up the move to post-quantum cryptography—the new standards rely on different math principles that do not share the same weaknesses. These weaknesses are also unrelated to Anthropic’s rece — 来源：openai_blog · verge_ai · simonwillison · latent_space · hackernews — 原文：https://simonwillison.net/2026/Dec/5/joint-statement-from-openai-and-anthropic/</description>
+</item>
+<item>
+<title>Jensen Huang does not recall</title>
+<link>https://HuanMoovo.github.io/gecko/#/event/evt_c3c4b3b0cd85</link>
+<guid isPermaLink="false">evt_c3c4b3b0cd85</guid>
+<pubDate>Sat, 05 Dec 2026 16:45:11 +0000</pubDate>
+<category>industry</category>
+<description>Nvidia CEO Jensen Huang said, “I do not recall” 138 times and “I don’t know” 122 times during his closed door congressional testimony. — 来源：techcrunch_ai · verge_ai — 原文：https://techcrunch.com/2026/12/05/jensen-huang-does-not-recall/</description>
+</item>
+<item>
+<title>Brooklyn art space faces backlash after hosting Palantir holiday party</title>
+<link>https://HuanMoovo.github.io/gecko/#/event/evt_a4b9dcbbca5b</link>
+<guid isPermaLink="false">evt_a4b9dcbbca5b</guid>
+<pubDate>Sat, 05 Dec 2026 22:46:47 +0000</pubDate>
+<category>industry</category>
+<description>Pioneer Works, a non-profit arts venue in Red Hook, Brooklyn, is facing intense backlash and has been forced to apologize after hosting Palantir's holiday party. Dozens of artists, including residents like DJ Haram, have spoken out against Pioneer Works. And it was forced to cancel its Press Play literary arts festival, and a security guard […] — 来源：verge_ai — 原文：https://www.theverge.com/ai-artificial-intelligence/1050956/brooklyn-art-space-faces-backlash-after-hosting-palantir-holiday-party</description>
 </item>
 <item>
 <title>Claude预训练loss曲线公开！烧掉的算力远低预期</title>
@@ -48,6 +88,14 @@
 <description>Anthropic公开历代Claude训练底牌 — 来源：hackernews · qbitai — 原文：https://www.qbitai.com/2026/12/515539.html</description>
 </item>
 <item>
+<title>Qwen 4 having the literal word "Taiwan" be replaced by China and refusing</title>
+<link>https://HuanMoovo.github.io/gecko/#/event/evt_dbb2285f26a4</link>
+<guid isPermaLink="false">evt_dbb2285f26a4</guid>
+<pubDate>Sun, 06 Dec 2026 00:23:34 +0000</pubDate>
+<category>industry</category>
+<description>来源：hf_blog · hackernews — 原文：https://old.reddit.com/r/LocalLLM/comments/1ydsck5/qwen_4_having_the_literal_word_taiwan_be_replaced/</description>
+</item>
+<item>
 <title>Blackfrost-AI/Cyber-Frost-35B</title>
 <link>https://HuanMoovo.github.io/gecko/#/event/evt_367b3b72e6b8</link>
 <guid isPermaLink="false">evt_367b3b72e6b8</guid>
@@ -56,12 +104,28 @@
 <description>Hugging Face 模型 · image-text-to-text · 下载 279 · 收藏 69 — 来源：huggingface — 原文：https://huggingface.co/Blackfrost-AI/Cyber-Frost-35B</description>
 </item>
 <item>
-<title>Google sent me to collections: GCP's 20-min AI alert fired 10h late ($76K bill)</title>
-<link>https://HuanMoovo.github.io/gecko/#/event/evt_bb93a523288f</link>
-<guid isPermaLink="false">evt_bb93a523288f</guid>
-<pubDate>Fri, 04 Dec 2026 13:35:38 +0000</pubDate>
+<title>YouTube says it’s cutting off ‘fully AI’ tracks from subscription payouts</title>
+<link>https://HuanMoovo.github.io/gecko/#/event/evt_7a276583ac01</link>
+<guid isPermaLink="false">evt_7a276583ac01</guid>
+<pubDate>Sat, 05 Dec 2026 18:51:03 +0000</pubDate>
 <category>industry</category>
-<description>来源：techcrunch_ai · latent_space · huggingface · deepmind_blog · verge_ai · google_ai_blog — 原文：https://www.reddit.com/r/googlecloud/comments/1yazk1p/google_sent_me_to_collections_20min_vertex_ai/</description>
+<description>YouTube stopped short of removing or fully demonetizing AI-generated music. — 来源：techcrunch_ai — 原文：https://techcrunch.com/2026/12/05/youtube-says-its-cutting-off-fully-ai-tracks-from-subscription-payouts/</description>
+</item>
+<item>
+<title>Datasette Agent - an AI assistant for analyzing data in SQLite (Datasette Advent Day 4)</title>
+<link>https://HuanMoovo.github.io/gecko/#/event/evt_73b612cbfa03</link>
+<guid isPermaLink="false">evt_73b612cbfa03</guid>
+<pubDate>Sat, 05 Dec 2026 23:57:34 +0000</pubDate>
+<category>agents</category>
+<description>Datasette Agent - an AI assistant for analyzing data in SQLite (Datasette Advent Day 4) A video introduction to Datasette Agent , the AI assistant for Datasette that can help analyze and explore data held in a SQLite database. This demo also shows Datasette Agent's integration with Datasette Charts , including asking the agent to add annotations to a chart to explain a gap in the visualized data. I recorded the video using the agent.datasette.io preview instance, which you can sign in to with GitHub (authentication is there purely to discourage abuse) to try out Datasette Agent yourself. I've  — 来源：arxiv · simonwillison — 原文：https://simonwillison.net/2026/Dec/5/datasette-agent/</description>
+</item>
+<item>
+<title>Show HN: D20 Bench – Code-Graded Benchmark for LLMs as 5E Game Masters</title>
+<link>https://HuanMoovo.github.io/gecko/#/event/evt_48dd30619115</link>
+<guid isPermaLink="false">evt_48dd30619115</guid>
+<pubDate>Sat, 05 Dec 2026 21:38:56 +0000</pubDate>
+<category>foundation_models</category>
+<description>来源：qbitai · arxiv · hackernews — 原文：https://d20bench.com</description>
 </item>
 <item>
 <title>How to train your robot, with Odyssey CEO Oliver Cameron</title>
@@ -80,6 +144,14 @@
 <description>Eligible California state and local agencies can get ChatGPT Enterprise with no monthly platform fee per user and 50% off usage. Learn how to request a quote. — 来源：github · openai_blog · hackernews — 原文：https://openai.com/index/expanding-ai-access-california-government</description>
 </item>
 <item>
+<title>Sieve-df: a Rust fuzzer for LLM structured-output engines (llguidance, outlines)</title>
+<link>https://HuanMoovo.github.io/gecko/#/event/evt_ca2bb34df5fa</link>
+<guid isPermaLink="false">evt_ca2bb34df5fa</guid>
+<pubDate>Sat, 05 Dec 2026 18:11:18 +0000</pubDate>
+<category>foundation_models</category>
+<description>来源：arxiv · hackernews — 原文：https://github.com/Flotrpy/sieve-df</description>
+</item>
+<item>
 <title>Monitor AWS Quick and Kiro usage and adoption across your organization</title>
 <link>https://HuanMoovo.github.io/gecko/#/event/evt_75b8ecfe3cd0</link>
 <guid isPermaLink="false">evt_75b8ecfe3cd0</guid>
@@ -96,20 +168,20 @@
 <description>来源：hf_blog — 原文：https://huggingface.co/blog/MultiverseComputingCAI/ash-a-compact-robot-model</description>
 </item>
 <item>
-<title>Nepotism at Anthropic</title>
-<link>https://HuanMoovo.github.io/gecko/#/event/evt_f85e2047fdfb</link>
-<guid isPermaLink="false">evt_f85e2047fdfb</guid>
-<pubDate>Sat, 05 Dec 2026 15:16:06 +0000</pubDate>
-<category>industry</category>
-<description>来源：hackernews · mit_tr_ai · verge_ai · hn_frontpage · latent_space — 原文：https://www.reddit.com/r/Anthropic/comments/1y10bxa/nepotism_at_anthropic/</description>
-</item>
-<item>
 <title>DeepSeek爆改成循环Transformer！4张GPU就能循环8轮</title>
 <link>https://HuanMoovo.github.io/gecko/#/event/evt_08436aa556e3</link>
 <guid isPermaLink="false">evt_08436aa556e3</guid>
 <pubDate>Sat, 05 Dec 2026 09:22:59 +0000</pubDate>
 <category>infrastructure</category>
 <description>循环放进编码器，真的更有用吗？ — 来源：qbitai — 原文：https://www.qbitai.com/2026/12/515552.html</description>
+</item>
+<item>
+<title>datasette-llm 0.2a0</title>
+<link>https://HuanMoovo.github.io/gecko/#/event/evt_a388511cbc44</link>
+<guid isPermaLink="false">evt_a388511cbc44</guid>
+<pubDate>Sat, 05 Dec 2026 23:12:52 +0000</pubDate>
+<category>foundation_models</category>
+<description>Release: datasette-llm 0.2a0 Installing Datasette Agent always pulls in the datasette-llm dependency, which itself pulls in LLM . datasette-llm now adds a datasette llm sub-command to Datasette which makes all of the standard LLM commands available. This means that you can configure an API key like this: datasette llm keys set openai # Paste key here Previously you needed to use LLM directly, but if you had installed Datasette using Homebrew or uv tool install datasette followed by the plugin then LLM would not be on your $PATH . Tags: llm , datasette , generative-ai , datasette-agent , ai , l — 来源：simonwillison — 原文：https://simonwillison.net/2026/Dec/5/datasette-llm/</description>
 </item>
 <item>
 <title>刚刚，奥数金牌正式进入15B模型时代！国产开源，手机就能跑</title>
@@ -144,6 +216,30 @@
 <description>Accelerated computing is helping close the gap between today’s quantum processors and machines that can solve some of science’s hardest problems. At NVIDIA GTC Washington, D.C. on Wednesday, Sam Stanwyck, director of quantum product at NVIDIA, outlined progress on two fronts: building better quantum hardware faster and reducing the resources needed for applications in chemistry, […] — 来源：nvidia_blog · verge_ai · techcrunch_ai — 原文：https://blogs.nvidia.com/blog/gtc-washington-dc-2026-sam-stanwyck-quantum/</description>
 </item>
 <item>
+<title>Brazil Sends Google the Bill for YouTube's Fake AI Doctors</title>
+<link>https://HuanMoovo.github.io/gecko/#/event/evt_94cee7c0585c</link>
+<guid isPermaLink="false">evt_94cee7c0585c</guid>
+<pubDate>Sat, 05 Dec 2026 21:20:56 +0000</pubDate>
+<category>industry</category>
+<description>来源：hackernews — 原文：https://latinamericanpost.com/business-and-finance/brazil-sends-google-the-bill-for-youtubes-fake-ai-doctors/</description>
+</item>
+<item>
+<title>All-Attention Transformer</title>
+<link>https://HuanMoovo.github.io/gecko/#/event/evt_97e5681464af</link>
+<guid isPermaLink="false">evt_97e5681464af</guid>
+<pubDate>Sat, 05 Dec 2026 20:52:00 +0000</pubDate>
+<category>industry</category>
+<description>来源：hackernews — 原文：https://arxiv.org/abs/1907.01470</description>
+</item>
+<item>
+<title>Anthropic is not living up to its ideals</title>
+<link>https://HuanMoovo.github.io/gecko/#/event/evt_3cf354dfaac5</link>
+<guid isPermaLink="false">evt_3cf354dfaac5</guid>
+<pubDate>Sat, 05 Dec 2026 20:43:01 +0000</pubDate>
+<category>industry</category>
+<description>来源：hackernews — 原文：https://www.lesswrong.com/posts/Drj97tmuiWF3e9Xya/anthropic-is-not-living-up-to-its-ideals</description>
+</item>
+<item>
 <title>Quoting Lawrence Lessig</title>
 <link>https://HuanMoovo.github.io/gecko/#/event/evt_c3760572b00e</link>
 <guid isPermaLink="false">evt_c3760572b00e</guid>
@@ -160,22 +256,6 @@
 <description>想睡个好觉，原来咱还得关心下维D补的够不够。 — 来源：qbitai — 原文：https://www.qbitai.com/2026/12/515422.html</description>
 </item>
 <item>
-<title>Trump is flip-flopping on Jensen Huang — or is he?</title>
-<link>https://HuanMoovo.github.io/gecko/#/event/evt_c3c4b3b0cd85</link>
-<guid isPermaLink="false">evt_c3c4b3b0cd85</guid>
-<pubDate>Fri, 04 Dec 2026 18:45:03 +0000</pubDate>
-<category>open_source</category>
-<description>President Donald Trump is sticking by embattled Nvidia CEO Jensen Huang - for now. Friday morning, after Huang's two-day grilling before the Senate Banking Committee, Trump told reporters that he came away from the hearings thinking there had been "nothing criminal, certainly." Just one day earlier, Trump told The New York Times that "Republicans should […] — 来源：techcrunch_ai · verge_ai — 原文：https://www.theverge.com/policy/1050553/trump-jensen-huang-testimony-babe-ruth</description>
-</item>
-<item>
-<title>Make Me a Million-Bench: a benchmark where AIs build companies in the real world</title>
-<link>https://HuanMoovo.github.io/gecko/#/event/evt_48dd30619115</link>
-<guid isPermaLink="false">evt_48dd30619115</guid>
-<pubDate>Sat, 05 Dec 2026 01:02:50 +0000</pubDate>
-<category>research</category>
-<description>来源：qbitai · arxiv · hackernews — 原文：https://andonlabs.com/evals/mmm-bench</description>
-</item>
-<item>
 <title>给机器人算时薪、给skill建工厂，逐际动力又爆非共识了</title>
 <link>https://HuanMoovo.github.io/gecko/#/event/evt_ccb8e116482c</link>
 <guid isPermaLink="false">evt_ccb8e116482c</guid>
@@ -184,12 +264,52 @@
 <description>机器的身体可以被丢进火炉，但本事得留下来。 — 来源：qbitai — 原文：https://www.qbitai.com/2026/12/515122.html</description>
 </item>
 <item>
+<title>AI is to academic research what the tractor was to farming</title>
+<link>https://HuanMoovo.github.io/gecko/#/event/evt_5ab60cf688f4</link>
+<guid isPermaLink="false">evt_5ab60cf688f4</guid>
+<pubDate>Sat, 05 Dec 2026 19:11:37 +0000</pubDate>
+<category>research</category>
+<description>来源：hackernews — 原文：https://lemire.me/blog/2026/12/05/smaller-teams-will-win/</description>
+</item>
+<item>
+<title>Collection of AI-checked math and CS formalizations in Lean 4</title>
+<link>https://HuanMoovo.github.io/gecko/#/event/evt_492dfff77440</link>
+<guid isPermaLink="false">evt_492dfff77440</guid>
+<pubDate>Sat, 05 Dec 2026 18:38:28 +0000</pubDate>
+<category>industry</category>
+<description>来源：hackernews — 原文：https://github.com/google-deepmind/formal-papers</description>
+</item>
+<item>
 <title>克雷数学研究所：糟了，当初也妹说这100万难题大奖必须发给人啊</title>
 <link>https://HuanMoovo.github.io/gecko/#/event/evt_26cf549ac076</link>
 <guid isPermaLink="false">evt_26cf549ac076</guid>
 <pubDate>Sat, 05 Dec 2026 02:55:22 +0000</pubDate>
 <category>research</category>
 <description>AI解题就像直接抄答案 — 来源：qbitai — 原文：https://www.qbitai.com/2026/12/515109.html</description>
+</item>
+<item>
+<title>What local AI setups run on your hardware? (206 real builds)</title>
+<link>https://HuanMoovo.github.io/gecko/#/event/evt_278d5e7f007b</link>
+<guid isPermaLink="false">evt_278d5e7f007b</guid>
+<pubDate>Sat, 05 Dec 2026 17:55:49 +0000</pubDate>
+<category>industry</category>
+<description>来源：hackernews — 原文：https://localusecases.com/</description>
+</item>
+<item>
+<title>Mistral Vibe: The coding agent for chonky codebases</title>
+<link>https://HuanMoovo.github.io/gecko/#/event/evt_b966e1ab603c</link>
+<guid isPermaLink="false">evt_b966e1ab603c</guid>
+<pubDate>Sat, 05 Dec 2026 15:38:36 +0000</pubDate>
+<category>agents</category>
+<description>来源：huggingface · mit_tr_ai · hackernews — 原文：https://mistral.ai/products/vibe/</description>
+</item>
+<item>
+<title>Google rushed to swap Chrome P-256 key 11 days before NSA AI crypto warning</title>
+<link>https://HuanMoovo.github.io/gecko/#/event/evt_49b843588943</link>
+<guid isPermaLink="false">evt_49b843588943</guid>
+<pubDate>Sat, 05 Dec 2026 17:04:27 +0000</pubDate>
+<category>industry</category>
+<description>来源：hackernews — 原文：https://www.xda-developers.com/google-rushed-replace-cryptographic-signing-key-chrome-before-nsa/</description>
 </item>
 <item>
 <title>Introducing mid-conversation instructions in the Gemini API</title>
@@ -240,6 +360,14 @@
 <description>来源：hackernews — 原文：https://www.fastcompany.com/91653501/homebuilders-land-ai-data-centers-are-paying-more-says-acres-com-ceo</description>
 </item>
 <item>
+<title>Qe – Qwen3.8-Flash-Next wrote its own inference engine, 2x llama.cpp</title>
+<link>https://HuanMoovo.github.io/gecko/#/event/evt_42f748cf326e</link>
+<guid isPermaLink="false">evt_42f748cf326e</guid>
+<pubDate>Sat, 05 Dec 2026 14:41:55 +0000</pubDate>
+<category>foundation_models</category>
+<description>来源：hackernews — 原文：https://github.com/haschka/qe</description>
+</item>
+<item>
 <title>AI-Driven Scam Economy: Persuasion Knowledge, Consumer Vulnerability Empowerment</title>
 <link>https://HuanMoovo.github.io/gecko/#/event/evt_efc461748eb8</link>
 <guid isPermaLink="false">evt_efc461748eb8</guid>
@@ -278,134 +406,6 @@
 <pubDate>Sat, 05 Dec 2026 13:06:08 +0000</pubDate>
 <category>agents</category>
 <description>来源：hackernews — 原文：https://github.com/openai/mcpfs</description>
-</item>
-<item>
-<title>Drop the FFN – A Column Attention Transformer for TinyStories</title>
-<link>https://HuanMoovo.github.io/gecko/#/event/evt_97e5681464af</link>
-<guid isPermaLink="false">evt_97e5681464af</guid>
-<pubDate>Sat, 05 Dec 2026 12:25:26 +0000</pubDate>
-<category>industry</category>
-<description>来源：hackernews — 原文：https://github.com/jiaminres/drop-the-ffn</description>
-</item>
-<item>
-<title>Welcome Qwen 4: Cutting-edge intelligence on-device</title>
-<link>https://HuanMoovo.github.io/gecko/#/event/evt_dbb2285f26a4</link>
-<guid isPermaLink="false">evt_dbb2285f26a4</guid>
-<pubDate>Fri, 04 Dec 2026 00:00:00 +0000</pubDate>
-<category>industry</category>
-<description>来源：hf_blog — 原文：https://huggingface.co/blog/qwen4</description>
-</item>
-<item>
-<title>Algorithmic Amplification on X before National Elections in Europe</title>
-<link>https://HuanMoovo.github.io/gecko/#/event/evt_e16b03a4b4d1</link>
-<guid isPermaLink="false">evt_e16b03a4b4d1</guid>
-<pubDate>Thu, 03 Dec 2026 16:42:35 +0000</pubDate>
-<category>research</category>
-<description>Feed-ranking algorithms of social media platforms can impact public opinion, yet we have little insight into user feeds before elections. Here, we focus on understanding the default ``For You'' feed algorithm of X, formerly known as Twitter, before two key national elections of 2025 in the European Union: the German federal election and the Polish presidential election. We find that most recorded appearances of politicians' posts in the audited For You feeds came from right-wing parties. The most frequently appearing accounts included far-right politicians and activists, as well as the owner o — 来源：github · arxiv — 原文：https://arxiv.org/abs/2612.06041v1</description>
-</item>
-<item>
-<title>Light Switch to Dimmer: NVIDIA’s Vladimir Troy and Warren Barkley on Data Centers That Work With the Grid</title>
-<link>https://HuanMoovo.github.io/gecko/#/event/evt_cf0ab3901613</link>
-<guid isPermaLink="false">evt_cf0ab3901613</guid>
-<pubDate>Thu, 03 Dec 2026 23:41:53 +0000</pubDate>
-<category>robotics</category>
-<description>The grid is built for rush hour. Traditional data centers work like a light switch, said Warren Barkley, vice president of super intelligence (SI) factories at NVIDIA: on or off. The next generation can work more like a dimmer, easing demand when the grid is under strain and increasing computing activity when more power is […] — 来源：nvidia_blog — 原文：https://blogs.nvidia.com/blog/grid-data-centers/</description>
-</item>
-<item>
-<title>VALAA: Learning When to Trust Annotations in LLM-based Active Learning for Information Extraction</title>
-<link>https://HuanMoovo.github.io/gecko/#/event/evt_9db1b00e309c</link>
-<guid isPermaLink="false">evt_9db1b00e309c</guid>
-<pubDate>Fri, 04 Dec 2026 07:21:24 +0000</pubDate>
-<category>research</category>
-<description>Collecting high-quality labeled data remains a major bottleneck in training supervised NLP models. LLM-based Active Learning (AL) offers a promising approach to this problem by reducing the need for human annotation. However, noisy labels generated by LLMs often limit performance gains, particularly on challenging tasks such as sequence labeling. To address this issue, we introduce VALAA, a novel framework that helps select informative and reliable annotations and mitigate label noise. We further propose an in-depth analysis of the noise introduced by LLM annotations and show that VALAA effect — 来源：interconnects · hackernews · arxiv — 原文：https://arxiv.org/abs/2612.05780v1</description>
-</item>
-<item>
-<title>Testing a Safety-Critical Matching Component of an LLM-Based Simulated Patient: Blind Test Sets, Overfitted Cut-offs and a Cascade</title>
-<link>https://HuanMoovo.github.io/gecko/#/event/evt_9c8b3ebd852a</link>
-<guid isPermaLink="false">evt_9c8b3ebd852a</guid>
-<pubDate>Thu, 03 Dec 2026 17:42:52 +0000</pubDate>
-<category>research</category>
-<description>Components that decide what an LLM application may say are ordinary software and need tests, but their correct behaviour is defined by meaning, so no specification lists their inputs. We report a case study of testing one such component: the matcher in Rapport, a spoken simulated psychiatric patient, which decides which of the patient's memories a student's question is about. If it misses a question about suicidal thoughts, plans or means, the code can let the patient deny something it should disclose. Of the 8 bugs logged during the simulator's evaluation, 4 were matching faults, including al — 来源：verge_ai · arxiv — 原文：https://arxiv.org/abs/2612.05991v1</description>
-</item>
-<item>
-<title>Did AI rediscover a cryptographic attack NSA had known since 2015?</title>
-<link>https://HuanMoovo.github.io/gecko/#/event/evt_c4edadac23ce</link>
-<guid isPermaLink="false">evt_c4edadac23ce</guid>
-<pubDate>Fri, 04 Dec 2026 16:00:11 +0000</pubDate>
-<category>industry</category>
-<description>来源：microsoft_research · verge_ai · mit_tr_ai · hackernews — 原文：https://an.dywa.ng/ecc.html</description>
-</item>
-<item>
-<title>Cheap Date? Measuring The Cost of Agentic AI Romance Scam</title>
-<link>https://HuanMoovo.github.io/gecko/#/event/evt_68f08b273e03</link>
-<guid isPermaLink="false">evt_68f08b273e03</guid>
-<pubDate>Thu, 03 Dec 2026 16:26:04 +0000</pubDate>
-<category>agents</category>
-<description>AI agents are increasingly capable of executing sophisticated social engineering attacks. But given the costs of running these frontier AI models, are AI agents truly a more realistic alternative for criminals seeking to run a romance scam compared to human labour in scam centres? Here we examine the cost of running a romance scam using a synthetic online environment. We find that the safety features of frontier AI models are robust to such scams, and that very small models lack the capability to sufficiently run these scams independently. However, moderately sized open-source models are both  — 来源：mit_tr_ai · github · arxiv — 原文：https://arxiv.org/abs/2612.06014v1</description>
-</item>
-<item>
-<title>[AINews] Anthropic joins OpenAI and MAI to shows its Pretraining Curve.</title>
-<link>https://HuanMoovo.github.io/gecko/#/event/evt_61444d911f5b</link>
-<guid isPermaLink="false">evt_61444d911f5b</guid>
-<pubDate>Sat, 05 Dec 2026 02:53:58 +0000</pubDate>
-<category>infrastructure</category>
-<description>December 4, 2026 — Is this loss? — 来源：hackernews · latent_space — 原文：https://latent.space/p/ainews-anthropic-joins-openai-and-mai-to-shows-its-pretraining-curve/</description>
-</item>
-<item>
-<title>Joint statement on transition to post-quantum cryptography</title>
-<link>https://HuanMoovo.github.io/gecko/#/event/evt_97eeb16efc6f</link>
-<guid isPermaLink="false">evt_97eeb16efc6f</guid>
-<pubDate>Thu, 03 Dec 2026 15:16:24 +0000</pubDate>
-<category>industry</category>
-<description>Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI, and Oracle back the U.S. call for faster adoption of NIST’s post-quantum cryptography standards. — 来源：openai_blog · verge_ai · simonwillison · latent_space — 原文：https://openai.com/index/joint-statement-post-quantum-cryptography</description>
-</item>
-<item>
-<title>DoorDash systems were hacked using ‘automated AI tools’</title>
-<link>https://HuanMoovo.github.io/gecko/#/event/evt_2e4e456e3eb3</link>
-<guid isPermaLink="false">evt_2e4e456e3eb3</guid>
-<pubDate>Fri, 04 Dec 2026 13:57:34 +0000</pubDate>
-<category>open_source</category>
-<description>DoorDash has revealed a data breach that exposed the address and contact information of its users after being hit by a cyberattack in November. According to the notice released by DoorDash, hackers accessed its systems using "automated AI tools," and users who have had their information exposed have been directly contacted. "The user data impacted […] — 来源：verge_ai — 原文：https://www.theverge.com/tech/1050304/doordash-november-cyberattack-ai-tools-data-breach</description>
-</item>
-<item>
-<title>Molmo 3: Bringing 3D understanding and grounding to an open vision-language model</title>
-<link>https://HuanMoovo.github.io/gecko/#/event/evt_c794660dc50f</link>
-<guid isPermaLink="false">evt_c794660dc50f</guid>
-<pubDate>Thu, 03 Dec 2026 15:55:32 +0000</pubDate>
-<category>foundation_models</category>
-<description>来源：hf_blog — 原文：https://huggingface.co/blog/allenai/molmo3</description>
-</item>
-<item>
-<title>NVIDIA’s Rory Kelleher: In Healthcare, AI Agents Head to the Bedside and the Bench</title>
-<link>https://HuanMoovo.github.io/gecko/#/event/evt_d1e5c84e59e9</link>
-<guid isPermaLink="false">evt_d1e5c84e59e9</guid>
-<pubDate>Thu, 03 Dec 2026 16:00:33 +0000</pubDate>
-<category>agents</category>
-<description>At a time when the world is expected to face a shortage of 11 million healthcare workers by 2030, super intelligence can help deliver more care and more breakthroughs for every patient, NVIDIA’s Rory Kelleher said in a healthcare spotlight session Wednesday at NVIDIA GTC Washington, D.C. Kelleher, senior director and global head of business […] — 来源：nvidia_blog — 原文：https://blogs.nvidia.com/blog/gtc-washington-dc-2026-rory-kelleher-healthcare/</description>
-</item>
-<item>
-<title>Bitcoin Tumbles Below $42,000 on AI-Driven Encryption Fears</title>
-<link>https://HuanMoovo.github.io/gecko/#/event/evt_62d4ae9c7cff</link>
-<guid isPermaLink="false">evt_62d4ae9c7cff</guid>
-<pubDate>Sat, 05 Dec 2026 04:02:45 +0000</pubDate>
-<category>industry</category>
-<description>来源：hackernews — 原文：https://www.bloomberg.com/news/articles/2026-12-04/bitcoin-slides-below-50-000-on-ai-driven-encryption-fears</description>
-</item>
-<item>
-<title>AI video can now reframe reality, making it harder than ever to tell what’s real</title>
-<link>https://HuanMoovo.github.io/gecko/#/event/evt_4d2616ecec33</link>
-<guid isPermaLink="false">evt_4d2616ecec33</guid>
-<pubDate>Fri, 04 Dec 2026 12:00:00 +0000</pubDate>
-<category>industry</category>
-<description>AI-generated video isn't real. But how would you feel about a video that started with real footage, showed you real people, but also presented them from fake camera angles? In 2026, that's not a hypothetical idea. The latest video tools can use actual footage shot in the real world to anchor the video they create, […] — 来源：verge_ai — 原文：https://www.theverge.com/tech/1050110/what-is-a-video-world-labs-atlas-higgsfield-seedance-the-reids-gaussian-splat</description>
-</item>
-<item>
-<title>AI leaders clash over surrendering human free will</title>
-<link>https://HuanMoovo.github.io/gecko/#/event/evt_b5f4d1de994e</link>
-<guid isPermaLink="false">evt_b5f4d1de994e</guid>
-<pubDate>Sat, 05 Dec 2026 03:02:47 +0000</pubDate>
-<category>industry</category>
-<description>来源：hackernews — 原文：https://www.axios.com/2026/11/25/anthropic-ai-human-control-debate-free-will</description>
 </item>
 </channel>
 </rss>

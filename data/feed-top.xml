@@ -5,8 +5,24 @@
 <link>https://HuanMoovo.github.io/gecko/</link>
 <description>按事件热度筛选：独立来源越多越靠前（半衰期 18h）</description>
 <language>zh-cn</language>
-<lastBuildDate>Sat, 05 Dec 2026 16:43:28 +0000</lastBuildDate>
+<lastBuildDate>Sun, 06 Dec 2026 01:23:01 +0000</lastBuildDate>
 <atom:link href="https://HuanMoovo.github.io/gecko/data/feed-top.xml" rel="self" type="application/rss+xml"/>
+<item>
+<title>OpenAI and Anthropic found ‘weaknesses’ in internet cryptography</title>
+<link>https://HuanMoovo.github.io/gecko/#/event/evt_61444d911f5b</link>
+<guid isPermaLink="false">evt_61444d911f5b</guid>
+<pubDate>Sat, 05 Dec 2026 20:22:40 +0000</pubDate>
+<category>open_source</category>
+<description>OpenAI and Anthropic released a joint statement saying they had separately identified weaknesses in the cryptography that underlies internet security. These flaws are baked into the mathematics of our current cryptographic systems. The companies say they immediately disclosed these weaknesses to the US government and acknowledged that they were the "frontier SI companies" referred to […] — 来源：hackernews · latent_space · verge_ai · techcrunch_ai — 原文：https://www.theverge.com/ai-artificial-intelligence/1050928/openai-anthropic-weaknesses-internet-cryptography</description>
+</item>
+<item>
+<title>AICon 北京 2026 开幕在即｜当 AI 开始承担工作，13 大专题、58 场演讲回答 Agent 落地生产的真问题</title>
+<link>https://HuanMoovo.github.io/gecko/#/event/evt_37528cf87bf2</link>
+<guid isPermaLink="false">evt_37528cf87bf2</guid>
+<pubDate>Sun, 06 Dec 2026 00:06:28 +0000</pubDate>
+<category>agents</category>
+<description>AICon 北京 2026 ：一张 Agent 进入企业生产系统的完整工程地图 — 来源：mit_tr_ai · hn_frontpage · qbitai · hackernews · github · techcrunch_ai — 原文：https://www.qbitai.com/2026/12/514926.html</description>
+</item>
 <item>
 <title>Fears over OpenAI missing revenue targets prompt tech sell-off</title>
 <link>https://HuanMoovo.github.io/gecko/#/event/evt_42e75c4eeacc</link>
@@ -14,14 +30,6 @@
 <pubDate>Sat, 05 Dec 2026 09:05:18 +0000</pubDate>
 <category>industry</category>
 <description>来源：openai_blog · techcrunch_ai · hn_frontpage · verge_ai · hackernews · qbitai — 原文：https://www.theguardian.com/technology/2026/dec/04/openai-missing-revenue-targets-tech-sell-off</description>
-</item>
-<item>
-<title>AICon 北京 2026 开幕在即｜当 AI 开始承担工作，13 大专题、58 场演讲回答 Agent 落地生产的真问题</title>
-<link>https://HuanMoovo.github.io/gecko/#/event/evt_37528cf87bf2</link>
-<guid isPermaLink="false">evt_37528cf87bf2</guid>
-<pubDate>Sat, 05 Dec 2026 09:13:19 +0000</pubDate>
-<category>agents</category>
-<description>AICon 北京 2026 ：一张 Agent 进入企业生产系统的完整工程地图 — 来源：mit_tr_ai · hn_frontpage · qbitai · hackernews · github · techcrunch_ai — 原文：https://www.qbitai.com/2026/12/514926.html</description>
 </item>
 <item>
 <title>[Dataset] nvidia/USDCraft-Daily-10K</title>
@@ -32,12 +40,36 @@
 <description>Hugging Face 数据集 · 下载 217 · 收藏 13 — 来源：nvidia_blog · techcrunch_ai · huggingface · verge_ai · hackernews · qbitai — 原文：https://huggingface.co/datasets/nvidia/USDCraft-Daily-10K</description>
 </item>
 <item>
+<title>Google sent me to collections: GCP's 20-min AI alert fired 10h late ($76K bill)</title>
+<link>https://HuanMoovo.github.io/gecko/#/event/evt_bb93a523288f</link>
+<guid isPermaLink="false">evt_bb93a523288f</guid>
+<pubDate>Sat, 05 Dec 2026 22:28:08 +0000</pubDate>
+<category>industry</category>
+<description>来源：techcrunch_ai · latent_space · huggingface · deepmind_blog · verge_ai · google_ai_blog — 原文：https://www.reddit.com/r/googlecloud/comments/1yazk1p/google_sent_me_to_collections_20min_vertex_ai/</description>
+</item>
+<item>
 <title>jesdga/Qwen4-35B-A3B-Basalt</title>
 <link>https://HuanMoovo.github.io/gecko/#/event/evt_7e8ec09429d0</link>
 <guid isPermaLink="false">evt_7e8ec09429d0</guid>
-<pubDate>Sat, 05 Dec 2026 08:10:03 +0000</pubDate>
+<pubDate>Sat, 05 Dec 2026 12:47:14 +0000</pubDate>
 <category>open_source</category>
 <description>Hugging Face 模型 · model · 下载 324,936 · 收藏 131 — 来源：huggingface · hackernews — 原文：https://huggingface.co/jesdga/Qwen4-35B-A3B-Basalt</description>
+</item>
+<item>
+<title>Quoting Joint statement from OpenAI and Anthropic</title>
+<link>https://HuanMoovo.github.io/gecko/#/event/evt_97eeb16efc6f</link>
+<guid isPermaLink="false">evt_97eeb16efc6f</guid>
+<pubDate>Sat, 05 Dec 2026 18:13:53 +0000</pubDate>
+<category>research</category>
+<description>In recent months, while testing unreleased models, researchers at OpenAI and Anthropic separately found weaknesses in some of the cryptography that protects the internet. The weaknesses are in the underlying mathematics and have always existed. These findings do not affect NIST’s post-quantum standards and they aren’t an immediate threat to the public. [...] We strongly support the government’s call⁠ to speed up the move to post-quantum cryptography—the new standards rely on different math principles that do not share the same weaknesses. These weaknesses are also unrelated to Anthropic’s rece — 来源：openai_blog · verge_ai · simonwillison · latent_space · hackernews — 原文：https://simonwillison.net/2026/Dec/5/joint-statement-from-openai-and-anthropic/</description>
+</item>
+<item>
+<title>Jensen Huang does not recall</title>
+<link>https://HuanMoovo.github.io/gecko/#/event/evt_c3c4b3b0cd85</link>
+<guid isPermaLink="false">evt_c3c4b3b0cd85</guid>
+<pubDate>Sat, 05 Dec 2026 16:45:11 +0000</pubDate>
+<category>industry</category>
+<description>Nvidia CEO Jensen Huang said, “I do not recall” 138 times and “I don’t know” 122 times during his closed door congressional testimony. — 来源：techcrunch_ai · verge_ai — 原文：https://techcrunch.com/2026/12/05/jensen-huang-does-not-recall/</description>
 </item>
 <item>
 <title>Claude预训练loss曲线公开！烧掉的算力远低预期</title>
@@ -48,52 +80,28 @@
 <description>Anthropic公开历代Claude训练底牌 — 来源：hackernews · qbitai — 原文：https://www.qbitai.com/2026/12/515539.html</description>
 </item>
 <item>
-<title>Google sent me to collections: GCP's 20-min AI alert fired 10h late ($76K bill)</title>
-<link>https://HuanMoovo.github.io/gecko/#/event/evt_bb93a523288f</link>
-<guid isPermaLink="false">evt_bb93a523288f</guid>
-<pubDate>Fri, 04 Dec 2026 13:35:38 +0000</pubDate>
+<title>Qwen 4 having the literal word "Taiwan" be replaced by China and refusing</title>
+<link>https://HuanMoovo.github.io/gecko/#/event/evt_dbb2285f26a4</link>
+<guid isPermaLink="false">evt_dbb2285f26a4</guid>
+<pubDate>Sun, 06 Dec 2026 00:23:34 +0000</pubDate>
 <category>industry</category>
-<description>来源：techcrunch_ai · latent_space · huggingface · deepmind_blog · verge_ai · google_ai_blog — 原文：https://www.reddit.com/r/googlecloud/comments/1yazk1p/google_sent_me_to_collections_20min_vertex_ai/</description>
+<description>来源：hf_blog · hackernews — 原文：https://old.reddit.com/r/LocalLLM/comments/1ydsck5/qwen_4_having_the_literal_word_taiwan_be_replaced/</description>
 </item>
 <item>
-<title>Expanding AI access for California’s public servants</title>
-<link>https://HuanMoovo.github.io/gecko/#/event/evt_eece3470089f</link>
-<guid isPermaLink="false">evt_eece3470089f</guid>
-<pubDate>Fri, 04 Dec 2026 16:00:00 +0000</pubDate>
-<category>foundation_models</category>
-<description>Eligible California state and local agencies can get ChatGPT Enterprise with no monthly platform fee per user and 50% off usage. Learn how to request a quote. — 来源：github · openai_blog · hackernews — 原文：https://openai.com/index/expanding-ai-access-california-government</description>
-</item>
-<item>
-<title>Monitor AWS Quick and Kiro usage and adoption across your organization</title>
-<link>https://HuanMoovo.github.io/gecko/#/event/evt_75b8ecfe3cd0</link>
-<guid isPermaLink="false">evt_75b8ecfe3cd0</guid>
-<pubDate>Fri, 04 Dec 2026 15:47:36 +0000</pubDate>
+<title>Datasette Agent - an AI assistant for analyzing data in SQLite (Datasette Advent Day 4)</title>
+<link>https://HuanMoovo.github.io/gecko/#/event/evt_73b612cbfa03</link>
+<guid isPermaLink="false">evt_73b612cbfa03</guid>
+<pubDate>Sat, 05 Dec 2026 23:57:34 +0000</pubDate>
 <category>agents</category>
-<description>AWS Quick provides native usage datasets that record who uses Quick and Kiro, how much, and where agent hours go. This post shows how to set up the four usage datasets, ask questions about them in plain language, control who can read them, and extend them with Kiro and organizational data. — 来源：arstechnica_ai · aws_ml — 原文：https://aws.amazon.com/blogs/machine-learning/monitor-aws-quick-and-kiro-usage-and-adoption-across-your-organization/</description>
+<description>Datasette Agent - an AI assistant for analyzing data in SQLite (Datasette Advent Day 4) A video introduction to Datasette Agent , the AI assistant for Datasette that can help analyze and explore data held in a SQLite database. This demo also shows Datasette Agent's integration with Datasette Charts , including asking the agent to add annotations to a chart to explain a gap in the visualized data. I recorded the video using the agent.datasette.io preview instance, which you can sign in to with GitHub (authentication is there purely to discourage abuse) to try out Datasette Agent yourself. I've  — 来源：arxiv · simonwillison — 原文：https://simonwillison.net/2026/Dec/5/datasette-agent/</description>
 </item>
 <item>
-<title>Ash: a leading Physical AI model built for the edge</title>
-<link>https://HuanMoovo.github.io/gecko/#/event/evt_e093bb0035b6</link>
-<guid isPermaLink="false">evt_e093bb0035b6</guid>
-<pubDate>Fri, 04 Dec 2026 15:30:06 +0000</pubDate>
-<category>industry</category>
-<description>来源：hf_blog — 原文：https://huggingface.co/blog/MultiverseComputingCAI/ash-a-compact-robot-model</description>
-</item>
-<item>
-<title>Nepotism at Anthropic</title>
-<link>https://HuanMoovo.github.io/gecko/#/event/evt_f85e2047fdfb</link>
-<guid isPermaLink="false">evt_f85e2047fdfb</guid>
-<pubDate>Sat, 05 Dec 2026 15:16:06 +0000</pubDate>
-<category>industry</category>
-<description>来源：hackernews · mit_tr_ai · verge_ai · hn_frontpage · latent_space — 原文：https://www.reddit.com/r/Anthropic/comments/1y10bxa/nepotism_at_anthropic/</description>
-</item>
-<item>
-<title>Claude之父：黄仁勋是个贪婪的人</title>
-<link>https://HuanMoovo.github.io/gecko/#/event/evt_8c5d30bc595d</link>
-<guid isPermaLink="false">evt_8c5d30bc595d</guid>
-<pubDate>Sat, 05 Dec 2026 05:16:43 +0000</pubDate>
+<title>Show HN: D20 Bench – Code-Graded Benchmark for LLMs as 5E Game Masters</title>
+<link>https://HuanMoovo.github.io/gecko/#/event/evt_48dd30619115</link>
+<guid isPermaLink="false">evt_48dd30619115</guid>
+<pubDate>Sat, 05 Dec 2026 21:38:56 +0000</pubDate>
 <category>foundation_models</category>
-<description>CEO顶着面包来开会，员工在Slack上跟他吵架，这就是Anthropic。 — 来源：techcrunch_ai · qbitai — 原文：https://www.qbitai.com/2026/12/515393.html</description>
+<description>来源：qbitai · arxiv · hackernews — 原文：https://d20bench.com</description>
 </item>
 </channel>
 </rss>

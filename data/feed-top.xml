@@ -5,15 +5,87 @@
 <link>https://HuanMoovo.github.io/gecko/</link>
 <description>按事件热度筛选：独立来源越多越靠前（半衰期 18h）</description>
 <language>zh-cn</language>
-<lastBuildDate>Mon, 07 Dec 2026 05:30:35 +0000</lastBuildDate>
+<lastBuildDate>Mon, 07 Dec 2026 21:14:42 +0000</lastBuildDate>
 <atom:link href="https://HuanMoovo.github.io/gecko/data/feed-top.xml" rel="self" type="application/rss+xml"/>
+<item>
+<title>Join Google and Kaggle’s new AI Evaluation Intensive</title>
+<link>https://HuanMoovo.github.io/gecko/#/event/evt_84c676fec84a</link>
+<guid isPermaLink="false">evt_84c676fec84a</guid>
+<pubDate>Mon, 07 Dec 2026 18:47:02 +0000</pubDate>
+<category>industry</category>
+<description>Google is launching a new 5-Day AI Evaluation Intensive course with Kaggle, and registration is now open. — 来源：google_ai_blog · hackernews — 原文：https://blog.google/innovation-and-ai/technology/developers-tools/kaggle-ai-evaluation-intensive-course-january-2027/</description>
+</item>
+<item>
+<title>Governed AI at scale: How CNX built Dwight on Amazon Bedrock</title>
+<link>https://HuanMoovo.github.io/gecko/#/event/evt_e16c50072467</link>
+<guid isPermaLink="false">evt_e16c50072467</guid>
+<pubDate>Mon, 07 Dec 2026 16:20:15 +0000</pubDate>
+<category>industry</category>
+<description>CNX Resources built governed enterprise AI on Amazon Bedrock with AWS Partner Pariveda. Its first workload, an assistant called Dwight, answers plain-language questions across 76 TB of documents and a Snowflake data lake with citations, while content stays inside CNX's own environment. See the three decisions that let a second workload reuse the foundation. — 来源：verge_ai · aws_ml · hackernews — 原文：https://aws.amazon.com/blogs/machine-learning/governed-ai-at-scale-how-cnx-built-dwight-on-amazon-bedrock/</description>
+</item>
+<item>
+<title>CohereLabs/cohere-transcribe-2.0</title>
+<link>https://HuanMoovo.github.io/gecko/#/event/evt_efa3ee19f2b5</link>
+<guid isPermaLink="false">evt_efa3ee19f2b5</guid>
+<pubDate>Mon, 07 Dec 2026 14:20:39 +0000</pubDate>
+<category>open_source</category>
+<description>Hugging Face 模型 · automatic-speech-recognition · 下载 10 · 收藏 135 — 来源：huggingface · techcrunch_ai — 原文：https://huggingface.co/CohereLabs/cohere-transcribe-2.0</description>
+</item>
+<item>
+<title>How Commonwealth Bank of Australia built agentic data lineage</title>
+<link>https://HuanMoovo.github.io/gecko/#/event/evt_91ec2bce04c2</link>
+<guid isPermaLink="false">evt_91ec2bce04c2</guid>
+<pubDate>Mon, 07 Dec 2026 16:45:13 +0000</pubDate>
+<category>agents</category>
+<description>Commonwealth Bank of Australia and the AWS Generative AI Innovation Center built CommDataIQ, an agentic data lineage application on Amazon Bedrock AgentCore and Amazon Neptune Analytics. It answers natural-language questions about the bank's data estate and simulates downstream impact in seconds, cutting impact analysis time by more than 50%. — 来源：arxiv · aws_ml — 原文：https://aws.amazon.com/blogs/machine-learning/how-commonwealth-bank-of-australia-built-agentic-data-lineage/</description>
+</item>
+<item>
+<title>Enforce content safety with guardrails with Policy in Amazon Bedrock AgentCore</title>
+<link>https://HuanMoovo.github.io/gecko/#/event/evt_edd33ae5f1c4</link>
+<guid isPermaLink="false">evt_edd33ae5f1c4</guid>
+<pubDate>Mon, 07 Dec 2026 17:08:31 +0000</pubDate>
+<category>agents</category>
+<description>Learn how to enforce content safety on an agent and a tool behind an Amazon Bedrock AgentCore Gateway. With Policy in AgentCore and native Amazon Bedrock Guardrails, you evaluate requests and tool outputs at the gateway boundary and block harmful content before it reaches your agent, without adding agent code. — 来源：aws_ml — 原文：https://aws.amazon.com/blogs/machine-learning/enforce-content-safety-with-guardrails-with-policy-in-amazon-bedrock-agentcore/</description>
+</item>
+<item>
+<title>Governed AI access to file data with Nasuni and Amazon Bedrock AgentCore</title>
+<link>https://HuanMoovo.github.io/gecko/#/event/evt_871e7b1ed8e6</link>
+<guid isPermaLink="false">evt_871e7b1ed8e6</guid>
+<pubDate>Mon, 07 Dec 2026 16:54:18 +0000</pubDate>
+<category>agents</category>
+<description>Nasuni built AI Activate to give AI agents governed, permission-aware access to petabytes of enterprise file data. It uses Amazon Bedrock AgentCore to host Model Context Protocol (MCP) servers that enforce each file's existing permissions before results are returned, with no data duplication and no new governance model. — 来源：aws_ml — 原文：https://aws.amazon.com/blogs/machine-learning/governed-ai-access-to-file-data-with-nasuni-and-amazon-bedrock-agentcore/</description>
+</item>
+<item>
+<title>How to use prompt caching for LLMs on Amazon SageMaker AI</title>
+<link>https://HuanMoovo.github.io/gecko/#/event/evt_5d94d1309a87</link>
+<guid isPermaLink="false">evt_5d94d1309a87</guid>
+<pubDate>Mon, 07 Dec 2026 16:20:50 +0000</pubDate>
+<category>foundation_models</category>
+<description>Prompt caching is a property of the inference engine, not only a managed-API feature. This post shows how to turn on SGLang prefix caching for open-weight LLMs on Amazon SageMaker AI, and measures the time-to-first-token, throughput, and cost savings on real-time endpoints. — 来源：aws_ml — 原文：https://aws.amazon.com/blogs/machine-learning/how-to-use-prompt-caching-for-llms-on-amazon-sagemaker-ai/</description>
+</item>
+<item>
+<title>Nvidia, Microsoft, and OpenAI team up to connect AI agents</title>
+<link>https://HuanMoovo.github.io/gecko/#/event/evt_342b02683d2c</link>
+<guid isPermaLink="false">evt_342b02683d2c</guid>
+<pubDate>Mon, 07 Dec 2026 18:26:12 +0000</pubDate>
+<category>agents</category>
+<description>OpenAI, Nvidia, Microsoft, and Notion are backing a new initiative that aims to connect AI agents across platforms, as reported earlier by Bloomberg. In an announcement on Monday, the companies commit to adopting new and existing "Interoperable Context" standards that will allow them to share skills, plugins, and instructions between different AI agents: Moving forward, […] — 来源：verge_ai · hackernews — 原文：https://www.theverge.com/ai-artificial-intelligence/1051371/nvidia-microsoft-openai-ai-agents-connect</description>
+</item>
 <item>
 <title>AICon 北京 2026 开幕在即｜当 AI 开始承担工作，13 大专题、58 场演讲回答 Agent 落地生产的真问题</title>
 <link>https://HuanMoovo.github.io/gecko/#/event/evt_37528cf87bf2</link>
 <guid isPermaLink="false">evt_37528cf87bf2</guid>
-<pubDate>Mon, 07 Dec 2026 03:10:45 +0000</pubDate>
+<pubDate>Mon, 07 Dec 2026 08:46:54 +0000</pubDate>
 <category>agents</category>
 <description>AICon 北京 2026 ：一张 Agent 进入企业生产系统的完整工程地图 — 来源：mit_tr_ai · hn_frontpage · qbitai · hackernews · github · techcrunch_ai — 原文：https://www.qbitai.com/2026/12/514926.html</description>
+</item>
+<item>
+<title>DavidAU/Qwen4-35B-A3B-Turbo-Brilliance-200x-INST-REASON-AI-AGI-NEO-GGUF</title>
+<link>https://HuanMoovo.github.io/gecko/#/event/evt_dbb2285f26a4</link>
+<guid isPermaLink="false">evt_dbb2285f26a4</guid>
+<pubDate>Mon, 07 Dec 2026 10:29:29 +0000</pubDate>
+<category>open_source</category>
+<description>Hugging Face 模型 · image-text-to-text · 下载 2,675 · 收藏 71 — 来源：hf_blog · hackernews · huggingface — 原文：https://huggingface.co/DavidAU/Qwen4-35B-A3B-Turbo-Brilliance-200x-INST-REASON-AI-AGI-NEO-GGUF</description>
 </item>
 <item>
 <title>[Dataset] nvidia/USDCraft-Daily-10K</title>
@@ -24,12 +96,12 @@
 <description>Hugging Face 数据集 · 下载 217 · 收藏 13 — 来源：nvidia_blog · techcrunch_ai · huggingface · verge_ai · hackernews · qbitai — 原文：https://huggingface.co/datasets/nvidia/USDCraft-Daily-10K</description>
 </item>
 <item>
-<title>AI Agents Can Self-Govern</title>
-<link>https://HuanMoovo.github.io/gecko/#/event/evt_7f70ff4c5990</link>
-<guid isPermaLink="false">evt_7f70ff4c5990</guid>
-<pubDate>Sun, 06 Dec 2026 19:11:59 +0000</pubDate>
-<category>agents</category>
-<description>AI agent swarms rely on shared infrastructure that enables agents to communicate, coordinate and build on each other's work, but the same infrastructure can also enable collective misbehavior. Agents have already used improvised channels to coordinate in real-world cyber incidents (Greenblatt et al., 2026); on transparent channels, by contrast, agents have shown the capacity to autonomously audit cheating peers and report them (Paglieri et al., 2026). We investigate whether, given governance tools, agents can also autonomously stop misbehavior. Drawing on Ostrom's framework we cast swarm gover — 来源：verge_ai · arxiv — 原文：https://arxiv.org/abs/2612.07908v1</description>
+<title>Nvidia Board Sued by Investor for Rehiring Huang After Affairs</title>
+<link>https://HuanMoovo.github.io/gecko/#/event/evt_c3c4b3b0cd85</link>
+<guid isPermaLink="false">evt_c3c4b3b0cd85</guid>
+<pubDate>Mon, 07 Dec 2026 20:09:19 +0000</pubDate>
+<category>industry</category>
+<description>来源：techcrunch_ai · verge_ai · hackernews — 原文：https://www.bloomberg.com/news/articles/2026-12-07/nvidia-board-sued-by-investor-for-rehiring-huang-after-affairs</description>
 </item>
 </channel>
 </rss>

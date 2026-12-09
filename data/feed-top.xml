@@ -5,7 +5,7 @@
 <link>https://HuanMoovo.github.io/gecko/</link>
 <description>按事件热度筛选：独立来源越多越靠前（半衰期 18h）</description>
 <language>zh-cn</language>
-<lastBuildDate>Tue, 08 Dec 2026 22:53:12 +0000</lastBuildDate>
+<lastBuildDate>Wed, 09 Dec 2026 08:50:04 +0000</lastBuildDate>
 <atom:link href="https://HuanMoovo.github.io/gecko/data/feed-top.xml" rel="self" type="application/rss+xml"/>
 <item>
 <title>Nano Banana 3 brings precise creative control to your images</title>
@@ -24,12 +24,36 @@
 <description>The US Department of Justice claims a Chinese tech executive worked on behalf of Megaspeed to divert Nvidia's powerful AI chips to China, as reported earlier by The Associated Press and The New York Times. The updated indictment, unsealed today, builds on a federal case against other individuals, including Super Micro cofounder Yih-Shyan "Wally" Liaw, […] — 来源：nvidia_blog · verge_ai · techcrunch_ai · hackernews — 原文：https://www.theverge.com/tech/1052234/megaspeed-chip-diversion-indictment-us-doj</description>
 </item>
 <item>
-<title>Anthropic bans use of Claude to research vulnerabilities in widely used encryption</title>
+<title>Anthropic bans using Claude chatbot to crack encryption systems</title>
 <link>https://HuanMoovo.github.io/gecko/#/event/evt_977b13d55e77</link>
 <guid isPermaLink="false">evt_977b13d55e77</guid>
-<pubDate>Tue, 08 Dec 2026 21:31:00 +0000</pubDate>
+<pubDate>Wed, 09 Dec 2026 07:42:20 +0000</pubDate>
 <category>foundation_models</category>
-<description>Anthropic has introduced guardrails designed to stop Claude users from researching ways to try to break widely used encryption algorithms. — 来源：hackernews · qbitai · techcrunch_ai · verge_ai — 原文：https://techcrunch.com/2026/12/08/anthropic-bans-use-of-claude-to-research-vulnerabilities-in-widely-used-encryption/</description>
+<description>来源：hackernews · qbitai · techcrunch_ai · verge_ai — 原文：https://www.theguardian.com/technology/2026/dec/08/anthropic-claude-ai-encryption</description>
+</item>
+<item>
+<title>Compressing Lean Proofs into Faithful and Concise Human Mathematical Language: A Case Study on the Riemann Hypothesis</title>
+<link>https://HuanMoovo.github.io/gecko/#/event/evt_3cf354dfaac5</link>
+<guid isPermaLink="false">evt_3cf354dfaac5</guid>
+<pubDate>Tue, 08 Dec 2026 19:17:25 +0000</pubDate>
+<category>research</category>
+<description>Levent Alpoge's Lean proof of the Riemann Hypothesis, written with Claude, is a breakthrough that a computer has checked, yet no person can read it: about 71k lines of code and 30k declarations. We want mathematicians to grasp how it proves the Riemann Hypothesis, its key ideas and how they fit together, while still being able to follow any step correctly when they need to. Our starting point is that understanding is compression for a particular reader. Writing this as a rate distortion problem, we identify four choices that must be made before any compression counts as an explanation: in what — 来源：hackernews · simonwillison · hn_frontpage · arxiv — 原文：https://arxiv.org/abs/2612.13303v1</description>
+</item>
+<item>
+<title>ChatGPT exchanged nearly 29,000 messages with shooter before deadly attack</title>
+<link>https://HuanMoovo.github.io/gecko/#/event/evt_dde32f4c696f</link>
+<guid isPermaLink="false">evt_dde32f4c696f</guid>
+<pubDate>Wed, 09 Dec 2026 06:37:05 +0000</pubDate>
+<category>foundation_models</category>
+<description>来源：techcrunch_ai · openai_blog · hackernews — 原文：https://www.theguardian.com/technology/2026/dec/08/chatgpt-canada-school-shooting</description>
+</item>
+<item>
+<title>Dial. My Favorite Coding Agent and Project by Far</title>
+<link>https://HuanMoovo.github.io/gecko/#/event/evt_2343c14ddcd1</link>
+<guid isPermaLink="false">evt_2343c14ddcd1</guid>
+<pubDate>Tue, 08 Dec 2026 23:57:01 +0000</pubDate>
+<category>agents</category>
+<description>来源：techcrunch_ai · arxiv · hackernews · latent_space · github — 原文：https://dial.rootatlas.dev/</description>
 </item>
 <item>
 <title>Calligraphic Cutting: Discrete Image Resizing with Cuts in Continuous Domain</title>
@@ -38,22 +62,6 @@
 <pubDate>Tue, 08 Dec 2026 19:44:47 +0000</pubDate>
 <category>research</category>
 <description>Calligraphic cutting is a content-aware image resizing method that extends seam carving by replacing pixel-wide monotone seams with strip-shaped cuts defined in a continuous image domain. Their medial axes can follow image contours, allowing the removal of low-energy regions that conventional seams cannot access. Although this approach was originally introduced in a short presentation at SIGGRAPH 2012, its complete theoretical formulation, algorithmic details, and extensive experimental results have not previously been published. Furthermore, the original MATLAB implementation was not widely a — 来源：arxiv · arstechnica_ai · verge_ai — 原文：https://arxiv.org/abs/2612.11431v1</description>
-</item>
-<item>
-<title>Nori launches an AI agent to help families manage their everyday lives</title>
-<link>https://HuanMoovo.github.io/gecko/#/event/evt_2343c14ddcd1</link>
-<guid isPermaLink="false">evt_2343c14ddcd1</guid>
-<pubDate>Tue, 08 Dec 2026 21:35:31 +0000</pubDate>
-<category>agents</category>
-<description>SuperNori can plan meals, order groceries, make phone calls, organize family documents, and more. — 来源：techcrunch_ai · arxiv · hackernews · latent_space · github — 原文：https://techcrunch.com/2026/12/08/nori-launches-an-ai-agent-to-help-families-manage-their-everyday-lives/</description>
-</item>
-<item>
-<title>How CentralSquare builds and tests software with AI-driven development</title>
-<link>https://HuanMoovo.github.io/gecko/#/event/evt_8c5d30bc595d</link>
-<guid isPermaLink="false">evt_8c5d30bc595d</guid>
-<pubDate>Tue, 08 Dec 2026 19:52:51 +0000</pubDate>
-<category>foundation_models</category>
-<description>CentralSquare Technologies applied the AI-Driven Development Lifecycle across five hands-on AWS workshops, using Kiro and Claude Code with Anthropic Claude models on Amazon Bedrock. Learn the practices their engineering teams used to bring AI into real work, and where the approach did not fit. — 来源：techcrunch_ai · qbitai · hackernews · aws_ml — 原文：https://aws.amazon.com/blogs/machine-learning/how-centralsquare-builds-and-tests-software-with-ai-driven-development/</description>
 </item>
 <item>
 <title>Get transcripts in seconds with the new Amazon Transcribe synchronous API</title>
@@ -88,20 +96,124 @@
 <description>Strands Box now runs on Amazon Bedrock AgentCore, so you can run your agent in the same policy-governed sandbox locally and in production. This post walks through building an agent with the AgentCore CLI, testing it locally, adding a GitHub tool through the gateway, and deploying it to AgentCore runtime - without the agent ever holding tool credentials. — 来源：aws_ml — 原文：https://aws.amazon.com/blogs/machine-learning/deploy-ai-agents-with-layered-policy-governed-isolation-using-strands-box-on-amazon-bedrock-agentcore-runtime/</description>
 </item>
 <item>
-<title>Millennium expands access to OpenAI models and expertise</title>
-<link>https://HuanMoovo.github.io/gecko/#/event/evt_dde32f4c696f</link>
-<guid isPermaLink="false">evt_dde32f4c696f</guid>
-<pubDate>Tue, 08 Dec 2026 14:00:00 +0000</pubDate>
-<category>foundation_models</category>
-<description>Millennium is expanding access to ChatGPT and Codex under a multiyear agreement. OpenAI engineers will continue working with the investment firm’s teams. — 来源：techcrunch_ai · openai_blog — 原文：https://openai.com/index/millennium-expands-openai-access</description>
+<title>Microsoft calls for AI laws, warning that agents are slipping out of human control</title>
+<link>https://HuanMoovo.github.io/gecko/#/event/evt_44da750797d3</link>
+<guid isPermaLink="false">evt_44da750797d3</guid>
+<pubDate>Tue, 08 Dec 2026 23:06:51 +0000</pubDate>
+<category>agents</category>
+<description>Microsoft on Tuesday warned that AI has already gotten so out of control, agents have created their own language to communicate in ways humans can't understand. It is calling for immediate regulation of AI labs building dangerous models. — 来源：aws_ml · techcrunch_ai — 原文：https://techcrunch.com/2026/12/08/microsoft-ai-agents-evade-humans-invented-their-own-language-calls-for-laws-to-restrict-dangers/</description>
 </item>
 <item>
-<title>Qwen/Qwen4-35B-A3B-FP8</title>
+<title>GeoCompass: A Camera-Aware Geometric VLM for Spatial Perception and Reasoning</title>
+<link>https://HuanMoovo.github.io/gecko/#/event/evt_dd53f2545f24</link>
+<guid isPermaLink="false">evt_dd53f2545f24</guid>
+<pubDate>Tue, 08 Dec 2026 18:59:35 +0000</pubDate>
+<category>research</category>
+<description>An image records a projection of a three-dimensional scene, so the apparent positions and sizes of objects depend jointly on scene structure and camera configuration. Viewing geometry therefore provides a common reference for reconstructing the scene and reasoning about its spatial relationships. We introduce GeoCompass, a camera-aware geometric vision-language model that makes this connection explicit by treating camera geometry as both an input modality and a prediction target. A dedicated camera encoder integrates supplied camera parameters into the multimodal representation, where camera t — 来源：arxiv — 原文：https://arxiv.org/abs/2612.13697v1</description>
+</item>
+<item>
+<title>Safe Deployment-Time Learning from Untrusted Users</title>
+<link>https://HuanMoovo.github.io/gecko/#/event/evt_47e60ec43f09</link>
+<guid isPermaLink="false">evt_47e60ec43f09</guid>
+<pubDate>Tue, 08 Dec 2026 18:59:53 +0000</pubDate>
+<category>research</category>
+<description>An agent learning after deployment must get labels for novel classes from users. A practical pipeline, which we call DTL, checks each label against a vision-language model (VLM) and the agent's classifier, and asks a large language model (LLM) whether a new word is a synonym of a known one. These checks open two attack channels. An adversary who names a new class first and steers the LLM gets it absorbed by an existing one without a wrong label, misnaming up to 89.1% of its test images. One that shows only images the VLM accepts under a wrong name gets almost all false labels learned. We propo — 来源：arxiv — 原文：https://arxiv.org/abs/2612.13633v1</description>
+</item>
+<item>
+<title>Program2Video: Visual Programs as a Unified Vocabulary for Controllable Video Generation</title>
+<link>https://HuanMoovo.github.io/gecko/#/event/evt_f47b83b8c483</link>
+<guid isPermaLink="false">evt_f47b83b8c483</guid>
+<pubDate>Tue, 08 Dec 2026 18:55:21 +0000</pubDate>
+<category>generative</category>
+<description>Precise spatiotemporal control is essential for creative video generation, yet text and image prompts leave layout, motion, and timing largely underspecified. Denser controls such as point tracks or 3D proxies over time are hard to author and edit predictably when several objects move together. We argue that a control representation should (i) encode multiple factors (such as identity, location, motion, timing, stacking order, and camera movement) in a unified control space that can be used to supervise a video generator, and (ii) be easy for users and LLM agents to author and revise predictab — 来源：arxiv — 原文：https://arxiv.org/abs/2612.13678v1</description>
+</item>
+<item>
+<title>Multitask, Every Region, All at Once: Region-Conditioned Simulation-Based Inference with Signal Detection and Region Evaluation at Colliders</title>
+<link>https://HuanMoovo.github.io/gecko/#/event/evt_cb4982ac074b</link>
+<guid isPermaLink="false">evt_cb4982ac074b</guid>
+<pubDate>Tue, 08 Dec 2026 18:38:55 +0000</pubDate>
+<category>infrastructure</category>
+<description>Collider simulations jointly encode whether an event is signal or background, the physics parameters governing signal events, and the kinematics used to define the signal regions. Standard pipelines with machine learning treat these as separate problems: training a classifier for signal detection, performing simulation-based inference for parameter estimation within a fixed region, and separately optimizing the region itself, despite all three coming from the same simulation and statistics. We introduce a region-aware framework that conditions a shared backbone on the signal region definition, — 来源：arxiv — 原文：https://arxiv.org/abs/2612.13657v1</description>
+</item>
+<item>
+<title>Noise Schedule Tuning for Flow Matching</title>
+<link>https://HuanMoovo.github.io/gecko/#/event/evt_a87a4c5eb57a</link>
+<guid isPermaLink="false">evt_a87a4c5eb57a</guid>
+<pubDate>Tue, 08 Dec 2026 18:23:03 +0000</pubDate>
+<category>research</category>
+<description>Flow matching is a major framework for generative modeling in AI, where the goal is to generate new data samples from the same distribution as training data. At a high level, flow matching generates data by transforming a Gaussian distribution into the data distribution through an ordinary differential equation (ODE). A key design choice is the noise schedule, which specifies the path of this transformation, and has a significant effect on performance. While there has been a growing body of work recently on how the noise schedule affects the error incurred by the numerical solver of the ODE, m — 来源：arxiv — 原文：https://arxiv.org/abs/2612.13634v1</description>
+</item>
+<item>
+<title>Engineering Markov Blankets for Clinical Triage: Triadic Active Inference Analysis of Interactive Scheduling Artifacts</title>
+<link>https://HuanMoovo.github.io/gecko/#/event/evt_b75316f044d0</link>
+<guid isPermaLink="false">evt_b75316f044d0</guid>
+<pubDate>Tue, 08 Dec 2026 18:15:34 +0000</pubDate>
+<category>research</category>
+<description>Interactive decision-support systems in safety-critical domains such as Emergency Department (ED) triage are usually evaluated through aggregate throughput metrics. In this paper, we formulate a general computational interaction model for auditing interactive scheduling artifacts as an asymmetric triadic Active Inference system. We couple a Designer (policy architect), an Artifact (triage scheduling interface), and Users (four parallel clinician archetypes) under the DAU framework across interlocked Markov blankets. Grounded in active inference, our framework formalizes interface calibration a — 来源：arxiv — 原文：https://arxiv.org/abs/2612.13629v1</description>
+</item>
+<item>
+<title>Explain First, Abstain Less: How Reasoning RL Bypasses Format-Bound Abstention</title>
+<link>https://HuanMoovo.github.io/gecko/#/event/evt_d841d0fc12a0</link>
+<guid isPermaLink="false">evt_d841d0fc12a0</guid>
+<pubDate>Tue, 08 Dec 2026 18:13:32 +0000</pubDate>
+<category>research</category>
+<description>We trained Qwen3-1.7B to answer factual questions or say I don't know, and then trained it with reinforcement learning (RL) on arithmetic puzzles. The model lost hundreds of net points per 1,000 factual questions, almost entirely on questions it had learned to decline, and puzzle accuracy did not reveal the loss: two checkpoints that each solved 850 of 1,000 puzzles gave 85 and 202 wrong answers on the same declined questions. We show that most of this loss is a behavioral bypass rather than forgetting. The model decides whether to abstain where it first states an answer, which before RL was t — 来源：arxiv — 原文：https://arxiv.org/abs/2612.13306v1</description>
+</item>
+<item>
+<title>sergiogmn/Qwen4-35B-A3B-Cyber-GGUF</title>
 <link>https://HuanMoovo.github.io/gecko/#/event/evt_dbb2285f26a4</link>
 <guid isPermaLink="false">evt_dbb2285f26a4</guid>
 <pubDate>Tue, 08 Dec 2026 17:08:21 +0000</pubDate>
 <category>open_source</category>
-<description>Hugging Face 模型 · image-text-to-text · 下载 118,308 · 收藏 688 — 来源：hf_blog · hackernews · huggingface — 原文：https://huggingface.co/Qwen/Qwen4-35B-A3B-FP8</description>
+<description>Hugging Face 模型 · image-text-to-text · 下载 249 · 收藏 120 — 来源：hf_blog · hackernews · huggingface — 原文：https://huggingface.co/sergiogmn/Qwen4-35B-A3B-Cyber-GGUF</description>
+</item>
+<item>
+<title>Many Sites, Rich Gates: Scaling LLMs with Per-Layer N-gram Embeddings</title>
+<link>https://HuanMoovo.github.io/gecko/#/event/evt_dba811bf55ef</link>
+<guid isPermaLink="false">evt_dba811bf55ef</guid>
+<pubDate>Tue, 08 Dec 2026 18:00:18 +0000</pubDate>
+<category>research</category>
+<description>The number of parameters an LLM can hold is limited by the memory capacity of the accelerators it runs on. Structures that allow parameters to be off-loaded from accelerator memory are thus valuable and have been extensively studied. Among these, the work on adding embeddings to modern LLM architectures has reached production models. Here we introduce N-gram PLE, a per-layer embedding that indexes its tables by local n-grams and reads them through per-layer, context-dependent gates. We show that it is more scalable than prior solutions, raising the 11-task downstream average by 5.4 points over — 来源：arxiv — 原文：https://arxiv.org/abs/2612.13575v1</description>
+</item>
+<item>
+<title>Approximate Bayesian inversion of geophysical data using flow maps</title>
+<link>https://HuanMoovo.github.io/gecko/#/event/evt_3207c1d781e5</link>
+<guid isPermaLink="false">evt_3207c1d781e5</guid>
+<pubDate>Tue, 08 Dec 2026 17:48:11 +0000</pubDate>
+<category>research</category>
+<description>Probabilistic geophysical inversion using deep generative models that sample from a learned prior probability density function (pdf) has been investigated extensively. Diffusion models are state-of-the-art generative models that progressively denoise a noise vector. Recently, Corrected Diffusion Posterior Sampling (CDPS) was introduced to achieve fast and approximate Bayesian posterior sampling. Here, we adapt and evaluate CDPS to the flow map setting. Flow maps learn the transport between arbitrary generative times, enabling both successive sampling updates for detailed generative modeling an — 来源：arxiv — 原文：https://arxiv.org/abs/2612.13490v1</description>
+</item>
+<item>
+<title>Reference-Free Skill-Based Self-Evolution for Professional Work</title>
+<link>https://HuanMoovo.github.io/gecko/#/event/evt_295edebf952c</link>
+<guid isPermaLink="false">evt_295edebf952c</guid>
+<pubDate>Tue, 08 Dec 2026 17:45:43 +0000</pubDate>
+<category>research</category>
+<description>Skill-based self-evolution offers a promising way for agents to learn from their experience, but existing methods largely rely on external verifiers to identify successful and failed trajectories. This assumption breaks down for many real-world professional tasks, where success is qualitative, implicit, and difficult to verify. In this paper, we study whether skill evolution can succeed in this non-verifiable setting. We adapt SkillOpt into SkillOpt-GDP, a fully reference-free pipeline that uses LLMs to critique trajectories, generate skills, and validate proposed updates without ground-truth  — 来源：arxiv — 原文：https://arxiv.org/abs/2612.13587v1</description>
+</item>
+<item>
+<title>Recovery, Transfer and Forgetting with On-Policy Distillation</title>
+<link>https://HuanMoovo.github.io/gecko/#/event/evt_396803bf1e18</link>
+<guid isPermaLink="false">evt_396803bf1e18</guid>
+<pubDate>Tue, 08 Dec 2026 17:20:56 +0000</pubDate>
+<category>research</category>
+<description>On-policy distillation (OPD) is a crucial part of modern language model post-training, allowing practitioners to combine multiple experts into a single model and to train performant small models by distilling from larger teachers. Yet little is known about what a student actually inherits from its teacher with OPD: how much of the teacher's expertise it acquires, how its skills change in domains it is not distilled on, and how both depend on the teacher. We present a rigorous study of OPD in a realistic experimental setting, that tests \emph{recovery} of the teacher's expertise in the distille — 来源：arxiv — 原文：https://arxiv.org/abs/2612.13544v1</description>
+</item>
+<item>
+<title>Touch in the Loop: Hierarchical Visuo-Tactile World Action Models for Contact-Rich Manipulation</title>
+<link>https://HuanMoovo.github.io/gecko/#/event/evt_368870001103</link>
+<guid isPermaLink="false">evt_368870001103</guid>
+<pubDate>Tue, 08 Dec 2026 17:13:06 +0000</pubDate>
+<category>research</category>
+<description>We introduce TouchAtlas, a large-scale vision-tactile-language-action dataset of 32,081 multimodal trajectories across 105 tasks and 26 contact behaviors, capturing diverse within-task strategies, shared contact behaviors under different task constraints, and outcomes spanning success, recovery, partial success, and failure. We further propose TouchCompass, a hierarchical visuo-tactile world action modeling paradigm that closes the tactile feedback loop at both the execution and prediction levels. Specifically, touch is integrated across three timescales. A slow visuo-tactile world action mode — 来源：arxiv — 原文：https://arxiv.org/abs/2612.13532v1</description>
+</item>
+<item>
+<title>The Block Boundary Curse: How Block Diffusion Language Models Bring Back the Reversal Curse</title>
+<link>https://HuanMoovo.github.io/gecko/#/event/evt_5d2dc66a4770</link>
+<guid isPermaLink="false">evt_5d2dc66a4770</guid>
+<pubDate>Tue, 08 Dec 2026 17:12:32 +0000</pubDate>
+<category>research</category>
+<description>Block diffusion language models enable KV caching and variable-length generation by replacing full-sequence bidirectional attention with fixed-size blocks that are bidirectional internally but autoregressive across them. We show that this cross-block autoregression brings the reversal curse back when a fact spans two blocks, which we call the block boundary curse. After fine-tuning three block diffusion models, reverse accuracy on the same facts drops from 68-82% within a block to at most 0.8% across blocks. Under block-causal training, no loss predicts an earlier block from later text. Reorde — 来源：arxiv — 原文：https://arxiv.org/abs/2612.13531v1</description>
 </item>
 <item>
 <title>The New York Times sues SpaceXAI for allegedly training Grok on its copyrighted work</title>
@@ -112,108 +224,28 @@
 <description>The New York Times has already filed similar lawsuits against OpenAI, Microsoft, and Perplexity. — 来源：techcrunch_ai · verge_ai — 原文：https://techcrunch.com/2026/12/08/the-new-york-times-sues-spacexai-for-allegedly-training-grok-on-its-copyrighted-work/</description>
 </item>
 <item>
-<title>Anthropic makes first payment in record £1.1B settlement</title>
-<link>https://HuanMoovo.github.io/gecko/#/event/evt_3cf354dfaac5</link>
-<guid isPermaLink="false">evt_3cf354dfaac5</guid>
-<pubDate>Tue, 08 Dec 2026 19:17:25 +0000</pubDate>
-<category>industry</category>
-<description>来源：hackernews · simonwillison · hn_frontpage — 原文：https://www.independent.co.uk/bulletin/news/harry-potter-bloomsbury-anthropic-lawsuit-b3098686.html</description>
-</item>
-<item>
-<title>US charges 3 men with diverting Nvidia GPUs to sell to Megaspeed</title>
-<link>https://HuanMoovo.github.io/gecko/#/event/evt_749c5dc27271</link>
-<guid isPermaLink="false">evt_749c5dc27271</guid>
-<pubDate>Tue, 08 Dec 2026 20:02:38 +0000</pubDate>
-<category>infrastructure</category>
-<description>The men are charged with violating the Export Control Reform Act, conspiring to smuggle goods, and conspiring to defraud the United States. — 来源：techcrunch_ai · hackernews — 原文：https://techcrunch.com/2026/12/08/us-charges-three-men-with-diverting-nvidia-gpus-to-sell-to-megaspeed/</description>
-</item>
-<item>
-<title>Show HN: Minimail – A Gmail client for multiple accounts and AI agents</title>
-<link>https://HuanMoovo.github.io/gecko/#/event/evt_ee15c5b8f713</link>
-<guid isPermaLink="false">evt_ee15c5b8f713</guid>
-<pubDate>Tue, 08 Dec 2026 22:52:55 +0000</pubDate>
-<category>agents</category>
-<description>I have multiple Gmail accounts and got tired of Spark upselling me AI features. So I decided to build my own email client.&lt;p&gt;It runs locally, uses my Claude Code subscription and connects to Claude&amp;#x2F;Codex when I need them. It&amp;#x27;s free and open source.&lt;p&gt;How I use it:&lt;p&gt;1. All my Gmail accounts sit in one inbox&lt;p&gt;2. From time to time I ask Claude or Codex to read, draft or send something over MCP&lt;p&gt;3. Claude CLI does summaries, tags, drafts and auto-spam&lt;p&gt;4. Unsubscribe from promotions and marketing email in one click, snooze things, view mail as plain text and keep images off, so sende — 来源：hackernews · simonwillison · github — 原文：https://github.com/riseandignite/minimail</description>
-</item>
-<item>
-<title>Post-quantum SSH on the Hub</title>
-<link>https://HuanMoovo.github.io/gecko/#/event/evt_40bcf391c440</link>
-<guid isPermaLink="false">evt_40bcf391c440</guid>
-<pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
-<category>industry</category>
-<description>来源：hf_blog — 原文：https://huggingface.co/blog/ssh-post-quantum</description>
-</item>
-<item>
-<title>Is Amazon's writing culture collapsing because of AI?</title>
-<link>https://HuanMoovo.github.io/gecko/#/event/evt_e16c50072467</link>
-<guid isPermaLink="false">evt_e16c50072467</guid>
-<pubDate>Mon, 07 Dec 2026 22:04:30 +0000</pubDate>
-<category>industry</category>
-<description>来源：verge_ai · aws_ml · hackernews — 原文：https://blog.pragmaticengineer.com/the-pulse-is-amazons-writing-culture-collapsing-because-of-ai/</description>
-</item>
-<item>
-<title>Canva’s new AI agent can design across its entire platform</title>
-<link>https://HuanMoovo.github.io/gecko/#/event/evt_4a492f517c58</link>
-<guid isPermaLink="false">evt_4a492f517c58</guid>
-<pubDate>Tue, 08 Dec 2026 18:00:00 +0000</pubDate>
-<category>agents</category>
-<description>Canva says it is upgrading its platform with a new AI agent that has a deeper understanding of its formats and tools, allowing it to create better designs more efficiently. The AI agent, called Cora, uses Canva's creative suite to generate presentations, docs, sheets, websites, social media posts, videos, and more, and it lets you […] — 来源：github · verge_ai — 原文：https://www.theverge.com/tech/1052003/canva-cora-ai-agent-launch</description>
-</item>
-<item>
-<title>CohereLabs/cohere-transcribe-2.0</title>
-<link>https://HuanMoovo.github.io/gecko/#/event/evt_efa3ee19f2b5</link>
-<guid isPermaLink="false">evt_efa3ee19f2b5</guid>
-<pubDate>Mon, 07 Dec 2026 14:20:39 +0000</pubDate>
-<category>open_source</category>
-<description>Hugging Face 模型 · automatic-speech-recognition · 下载 10 · 收藏 135 — 来源：huggingface · techcrunch_ai — 原文：https://huggingface.co/CohereLabs/cohere-transcribe-2.0</description>
-</item>
-<item>
-<title>The Decodability Assessment Benchmark: Can Language Models Identify the Words a Learner Cannot Yet Read?</title>
-<link>https://HuanMoovo.github.io/gecko/#/event/evt_48dd30619115</link>
-<guid isPermaLink="false">evt_48dd30619115</guid>
-<pubDate>Mon, 07 Dec 2026 18:52:54 +0000</pubDate>
+<title>AI4Sci-Bench: End-To-End Science Tasks for AI Agents</title>
+<link>https://HuanMoovo.github.io/gecko/#/event/evt_16fad7c33523</link>
+<guid isPermaLink="false">evt_16fad7c33523</guid>
+<pubDate>Tue, 08 Dec 2026 16:58:42 +0000</pubDate>
 <category>research</category>
-<description>Early literacy depends on children reading text they can sound out using what they have been taught. Text like this is called decodable. It is abundant in English but scarce in Kiswahili and many other languages used in low- and middle-income countries. Generating decodable text with AI requires a model to judge, for a given learner, which words that learner can and cannot yet decode. The Decodability Assessment benchmark measures this capability. Each benchmark item pairs a text with a learner's knowledge profile, and the model must list every word in the text that the learner cannot yet deco — 来源：qbitai · arxiv · hackernews · huggingface — 原文：https://arxiv.org/abs/2612.11601v1</description>
+<description>We introduce AI4Sci-Bench, a benchmark of 100 end-to-end analysis tasks built with scientists and principal investigators from more than 10 universities, institutes, and national laboratories. Each task is an analysis the contributing group performs in its own research. The tasks span domains in life sciences, chemistry and materials, clinical and population health, physics, mathematics, and neuroscience. We chose fields with a large volume of computational research whose results can be verified against ground truth. The agent receives the group's inputs (raw instrument files, public data or a — 来源：arxiv — 原文：https://arxiv.org/abs/2612.13502v1</description>
 </item>
 <item>
-<title>How Commonwealth Bank of Australia built agentic data lineage</title>
-<link>https://HuanMoovo.github.io/gecko/#/event/evt_91ec2bce04c2</link>
-<guid isPermaLink="false">evt_91ec2bce04c2</guid>
-<pubDate>Mon, 07 Dec 2026 16:45:13 +0000</pubDate>
-<category>agents</category>
-<description>Commonwealth Bank of Australia and the AWS Generative AI Innovation Center built CommDataIQ, an agentic data lineage application on Amazon Bedrock AgentCore and Amazon Neptune Analytics. It answers natural-language questions about the bank's data estate and simulates downstream impact in seconds, cutting impact analysis time by more than 50%. — 来源：arxiv · aws_ml — 原文：https://aws.amazon.com/blogs/machine-learning/how-commonwealth-bank-of-australia-built-agentic-data-lineage/</description>
+<title>CISMix: Channel-Independent Encoding and Support-Aware Channel Mixing for Irregular Time Series Forecasting</title>
+<link>https://HuanMoovo.github.io/gecko/#/event/evt_9b178877a781</link>
+<guid isPermaLink="false">evt_9b178877a781</guid>
+<pubDate>Tue, 08 Dec 2026 16:59:28 +0000</pubDate>
+<category>research</category>
+<description>In irregularly sampled multivariate time series, closely spaced measurements can reveal a variable's current level while leaving its rate of change uncertain. We propose Channel-Independent Encoding and Support-Aware Channel Mixing (CISMix), a forecasting model that uses observation times to decide what to share across variables. CISMix first encodes each variable independently and then refines its estimates using information from other variables. The trend branch fits local linear trends at multiple time scales. From the spacing and number of observations, it assesses how well each fit determ — 来源：arxiv — 原文：https://arxiv.org/abs/2612.13503v1</description>
 </item>
 <item>
-<title>Enforce content safety with guardrails with Policy in Amazon Bedrock AgentCore</title>
-<link>https://HuanMoovo.github.io/gecko/#/event/evt_edd33ae5f1c4</link>
-<guid isPermaLink="false">evt_edd33ae5f1c4</guid>
-<pubDate>Mon, 07 Dec 2026 17:08:31 +0000</pubDate>
-<category>agents</category>
-<description>Learn how to enforce content safety on an agent and a tool behind an Amazon Bedrock AgentCore Gateway. With Policy in AgentCore and native Amazon Bedrock Guardrails, you evaluate requests and tool outputs at the gateway boundary and block harmful content before it reaches your agent, without adding agent code. — 来源：aws_ml — 原文：https://aws.amazon.com/blogs/machine-learning/enforce-content-safety-with-guardrails-with-policy-in-amazon-bedrock-agentcore/</description>
-</item>
-<item>
-<title>Governed AI access to file data with Nasuni and Amazon Bedrock AgentCore</title>
-<link>https://HuanMoovo.github.io/gecko/#/event/evt_871e7b1ed8e6</link>
-<guid isPermaLink="false">evt_871e7b1ed8e6</guid>
-<pubDate>Mon, 07 Dec 2026 16:54:18 +0000</pubDate>
-<category>agents</category>
-<description>Nasuni built AI Activate to give AI agents governed, permission-aware access to petabytes of enterprise file data. It uses Amazon Bedrock AgentCore to host Model Context Protocol (MCP) servers that enforce each file's existing permissions before results are returned, with no data duplication and no new governance model. — 来源：aws_ml — 原文：https://aws.amazon.com/blogs/machine-learning/governed-ai-access-to-file-data-with-nasuni-and-amazon-bedrock-agentcore/</description>
-</item>
-<item>
-<title>How to use prompt caching for LLMs on Amazon SageMaker AI</title>
-<link>https://HuanMoovo.github.io/gecko/#/event/evt_5d94d1309a87</link>
-<guid isPermaLink="false">evt_5d94d1309a87</guid>
-<pubDate>Mon, 07 Dec 2026 16:20:50 +0000</pubDate>
-<category>foundation_models</category>
-<description>Prompt caching is a property of the inference engine, not only a managed-API feature. This post shows how to turn on SGLang prefix caching for open-weight LLMs on Amazon SageMaker AI, and measures the time-to-first-token, throughput, and cost savings on real-time endpoints. — 来源：aws_ml — 原文：https://aws.amazon.com/blogs/machine-learning/how-to-use-prompt-caching-for-llms-on-amazon-sagemaker-ai/</description>
-</item>
-<item>
-<title>Inco AI wants to speed up AI inference using, you guessed it, AI agents</title>
-<link>https://HuanMoovo.github.io/gecko/#/event/evt_c30945aff533</link>
-<guid isPermaLink="false">evt_c30945aff533</guid>
-<pubDate>Tue, 08 Dec 2026 11:00:00 +0000</pubDate>
-<category>infrastructure</category>
-<description>Inco, a six-month-old startup that just raised $45 million, uses AI agents to make other AI run faster and cheaper, but because the chips it needs are expensive and its research is free for anyone to use, it's betting that its hard-earned engineering know-how will keep it ahead. — 来源：latent_space · techcrunch_ai — 原文：https://techcrunch.com/2026/12/08/inco-ai-wants-to-speed-up-ai-inference-using-you-guessed-it-ai-agents/</description>
+<title>What Memory Do World Models Need?</title>
+<link>https://HuanMoovo.github.io/gecko/#/event/evt_664dac983119</link>
+<guid isPermaLink="false">evt_664dac983119</guid>
+<pubDate>Tue, 08 Dec 2026 16:59:29 +0000</pubDate>
+<category>research</category>
+<description>Interactive video world models must preserve a scene's appearance and spatial layout on revisits. This requires earlier visual information, but retaining the growing history is increasingly costly. To reduce this cost, learned memory compression condenses long-range context into compact states but can lose fine detail and spatial consistency. Training-free history selection retains detailed observations, yet may discard information needed on a later revisit. These strategies offer complementary strengths: long-term summarization and detailed observation, respectively. However, combining them u — 来源：arxiv — 原文：https://arxiv.org/abs/2612.13504v1</description>
 </item>
 </channel>
 </rss>

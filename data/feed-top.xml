@@ -5,15 +5,143 @@
 <link>https://HuanMoovo.github.io/gecko/</link>
 <description>按事件热度筛选：独立来源越多越靠前（半衰期 18h）</description>
 <language>zh-cn</language>
-<lastBuildDate>Thu, 10 Dec 2026 02:03:21 +0000</lastBuildDate>
+<lastBuildDate>Thu, 10 Dec 2026 19:06:35 +0000</lastBuildDate>
 <atom:link href="https://HuanMoovo.github.io/gecko/data/feed-top.xml" rel="self" type="application/rss+xml"/>
 <item>
-<title>We’re co-designing an AI research assistant for policymakers.</title>
+<title>AlphaFold Kinome: Mapping the internal wiring of the cell</title>
 <link>https://HuanMoovo.github.io/gecko/#/event/evt_84c676fec84a</link>
 <guid isPermaLink="false">evt_84c676fec84a</guid>
-<pubDate>Wed, 09 Dec 2026 17:00:00 +0000</pubDate>
+<pubDate>Thu, 10 Dec 2026 18:58:37 +0000</pubDate>
+<category>science</category>
+<description>AlphaFold Kinome uses 3D protein structure to map how cells send signals across six species. — 来源：google_ai_blog · hackernews · deepmind_blog · techcrunch_ai · latent_space · github — 原文：https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell/</description>
+</item>
+<item>
+<title>Investing in San Francisco</title>
+<link>https://HuanMoovo.github.io/gecko/#/event/evt_5e10a11d0cd5</link>
+<guid isPermaLink="false">evt_5e10a11d0cd5</guid>
+<pubDate>Thu, 10 Dec 2026 15:00:00 +0000</pubDate>
+<category>infrastructure</category>
+<description>OpenAI is committing up to $100 million in loans to the Housing Accelerator Fund. The goal is to help stalled housing projects in San Francisco break ground. — 来源：mit_tr_ai · openai_blog · qbitai — 原文：https://openai.com/index/investing-in-san-francisco-housing</description>
+</item>
+<item>
+<title>Gemini in Chrome can now automatically apply saved AI skills</title>
+<link>https://HuanMoovo.github.io/gecko/#/event/evt_462c3e4ce92d</link>
+<guid isPermaLink="false">evt_462c3e4ce92d</guid>
+<pubDate>Thu, 10 Dec 2026 18:49:39 +0000</pubDate>
+<category>foundation_models</category>
+<description>You can now have Chrome automatically apply skills, chat with Gemini to create a skill, and add reference files alongside your instructions. — 来源：techcrunch_ai · verge_ai · hackernews · latent_space — 原文：https://techcrunch.com/2026/12/10/gemini-in-chrome-can-now-automatically-apply-saved-ai-skills/</description>
+</item>
+<item>
+<title>How GUESS builds shoppable looks with Amazon Bedrock</title>
+<link>https://HuanMoovo.github.io/gecko/#/event/evt_3539a2a00d2b</link>
+<guid isPermaLink="false">evt_3539a2a00d2b</guid>
+<pubDate>Thu, 10 Dec 2026 16:52:43 +0000</pubDate>
+<category>industry</category>
+<description>GUESS built a virtual styling assistant on Amazon Bedrock that turns open-ended requests like "a date night outfit that sparkles" into complete, shoppable looks from its live catalog. This post describes the architecture: an inspectable JSON search plan, hybrid retrieval with progressive fallback, and validation of the selected products. — 来源：techcrunch_ai · hackernews · aws_ml — 原文：https://aws.amazon.com/blogs/machine-learning/how-guess-builds-shoppable-looks-with-amazon-bedrock/</description>
+</item>
+<item>
+<title>Amazon SageMaker AI now announces integration with AWS Glue Data Catalog and AWS Context</title>
+<link>https://HuanMoovo.github.io/gecko/#/event/evt_2a21f106b4b7</link>
+<guid isPermaLink="false">evt_2a21f106b4b7</guid>
+<pubDate>Thu, 10 Dec 2026 18:52:09 +0000</pubDate>
 <category>research</category>
-<description>Google is co-designing Policy Compass, an AI assistant to help policymakers test draft policies in South Africa. Get the details. — 来源：google_ai_blog · hackernews · deepmind_blog · techcrunch_ai · latent_space — 原文：https://blog.google/innovation-and-ai/models-and-research/google-research/policy-compass-south-africa-ai-research/</description>
+<description>Amazon SageMaker AI now integrates with AWS Glue Data Catalog and AWS Context. Teams can discover, govern, and reuse models, feature groups, evaluators, and datasets alongside their data assets, using the same catalog, permissions, and lineage they already use for analytics. — 来源：verge_ai · aws_ml — 原文：https://aws.amazon.com/blogs/machine-learning/amazon-sagemaker-ai-now-announces-integration-with-aws-glue-data-catalog-and-aws-context/</description>
+</item>
+<item>
+<title>Accurate, robust transcription for real-world audio</title>
+<link>https://HuanMoovo.github.io/gecko/#/event/evt_e3773e5db6a6</link>
+<guid isPermaLink="false">evt_e3773e5db6a6</guid>
+<pubDate>Thu, 10 Dec 2026 17:22:06 +0000</pubDate>
+<category>industry</category>
+<description>来源：huggingface · hackernews · deepmind_blog · github — 原文：https://deepmind.google/blog/accurate-robust-transcription-for-real-world-audio/</description>
+</item>
+<item>
+<title>From approval to enforcement: How Hyland and AWS built AI agent governance with AgentCore</title>
+<link>https://HuanMoovo.github.io/gecko/#/event/evt_26970ce8864b</link>
+<guid isPermaLink="false">evt_26970ce8864b</guid>
+<pubDate>Thu, 10 Dec 2026 17:02:23 +0000</pubDate>
+<category>agents</category>
+<description>Hyland and AWS built and tested a prototype on Amazon Bedrock AgentCore that gives each AI agent version a signed, committee-approved passport and checks it on every call. See what a passport is, how a call passes two governance checkpoints, and how to pause or revoke one agent version without stopping the others. — 来源：arxiv · aws_ml — 原文：https://aws.amazon.com/blogs/machine-learning/from-approval-to-enforcement-how-hyland-and-aws-built-ai-agent-governance-with-agentcore/</description>
+</item>
+<item>
+<title>Open, Standardized Reporting for the EU AI Office’s Harmful Manipulation Evaluations</title>
+<link>https://HuanMoovo.github.io/gecko/#/event/evt_40bcf391c440</link>
+<guid isPermaLink="false">evt_40bcf391c440</guid>
+<pubDate>Thu, 10 Dec 2026 18:37:56 +0000</pubDate>
+<category>robotics</category>
+<description>来源：hf_blog — 原文：https://huggingface.co/blog/evaleval-eu-ai-office</description>
+</item>
+<item>
+<title>Accelerate data preparation with the Amazon SageMaker AI optimizer</title>
+<link>https://HuanMoovo.github.io/gecko/#/event/evt_d7b7ff246148</link>
+<guid isPermaLink="false">evt_d7b7ff246148</guid>
+<pubDate>Thu, 10 Dec 2026 17:09:29 +0000</pubDate>
+<category>agents</category>
+<description>Amazon SageMaker AI optimizer is an agent-guided experience that takes you from a task description to training-ready data. This post walks through the data preparation stage: generating synthetic labeled data, scoring its quality, labeling with confidence, deduplicating and formatting, then fine-tuning a small model to test the dataset. — 来源：arxiv · aws_ml — 原文：https://aws.amazon.com/blogs/machine-learning/accelerate-data-preparation-with-the-amazon-sagemaker-ai-optimizer/</description>
+</item>
+<item>
+<title>Our work with the Farm Bureau to support U.S. farmers</title>
+<link>https://HuanMoovo.github.io/gecko/#/event/evt_1db7d8237c51</link>
+<guid isPermaLink="false">evt_1db7d8237c51</guid>
+<pubDate>Thu, 10 Dec 2026 17:00:00 +0000</pubDate>
+<category>infrastructure</category>
+<description>We’re working with the American Farm Bureau Federation to back rural startups, offer no-cost training, and hear directly from farmers. — 来源：google_ai_blog — 原文：https://blog.google/innovation-and-ai/infrastructure-and-cloud/global-network/american-farm-bureau-federation-partnership/</description>
+</item>
+<item>
+<title>Former product chief at X launches trust infrastructure startup called Foil</title>
+<link>https://HuanMoovo.github.io/gecko/#/event/evt_2343c14ddcd1</link>
+<guid isPermaLink="false">evt_2343c14ddcd1</guid>
+<pubDate>Thu, 10 Dec 2026 19:06:11 +0000</pubDate>
+<category>industry</category>
+<description>A new startup seeks to help companies tell the difference between good bots and bad bots, as agents increasingly become integrated into the flow of digital life. — 来源：techcrunch_ai · arxiv · hackernews · latent_space · github · qbitai — 原文：https://techcrunch.com/2026/12/09/former-product-chief-at-x-launches-trust-infrastructure-startup-called-foil/</description>
+</item>
+<item>
+<title>EvoHint: Evolving Agent Harnesses through a Learnable Hint Generator</title>
+<link>https://HuanMoovo.github.io/gecko/#/event/evt_7f70ff4c5990</link>
+<guid isPermaLink="false">evt_7f70ff4c5990</guid>
+<pubDate>Wed, 09 Dec 2026 17:59:42 +0000</pubDate>
+<category>research</category>
+<description>Natural-language hints can guide language-model agent training, but their usefulness depends on the agent's current policy and can change as learning progresses. A central challenge is therefore to adapt hints to the evolving agent using feedback from task outcomes. We introduce EvoHint, a framework that jointly trains an agent and a dedicated generator of reflective hints: guidance conditioned on the agent's own attempt and optimized using rewards from subsequent hint-conditioned attempts. The generator draws on a persistent memory of effective hints, adapting retrieved hints to the observed  — 来源：verge_ai · arxiv · aws_ml — 原文：https://arxiv.org/abs/2612.15347v1</description>
+</item>
+<item>
+<title>Atlas-Patent: Developing a High-Fidelity Search Agent for Patent Practice</title>
+<link>https://HuanMoovo.github.io/gecko/#/event/evt_c68ece78ace0</link>
+<guid isPermaLink="false">evt_c68ece78ace0</guid>
+<pubDate>Thu, 10 Dec 2026 13:03:40 +0000</pubDate>
+<category>agents</category>
+<description>We introduce Atlas-Patent, a high-fidelity agentic search system that we developed and deployed to support complex, constraint-driven searches in patent practice. Here, fidelity goes beyond conventional retrieval precision: it refers to faithful adherence to user-specified constraints, judgments grounded in the original source text, and verifiable supporting evidence. In this report, we trace the development journey from a 12-week patent attorney study to domain-specific technical tailoring, controlled evaluation, and real-world validation through a closed beta. We demonstrate how expert-ident — 来源：arxiv · aws_ml · github — 原文：https://arxiv.org/abs/2612.15137v1</description>
+</item>
+<item>
+<title>Meet the man who designed Anthropic’s wild corporate structure</title>
+<link>https://HuanMoovo.github.io/gecko/#/event/evt_2b3c72b7cea8</link>
+<guid isPermaLink="false">evt_2b3c72b7cea8</guid>
+<pubDate>Thu, 10 Dec 2026 17:04:23 +0000</pubDate>
+<category>industry</category>
+<description>Today, I’m talking with Noah Feldman, the Harvard Law professor who helped design Anthropic’s extremely unusual corporate structure, which features a Long-Term Benefit Trust (LTBT) that can hire and fire the majority of the board, a single share of stock owned by the seven founders in an LLC, and a failsafe mechanism that allows the […] — 来源：hackernews · verge_ai — 原文：https://www.theverge.com/podcast/1049441/anthropic-ai-structure-noah-feldman-corporate-governance-ipo-control-dario-amodei</description>
+</item>
+<item>
+<title>Nscale’s Anthropic data center on hold as Nvidia’s austerity bites</title>
+<link>https://HuanMoovo.github.io/gecko/#/event/evt_77e51cc4a09c</link>
+<guid isPermaLink="false">evt_77e51cc4a09c</guid>
+<pubDate>Thu, 10 Dec 2026 16:39:16 +0000</pubDate>
+<category>industry</category>
+<description>Nvidia's austerity era appears to be hitting Nscale, which says it's halting construction at a data center being built for Anthropic. — 来源：techcrunch_ai · hackernews — 原文：https://techcrunch.com/2026/12/10/nscales-anthropic-data-center-on-hold-as-nvidias-austerity-bites/</description>
+</item>
+<item>
+<title>Would Firms Adopt LLM Pricing Agents? Algorithm-Choice Equilibria, Punishment Tests and Finite-Horizon Play</title>
+<link>https://HuanMoovo.github.io/gecko/#/event/evt_8f15e3915103</link>
+<guid isPermaLink="false">evt_8f15e3915103</guid>
+<pubDate>Wed, 09 Dec 2026 17:17:39 +0000</pubDate>
+<category>foundation_models</category>
+<description>Large language model (LLM) agents are entering algorithmic pricing. We study specific LLM deployments, each defined by a model, an objective prompt and a market-history format, in repeated Bertrand duopolies with homogeneous goods, and ask three game-theoretic questions. First, would firms choose them? We estimate a game in which firms choose among twelve pricing algorithms, four deployments and eight tuned standard methods, and compute all its Nash equilibria. Replacing a standard method by Gemini reading period-by-period histories (GR) raises profit significantly only if the replaced method  — 来源：techcrunch_ai · verge_ai · arxiv — 原文：https://arxiv.org/abs/2612.15329v1</description>
+</item>
+<item>
+<title>When Nvidia sneezes, SoftBank catches a cold</title>
+<link>https://HuanMoovo.github.io/gecko/#/event/evt_cda57030a0e5</link>
+<guid isPermaLink="false">evt_cda57030a0e5</guid>
+<pubDate>Thu, 10 Dec 2026 18:27:54 +0000</pubDate>
+<category>industry</category>
+<description>来源：nvidia_blog · verge_ai · techcrunch_ai · hackernews — 原文：https://www.ft.com/content/a98a4af0-9f26-4fb2-ba76-faa34188b82a</description>
 </item>
 <item>
 <title>[Dataset] AmphionLive/EmiliaDuplex</title>
@@ -24,20 +152,12 @@
 <description>Hugging Face 数据集 · 下载 4,356 · 收藏 160 — 来源：arxiv · arstechnica_ai · verge_ai · huggingface · simonwillison — 原文：https://huggingface.co/datasets/AmphionLive/EmiliaDuplex</description>
 </item>
 <item>
-<title>AgentCore payments now supports agentic commerce, with Stripe, PayPal and Amazon Pay</title>
-<link>https://HuanMoovo.github.io/gecko/#/event/evt_c68ece78ace0</link>
-<guid isPermaLink="false">evt_c68ece78ace0</guid>
-<pubDate>Wed, 09 Dec 2026 17:59:36 +0000</pubDate>
-<category>agents</category>
-<description>AgentCore payments, a capability of Amazon Bedrock AgentCore, now supports agentic commerce. Merchants can build shopping agents that complete a sale inside a chat window, with Stripe, PayPal, and Amazon Pay at launch, while the buyer approves every charge. — 来源：arxiv · aws_ml — 原文：https://aws.amazon.com/blogs/machine-learning/agentcore-payments-now-supports-agentic-commerce-with-stripe-paypal-and-amazon-pay/</description>
-</item>
-<item>
-<title>Nvidia has reduced CEO Jensen Huang’s salary to $1</title>
-<link>https://HuanMoovo.github.io/gecko/#/event/evt_cda57030a0e5</link>
-<guid isPermaLink="false">evt_cda57030a0e5</guid>
-<pubDate>Thu, 10 Dec 2026 00:38:34 +0000</pubDate>
-<category>industry</category>
-<description>In an 8-K notice filed after the closing bell on Wednesday, the company announced that CEO Jensen Huang's salary would be reduced to $1 through the end of the fiscal year. — 来源：nvidia_blog · verge_ai · techcrunch_ai · hackernews — 原文：https://techcrunch.com/2026/12/09/nvidia-has-reduced-jensen-huangs-salary-to-1/</description>
+<title>[AINews] The Race for the Personal Superintelligence: Muse ~30M MAU, 32% D14 Retention, beating ChatGPT, Muse Charm positive reviews</title>
+<link>https://HuanMoovo.github.io/gecko/#/event/evt_550e879ddd76</link>
+<guid isPermaLink="false">evt_550e879ddd76</guid>
+<pubDate>Thu, 10 Dec 2026 19:00:57 +0000</pubDate>
+<category>foundation_models</category>
+<description>December 9, 2026 — Muse leads on retention? The investor who shared the numbers had Instinct call the tow truck. — 来源：openai_blog · latent_space · github — 原文：https://latent.space/p/ainews-the-race-for-the-personal-superintelligence-muse-30m-mau-32-d14-retention-beating-chatgpt-mus/</description>
 </item>
 <item>
 <title>OpenAI says ChatGPT has new interventions for conversations involving a ‘risk of violence’ to others</title>
@@ -48,20 +168,12 @@
 <description>OpenAI detailed new safeguards in ChatGPT to intervene in conversations that "show persistent and concerning interest in violence," including automated in-chat warnings, ending conversations, and pausing users' account access. It claims that in testing, accounts with the protections enabled sent 43 percent fewer messages deemed as "indicating a potential risk of harm to others." The […] — 来源：techcrunch_ai · openai_blog · hackernews · verge_ai — 原文：https://www.theverge.com/ai-artificial-intelligence/1053443/openai-chatgpt-violent-conversations</description>
 </item>
 <item>
-<title>Former product chief at X launches trust infrastructure startup called Foil</title>
-<link>https://HuanMoovo.github.io/gecko/#/event/evt_2343c14ddcd1</link>
-<guid isPermaLink="false">evt_2343c14ddcd1</guid>
-<pubDate>Wed, 09 Dec 2026 22:26:39 +0000</pubDate>
-<category>industry</category>
-<description>A new startup seeks to help companies tell the difference between good bots and bad bots, as agents increasingly become integrated into the flow of digital life. — 来源：techcrunch_ai · arxiv · hackernews · latent_space · github — 原文：https://techcrunch.com/2026/12/09/former-product-chief-at-x-launches-trust-infrastructure-startup-called-foil/</description>
-</item>
-<item>
-<title>Enable safe agentic payments through your agent with AgentCore payments</title>
-<link>https://HuanMoovo.github.io/gecko/#/event/evt_7f70ff4c5990</link>
-<guid isPermaLink="false">evt_7f70ff4c5990</guid>
-<pubDate>Wed, 09 Dec 2026 17:59:42 +0000</pubDate>
+<title>Instinct brings its AI agent to Google Messages with RCS support</title>
+<link>https://HuanMoovo.github.io/gecko/#/event/evt_5c362c3d49b5</link>
+<guid isPermaLink="false">evt_5c362c3d49b5</guid>
+<pubDate>Thu, 10 Dec 2026 16:39:55 +0000</pubDate>
 <category>agents</category>
-<description>Amazon Bedrock AgentCore payments brings agentic checkout to your shopping agent. Add payments across Stripe, PayPal, and Amazon Pay through one API, with hosted buyer approval, signed mandates, and built-in observability, so your agent can complete a purchase in the same conversation. — 来源：verge_ai · arxiv · aws_ml — 原文：https://aws.amazon.com/blogs/machine-learning/enable-safe-agentic-payments-through-your-agent-with-agentcore-payments/</description>
+<description>The AI assistant is expanding its reach through a Google partnership that lets users interact with it via RCS, with no new app to download. — 来源：techcrunch_ai — 原文：https://techcrunch.com/2026/12/10/instinct-brings-its-ai-agent-to-google-messages-with-rcs-support/</description>
 </item>
 <item>
 <title>Claude’s new explore page will let you find artifacts created by your colleagues</title>
@@ -70,6 +182,14 @@
 <pubDate>Wed, 09 Dec 2026 19:00:00 +0000</pubDate>
 <category>foundation_models</category>
 <description>Anthropic is also releasing a curated page of public artifacts. — 来源：hackernews · simonwillison · hn_frontpage · arxiv · techcrunch_ai — 原文：https://techcrunch.com/2026/12/09/claudes-new-explore-page-will-let-you-find-artifacts-created-by-your-colleagues/</description>
+</item>
+<item>
+<title>PSF Fundraiser campaign for 2026</title>
+<link>https://HuanMoovo.github.io/gecko/#/event/evt_f95241beb019</link>
+<guid isPermaLink="false">evt_f95241beb019</guid>
+<pubDate>Thu, 10 Dec 2026 09:07:14 +0000</pubDate>
+<category>industry</category>
+<description>PSF Fundraiser campaign for 2026 Our Python Software Foundation annual fundraiser page now has a tool for making your own snake! Here's mine - I decided to recreate myself as a karaoke snake: Great work by Cristián Maureira-Fredes, Georgi Ker, and Marie Nordin. You should head over there , make your own snake, and donate some money to help support Python and the Python ecosystem! Tags: python , psf — 来源：arxiv · techcrunch_ai · simonwillison · github — 原文：https://simonwillison.net/2026/Dec/10/donate/</description>
 </item>
 <item>
 <title>Can Your Agent's Memory Find the Answer? Introducing recall-eval</title>
@@ -88,84 +208,44 @@
 <description>Mazda and OpenAI explore AI agents for automotive design, using simulations to test crash components, improve aerodynamics, and inform future research. — 来源：simonwillison · github · openai_blog — 原文：https://openai.com/index/mazda-openai-automotive-design-astra</description>
 </item>
 <item>
-<title>A landmark report forecast AI doom by 2030. We checked if it’s on track</title>
-<link>https://HuanMoovo.github.io/gecko/#/event/evt_5e10a11d0cd5</link>
-<guid isPermaLink="false">evt_5e10a11d0cd5</guid>
-<pubDate>Wed, 09 Dec 2026 14:54:05 +0000</pubDate>
-<category>open_source</category>
-<description>In April 2025, a nonprofit research group called the AI Futures Project released an influential report called “AI 2027,” which attempted to predict, in extreme detail, exactly how AI might develop over the following months and years. Its lead author Daniel Kokotajlo was a former OpenAI researcher whose previous attempt at prediction, “What 2026 Looks… — 来源：mit_tr_ai · openai_blog — 原文：https://www.technologyreview.com/2026/12/09/1151901/ai-2027-report-checked-if-on-track/</description>
+<title>Qwen-SVG</title>
+<link>https://HuanMoovo.github.io/gecko/#/event/evt_1087f03a13c9</link>
+<guid isPermaLink="false">evt_1087f03a13c9</guid>
+<pubDate>Thu, 10 Dec 2026 12:50:21 +0000</pubDate>
+<category>industry</category>
+<description>来源：simonwillison · hackernews — 原文：https://github.com/QwenLM/Qwen-SVG</description>
 </item>
 <item>
-<title>Google launches Gemini minis, cute assistants like Dots and Muse meant to help you with work</title>
-<link>https://HuanMoovo.github.io/gecko/#/event/evt_8f15e3915103</link>
-<guid isPermaLink="false">evt_8f15e3915103</guid>
-<pubDate>Wed, 09 Dec 2026 14:30:00 +0000</pubDate>
-<category>foundation_models</category>
-<description>Google has launched its own breed of cute little AI helpers. — 来源：techcrunch_ai · verge_ai — 原文：https://techcrunch.com/2026/12/09/google-launches-gemini-minis-cute-assistants-like-dots-and-muse-meant-to-help-you-with-work/</description>
-</item>
-<item>
-<title>Anthropic announces Explore, a Claude artifacts app store</title>
-<link>https://HuanMoovo.github.io/gecko/#/event/evt_977b13d55e77</link>
-<guid isPermaLink="false">evt_977b13d55e77</guid>
-<pubDate>Wed, 09 Dec 2026 21:50:25 +0000</pubDate>
-<category>foundation_models</category>
-<description>来源：hackernews · qbitai · techcrunch_ai · verge_ai — 原文：https://claude.com/resources/articles/explore-artifacts</description>
-</item>
-<item>
-<title>The AI Sedition Acts: Sabotage-by-Omission in LLM Briefing Pipelines</title>
-<link>https://HuanMoovo.github.io/gecko/#/event/evt_f95241beb019</link>
-<guid isPermaLink="false">evt_f95241beb019</guid>
-<pubDate>Wed, 09 Dec 2026 16:30:00 +0000</pubDate>
+<title>Tracing Shortcut Cues from Corpus to Decision in Speech Deepfake Detection: Usable Information and Interventions</title>
+<link>https://HuanMoovo.github.io/gecko/#/event/evt_6e2a63bf3f5c</link>
+<guid isPermaLink="false">evt_6e2a63bf3f5c</guid>
+<pubDate>Wed, 09 Dec 2026 17:28:26 +0000</pubDate>
 <category>research</category>
-<description>A language model that summarizes evidence for a decision-maker can mislead without fabricating evidence: it can retain true component facts while omitting the relationship that makes them actionable. We call this attack relational omission and measure it end to end in a fictional military watch-floor pipeline, where an analyst model condenses 12 incident reports into the only briefing a watch-officer model sees. Across 480 paired episodes covering three events, matched control twins, and four analyst conditions, honest and fatigue-degraded analysts never cause a missed notification, while the  — 来源：arxiv · techcrunch_ai — 原文：https://arxiv.org/abs/2612.13127v1</description>
+<description>Speech spoofing detectors are known to exploit the non-speech around an utterance as a shortcut. Yet a detector is trained not on the stored recordings but on what the recipe delivers: common training pipelines cut, repeat and augment the audio, whereas evaluation usually uses full recordings. This data delivery step sets a cue's statistical association with the class. To know whether a detector learns the synthesis trace or a protocol artefact, the cue must be followed along this pipeline. A unified graph describes how the corpus is generated and how each phase delivers it. $\mathcal{V}$-usab — 来源：verge_ai · arxiv — 原文：https://arxiv.org/abs/2612.15342v1</description>
 </item>
 <item>
-<title>Founder who sold Fig to Amazon raises $41M to bring vibe coding to businesses</title>
-<link>https://HuanMoovo.github.io/gecko/#/event/evt_3539a2a00d2b</link>
-<guid isPermaLink="false">evt_3539a2a00d2b</guid>
-<pubDate>Wed, 09 Dec 2026 17:00:00 +0000</pubDate>
-<category>industry</category>
-<description>Hercules, backed by General Catalyst and a16z, aims to help businesses replace off-the-shelf software with AI-generated custom applications. — 来源：techcrunch_ai · hackernews — 原文：https://techcrunch.com/2026/12/09/founder-who-sold-fig-to-amazon-raises-41m-to-bring-vibe-coding-to-businesses/</description>
-</item>
-<item>
-<title>信通院公布全球大模型评测结果，前十席位中仅MiniMax M4来自国内</title>
-<link>https://HuanMoovo.github.io/gecko/#/event/evt_e3e790c3d685</link>
-<guid isPermaLink="false">evt_e3e790c3d685</guid>
-<pubDate>Wed, 09 Dec 2026 15:22:15 +0000</pubDate>
-<category>foundation_models</category>
-<description>全球大模型代码能力强弱分化明显 — 来源：arxiv · qbitai — 原文：https://www.qbitai.com/2026/12/516148.html</description>
-</item>
-<item>
-<title>Get transcripts in seconds with the new Amazon Transcribe synchronous API</title>
-<link>https://HuanMoovo.github.io/gecko/#/event/evt_d081aecc0d0f</link>
-<guid isPermaLink="false">evt_d081aecc0d0f</guid>
-<pubDate>Tue, 08 Dec 2026 21:31:51 +0000</pubDate>
-<category>industry</category>
-<description>Amazon Transcribe now offers a synchronous transcription API, TranscribeAudio. Send a complete audio file in one request and get the full transcript back in a single response within seconds, with batch-level accuracy and no job to start, no status to poll, and no streaming connection to manage. — 来源：aws_ml — 原文：https://aws.amazon.com/blogs/machine-learning/get-transcripts-in-seconds-with-the-new-amazon-transcribe-synchronous-api/</description>
-</item>
-<item>
-<title>See what worked in 2026 before you plan 2027, with Ask Advisor in Google Analytics.</title>
-<link>https://HuanMoovo.github.io/gecko/#/event/evt_d752d52509f4</link>
-<guid isPermaLink="false">evt_d752d52509f4</guid>
-<pubDate>Tue, 08 Dec 2026 17:30:38 +0000</pubDate>
-<category>foundation_models</category>
-<description>Review your 2026 results with Ask Advisor in Google Analytics. Use conversational Gemini insights to diagnose performance. Get the details. — 来源：github · hackernews · google_ai_blog — 原文：https://blog.google/products/marketingplatform/analytics/end-of-year-analytics/</description>
-</item>
-<item>
-<title>Deploy AI agents with layered, policy-governed isolation using Strands Box on Amazon Bedrock AgentCore runtime</title>
-<link>https://HuanMoovo.github.io/gecko/#/event/evt_c98b6d0aad62</link>
-<guid isPermaLink="false">evt_c98b6d0aad62</guid>
-<pubDate>Tue, 08 Dec 2026 19:17:05 +0000</pubDate>
+<title>PPIO 闭门沙龙：别让沙箱的不稳定，变成模型后训练的噪声</title>
+<link>https://HuanMoovo.github.io/gecko/#/event/evt_0c600aca3176</link>
+<guid isPermaLink="false">evt_0c600aca3176</guid>
+<pubDate>Thu, 10 Dec 2026 06:13:21 +0000</pubDate>
 <category>agents</category>
-<description>Strands Box now runs on Amazon Bedrock AgentCore, so you can run your agent in the same policy-governed sandbox locally and in production. This post walks through building an agent with the AgentCore CLI, testing it locally, adding a GitHub tool through the gateway, and deploying it to AgentCore runtime - without the agent ever holding tool credentials. — 来源：aws_ml — 原文：https://aws.amazon.com/blogs/machine-learning/deploy-ai-agents-with-layered-policy-governed-isolation-using-strands-box-on-amazon-bedrock-agentcore-runtime/</description>
+<description>「从模型训练场到真实世界：Agentic RL 的下半场」闭门沙龙在深圳南山成功举办 — 来源：github · latent_space · qbitai — 原文：https://www.qbitai.com/2026/12/516318.html</description>
 </item>
 <item>
-<title>Google AI Ultra plan in eligible coding agents</title>
-<link>https://HuanMoovo.github.io/gecko/#/event/evt_e3773e5db6a6</link>
-<guid isPermaLink="false">evt_e3773e5db6a6</guid>
-<pubDate>Wed, 09 Dec 2026 22:38:06 +0000</pubDate>
-<category>agents</category>
-<description>来源：huggingface · hackernews — 原文：https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents/</description>
+<title>LORE: Learning to Omit Redundant Experts</title>
+<link>https://HuanMoovo.github.io/gecko/#/event/evt_7a9530d7376a</link>
+<guid isPermaLink="false">evt_7a9530d7376a</guid>
+<pubDate>Wed, 09 Dec 2026 18:57:02 +0000</pubDate>
+<category>research</category>
+<description>Expert pruning reduces the memory footprint of Mixture-of-Experts (MoE) models, but directly removing experts can degrade performance when the remaining experts are unprepared to take over. Rather than merely identifying dispensable experts, we aim to make experts dispensable through adaptation before pruning. To this end, we introduce LORE (Learning to Omit Redundant Experts), a framework that trains the model to rely on fewer experts by accounting for both expert irreplaceability and popularity, two key factors governing expert retention. Specifically, during supervised fine-tuning, LORE ass — 来源：arxiv — 原文：https://arxiv.org/abs/2612.15200v1</description>
+</item>
+<item>
+<title>DiFF3R: Distractor-Free Feed-Forward 3D Reconstruction via Cross-View Feature Completion</title>
+<link>https://HuanMoovo.github.io/gecko/#/event/evt_9b178877a781</link>
+<guid isPermaLink="false">evt_9b178877a781</guid>
+<pubDate>Wed, 09 Dec 2026 18:58:13 +0000</pubDate>
+<category>research</category>
+<description>Distractor-free 3D reconstruction aims to recover static scenes from casually captured images, where transient objects, or distractors, cause occlusions. Existing approaches filter out distractors, either as outliers during per-scene optimization, which requires dense captures, or as low-confidence regions in feed-forward 3D foundation models. Such filtering, however, only removes distractors without recovering the static content they occlude, leaving holes in the reconstruction. We present DiFF3R, a feed-forward framework that approaches distractor-free reconstruction as a completion task, pe — 来源：arxiv — 原文：https://arxiv.org/abs/2612.15485v1</description>
 </item>
 </channel>
 </rss>

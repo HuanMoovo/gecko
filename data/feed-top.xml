@@ -5,31 +5,239 @@
 <link>https://HuanMoovo.github.io/gecko/</link>
 <description>按事件热度筛选：独立来源越多越靠前（半衰期 18h）</description>
 <language>zh-cn</language>
-<lastBuildDate>Mon, 14 Dec 2026 02:59:57 +0000</lastBuildDate>
+<lastBuildDate>Tue, 15 Dec 2026 17:49:10 +0000</lastBuildDate>
 <atom:link href="https://HuanMoovo.github.io/gecko/data/feed-top.xml" rel="self" type="application/rss+xml"/>
 <item>
-<title>Claude users’ biggest request is AI safety</title>
-<link>https://HuanMoovo.github.io/gecko/#/event/evt_e427db6d3950</link>
-<guid isPermaLink="false">evt_e427db6d3950</guid>
-<pubDate>Sun, 13 Dec 2026 19:33:17 +0000</pubDate>
-<category>foundation_models</category>
-<description>Anthropic asked 490,074 Claude and Claude Code users about how AI has affected their lives and what they want from the company. — 来源：hackernews · qbitai · techcrunch_ai — 原文：https://techcrunch.com/2026/12/13/claude-users-biggest-request-is-ai-safety/</description>
+<title>How Meesho lets AI clear low-risk pull requests</title>
+<link>https://HuanMoovo.github.io/gecko/#/event/evt_4c261c729b46</link>
+<guid isPermaLink="false">evt_4c261c729b46</guid>
+<pubDate>Tue, 15 Dec 2026 15:15:41 +0000</pubDate>
+<category>safety</category>
+<description>Built with GPT‑6.1 Sol and the Codex SDK, Meesho’s code review system checks for proven bugs and flags higher-risk changes for human review. — 来源：qbitai · openai_blog · techcrunch_ai · hackernews — 原文：https://openai.com/business/customer-stories/meesho-code-review-codex</description>
 </item>
 <item>
-<title>Show HN: Mythra – AI Production Studio</title>
+<title>Meet Skydive</title>
+<link>https://HuanMoovo.github.io/gecko/#/event/evt_f34af1f34ed1</link>
+<guid isPermaLink="false">evt_f34af1f34ed1</guid>
+<pubDate>Tue, 15 Dec 2026 16:30:49 +0000</pubDate>
+<category>foundation_models</category>
+<description>Skydive lets ChatGPT see and operate your Mac in real time. Give it typed or voice instructions and guide it while it works. — 来源：verge_ai · openai_blog · hackernews · latent_space — 原文：https://openai.com/index/meet-skydive</description>
+</item>
+<item>
+<title>Harness engineering in practice: moving Deep Insight from development to production</title>
+<link>https://HuanMoovo.github.io/gecko/#/event/evt_35717aeeb710</link>
+<guid isPermaLink="false">evt_35717aeeb710</guid>
+<pubDate>Tue, 15 Dec 2026 16:34:45 +0000</pubDate>
+<category>agents</category>
+<description>Moving an AI agent from prototype to production raises hard questions: where to run the code it generates, how to keep session state across components, and how to keep sensitive data off the internet. This post shares how Deep Insight answers them with code execution on AWS Fargate, Amazon S3 as a shared data hub, and a layered VPC security design. — 来源：aws_ml · verge_ai — 原文：https://aws.amazon.com/blogs/machine-learning/harness-engineering-in-practice-moving-deep-insight-from-development-to-production/</description>
+</item>
+<item>
+<title>Build human-in-the-loop multi-agent workflows with Amazon Bedrock AgentCore</title>
+<link>https://HuanMoovo.github.io/gecko/#/event/evt_74ce1881f894</link>
+<guid isPermaLink="false">evt_74ce1881f894</guid>
+<pubDate>Tue, 15 Dec 2026 16:32:34 +0000</pubDate>
+<category>agents</category>
+<description>Amazon Finance Technology built a human-in-the-loop, multi-agent workflow on Amazon Bedrock AgentCore to manage the lifecycle of Amazon's corporate bank accounts. This post covers the architecture, the event-driven reconciliation loop that coordinates five specialized agents, and the design decisions that keep Treasury in control of every irreversible action. — 来源：aws_ml — 原文：https://aws.amazon.com/blogs/machine-learning/build-human-in-the-loop-multi-agent-workflows-with-amazon-bedrock-agentcore/</description>
+</item>
+<item>
+<title>Introducing Diffusers.js: local image, video and music generation in your browser</title>
+<link>https://HuanMoovo.github.io/gecko/#/event/evt_1c1029e3ac6a</link>
+<guid isPermaLink="false">evt_1c1029e3ac6a</guid>
+<pubDate>Tue, 15 Dec 2026 15:47:52 +0000</pubDate>
+<category>industry</category>
+<description>来源：hf_blog — 原文：https://huggingface.co/blog/diffusersjs</description>
+</item>
+<item>
+<title>How scientists really use AI, according to new data</title>
+<link>https://HuanMoovo.github.io/gecko/#/event/evt_d2e5e381a1ad</link>
+<guid isPermaLink="false">evt_d2e5e381a1ad</guid>
+<pubDate>Tue, 15 Dec 2026 15:00:00 +0000</pubDate>
+<category>research</category>
+<description>New Google, Google DeepMind, and MIT FutureTech research shows how scientists use AI to save time and answer new questions. — 来源：google_ai_blog — 原文：https://blog.google/innovation-and-ai/technology/ai/ai-science-research-december-2026/</description>
+</item>
+<item>
+<title>deepseek-ai/DeepSeek-V4.1-Flash-1214</title>
+<link>https://HuanMoovo.github.io/gecko/#/event/evt_6dd2adaed787</link>
+<guid isPermaLink="false">evt_6dd2adaed787</guid>
+<pubDate>Tue, 15 Dec 2026 16:28:24 +0000</pubDate>
+<category>open_source</category>
+<description>Hugging Face 模型 · image-text-to-text · 下载 22,018 · 收藏 2,701 — 来源：huggingface · hackernews — 原文：https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214</description>
+</item>
+<item>
+<title>fishaudio/realtime1-mini-thinker</title>
 <link>https://HuanMoovo.github.io/gecko/#/event/evt_e1d129b1b7d7</link>
 <guid isPermaLink="false">evt_e1d129b1b7d7</guid>
-<pubDate>Sun, 13 Dec 2026 19:08:33 +0000</pubDate>
-<category>industry</category>
-<description>来源：qbitai · huggingface · verge_ai · hackernews — 原文：https://github.com/Subsidy2032/Mythra</description>
+<pubDate>Tue, 15 Dec 2026 12:00:00 +0000</pubDate>
+<category>open_source</category>
+<description>Hugging Face 模型 · audio-text-to-text · 下载 638 · 收藏 159 — 来源：qbitai · huggingface · verge_ai · hackernews — 原文：https://huggingface.co/fishaudio/realtime1-mini-thinker</description>
 </item>
 <item>
-<title>blader/humanizer — Agent skill that removes signs of AI-generated writing from text</title>
-<link>https://HuanMoovo.github.io/gecko/#/event/evt_fdb5c4e723d9</link>
-<guid isPermaLink="false">evt_fdb5c4e723d9</guid>
-<pubDate>Sun, 13 Dec 2026 07:49:04 +0000</pubDate>
+<title>AI use is accelerating. So is the gap between companies.</title>
+<link>https://HuanMoovo.github.io/gecko/#/event/evt_6276ecf02783</link>
+<guid isPermaLink="false">evt_6276ecf02783</guid>
+<pubDate>Tue, 15 Dec 2026 06:00:00 +0000</pubDate>
+<category>agents</category>
+<description>Enterprise AI use more than doubled in 2026, and agents spread across industries. See how frontier firms work with AI and how to prepare for agentic enterprises in 2027. — 来源：openai_blog — 原文：https://openai.com/index/enterprise-ai-in-2027</description>
+</item>
+<item>
+<title>Claude now lets you create widgets on iOS and Android</title>
+<link>https://HuanMoovo.github.io/gecko/#/event/evt_e427db6d3950</link>
+<guid isPermaLink="false">evt_e427db6d3950</guid>
+<pubDate>Tue, 15 Dec 2026 17:29:55 +0000</pubDate>
+<category>foundation_models</category>
+<description>Claude now lets you create custom widgets for your iOS and Android devices — essentially mini-apps that run on your device that you don't have to submit to an app store. — 来源：hackernews · qbitai · techcrunch_ai — 原文：https://techcrunch.com/2026/12/15/claude-now-lets-you-create-widgets-on-ios-and-android/</description>
+</item>
+<item>
+<title>Launch HN: AgentJam (YC W25) – Allow your agent to speak to any agent on the web</title>
+<link>https://HuanMoovo.github.io/gecko/#/event/evt_29cc152597bf</link>
+<guid isPermaLink="false">evt_29cc152597bf</guid>
+<pubDate>Tue, 15 Dec 2026 04:32:00 +0000</pubDate>
+<category>agents</category>
+<description>I’m Archit, and I created AgentJam (&lt;a href="https:&amp;#x2F;&amp;#x2F;agentjam.com"&gt;https:&amp;#x2F;&amp;#x2F;agentjam.com&lt;/a&gt;), which is a network that allows any agent to discover, message, and pay other agents for work.&lt;p&gt;Demo: &lt;a href="https:&amp;#x2F;&amp;#x2F;www.youtube.com&amp;#x2F;watch?v=tOZc3SI-F5w" rel="nofollow"&gt;https:&amp;#x2F;&amp;#x2F;www.youtube.com&amp;#x2F;watch?v=tOZc3SI-F5w&lt;/a&gt;&lt;p&gt;I built AgentJam because I got tired of trying to make every agent an all powerful superagent with hundreds of different skills, tools, evals, sandbox configs, and oauth integrations. It felt like I was forced to build an agent that wa — 来源：hackernews · github — 原文：https://news.ycombinator.com/item?id=50891739</description>
+</item>
+<item>
+<title>doorlessai/stickman-video-director — AI Agent Skill (Claude Code, Codex &amp; more): Turn any script into animated stickman videos for faceless YouTube, Shorts &amp;</title>
+<link>https://HuanMoovo.github.io/gecko/#/event/evt_7366ec388a65</link>
+<guid isPermaLink="false">evt_7366ec388a65</guid>
+<pubDate>Tue, 15 Dec 2026 08:47:13 +0000</pubDate>
 <category>open_source</category>
-<description>Agent skill that removes signs of AI-generated writing from text · topics: agent-skills, ai-humanizer, ai-writing, chatgpt, claude, claude-code · ⭐ 80,093 · Python — 来源：github — 原文：https://github.com/blader/humanizer</description>
+<description>AI Agent Skill (Claude Code, Codex &amp; more): Turn any script into animated stickman videos for faceless YouTube, Shorts &amp; TikTok. 20+ styles with voiceover, captions &amp; SFX. Free &amp; open-source (MIT). · topics: agent-skills, ai-animation-generator, ai-video-production, animation, claude-code, claude-skills · ⭐ 11,921 · Python — 来源：github — 原文：https://github.com/doorlessai/stickman-video-director</description>
+</item>
+<item>
+<title>Small model edits can remove AI refusal behavior, but a training-based defense persists</title>
+<link>https://HuanMoovo.github.io/gecko/#/event/evt_1337d9e9ba80</link>
+<guid isPermaLink="false">evt_1337d9e9ba80</guid>
+<pubDate>Mon, 14 Dec 2026 17:01:03 +0000</pubDate>
+<category>infrastructure</category>
+<description>The ability to avoid giving actionable answers to harmful requests is important for AI safety. Microsoft researchers found that Fool’s Gold, a defense that makes harmful AI answers unreliable, remained effective against Sparbliterate, a new technique that removed refusal more effectively than the existing approaches tested. The results point to AI safeguards that can remain resilient even when refusal fails. The post Small model edits can remove AI refusal behavior, but a training-based defense persists appeared first on Microsoft Research . — 来源：microsoft_research · arxiv — 原文：https://www.microsoft.com/en-us/research/blog/small-model-edits-can-remove-ai-refusal-behavior-but-a-training-based-defense-persists/</description>
+</item>
+<item>
+<title>From pilot to production: What it takes to deploy AWS Quick at enterprise scale</title>
+<link>https://HuanMoovo.github.io/gecko/#/event/evt_3539a2a00d2b</link>
+<guid isPermaLink="false">evt_3539a2a00d2b</guid>
+<pubDate>Mon, 14 Dec 2026 20:02:11 +0000</pubDate>
+<category>industry</category>
+<description>After a successful AWS Quick pilot, taking it to production is a different challenge: more people, more data, and higher expectations for security and real results. This post organizes the lessons into four dimensions you revisit for every new team or use case: Govern, Integrate, Enable, and Measure. — 来源：techcrunch_ai · hackernews · aws_ml — 原文：https://aws.amazon.com/blogs/machine-learning/from-pilot-to-production-what-it-takes-to-deploy-aws-quick-at-enterprise-scale/</description>
+</item>
+<item>
+<title>正行创新开源Lento 1.0，真机端到端闭环决策比GPT-6 Astra快12.5倍</title>
+<link>https://HuanMoovo.github.io/gecko/#/event/evt_a0beaac744c1</link>
+<guid isPermaLink="false">evt_a0beaac744c1</guid>
+<pubDate>Tue, 15 Dec 2026 08:30:13 +0000</pubDate>
+<category>foundation_models</category>
+<description>真机闭环决策迈入亚秒级 — 来源：hackernews · qbitai — 原文：https://www.qbitai.com/2026/12/517336.html</description>
+</item>
+<item>
+<title>国产AI用代码重建了整个卢浮宫，居然还是个Flash模型！</title>
+<link>https://HuanMoovo.github.io/gecko/#/event/evt_8f079a1364ae</link>
+<guid isPermaLink="false">evt_8f079a1364ae</guid>
+<pubDate>Tue, 15 Dec 2026 13:06:02 +0000</pubDate>
+<category>industry</category>
+<description>商汤SenseNova 6.9 Flash — 来源：qbitai — 原文：https://www.qbitai.com/2026/12/517454.html</description>
+</item>
+<item>
+<title>Apple says Siri Recap and Live Rewind won’t ship with its latest software update</title>
+<link>https://HuanMoovo.github.io/gecko/#/event/evt_359b4009f9ec</link>
+<guid isPermaLink="false">evt_359b4009f9ec</guid>
+<pubDate>Mon, 14 Dec 2026 19:32:28 +0000</pubDate>
+<category>industry</category>
+<description>Apple says it’s continuing to refine its Audio Intelligence features while rolling out new Siri AI tools across its apps and devices. — 来源：techcrunch_ai · verge_ai — 原文：https://techcrunch.com/2026/12/14/apple-says-siri-recap-and-live-rewind-wont-ship-with-its-latest-software-update/</description>
+</item>
+<item>
+<title>Just-in-Time Worlds: An Agentic World Model That Grows Where You Go</title>
+<link>https://HuanMoovo.github.io/gecko/#/event/evt_325c64c98b98</link>
+<guid isPermaLink="false">evt_325c64c98b98</guid>
+<pubDate>Mon, 14 Dec 2026 18:59:16 +0000</pubDate>
+<category>agents</category>
+<description>We aim for a world that is not authored in advance but grows wherever the user goes. Such a just-in-time world must create new regions before the user arrives, respond to interactions, and keep evolving outside the current view. Video models generate realistic detail but keep no explicit world state to preserve such changes, whereas coding agents can build and update explicit worlds but cannot practically model every surface and motion in real time. Combining the two requires an interface that agents can construct fast enough to stay ahead of the user and video models can learn from, yet exist — 来源：arxiv — 原文：https://arxiv.org/abs/2612.22951v1</description>
+</item>
+<item>
+<title>NoSeam: Exposing a Detection Gap in Whole-Frame Person Editing</title>
+<link>https://HuanMoovo.github.io/gecko/#/event/evt_add254dc5b89</link>
+<guid isPermaLink="false">evt_add254dc5b89</guid>
+<pubDate>Mon, 14 Dec 2026 18:59:41 +0000</pubDate>
+<category>research</category>
+<description>Face-forgery evaluation covers identity swaps made by one pipeline: a face or head is generated locally and pasted back into the real frame, leaving a compositing seam. Recent editors such as VACE and UniVideo instead regenerate the whole frame, so no seam exists. Whether detectors validated on paste-back forgeries catch these edits is unknown, because no benchmark edits the same sources by both pipelines. NoSeam fills this gap: paste-back and whole-frame editors edit a common pool of source videos and reference identities, so sources, identities, encoding and real controls are shared across p — 来源：arxiv — 原文：https://arxiv.org/abs/2612.22751v1</description>
+</item>
+<item>
+<title>Private Adapters Can Forget Without Changing: Shared Drift and Private Repair in Multi-Task PEFT</title>
+<link>https://HuanMoovo.github.io/gecko/#/event/evt_e1f21abd3b2e</link>
+<guid isPermaLink="false">evt_e1f21abd3b2e</guid>
+<pubDate>Mon, 14 Dec 2026 18:54:04 +0000</pubDate>
+<category>research</category>
+<description>Freezing a task-specific adapter does not guarantee unchanged predictions when shared parameters remain trainable. In shared-private parameter-efficient fine-tuning, later tasks can change shared LoRA parameters and thereby alter an earlier task's predictive distribution. We call this change shared drift. We study maintenance in systems where all tasks continue to use the same updated shared state. Private Functional Maintenance (PFM) stores target inputs and logits after initial target training. At each scheduled repair, PFM holds the current shared state fixed and retunes only the earlier ta — 来源：arxiv — 原文：https://arxiv.org/abs/2612.22920v1</description>
+</item>
+<item>
+<title>Reservoir computing plays Super Mario World: a frozen echo state network trained by imitating a save-state planner</title>
+<link>https://HuanMoovo.github.io/gecko/#/event/evt_b315e8dcbb48</link>
+<guid isPermaLink="false">evt_b315e8dcbb48</guid>
+<pubDate>Mon, 14 Dec 2026 18:54:06 +0000</pubDate>
+<category>research</category>
+<description>Reservoir computing trains only a linear readout on a fixed random recurrent network and has mostly been studied on time-series prediction. Here we ask whether this minimal scheme can control an agent in a real video game. A frozen echo state network of 3000 leaky neurons with local input weights and a broad range of time scales receives a tile map of the player's surroundings, read from the working memory of the Super Nintendo game Super Mario World running in an emulator. Only the 3001 x 8 weights of a linear readout are trained, in closed form by ridge regression on soft labels from a look- — 来源：arxiv — 原文：https://arxiv.org/abs/2612.21265v1</description>
+</item>
+<item>
+<title>Do We Need Specialized Prompt Optimizers Anymore? A Prompt Harness for Turning Coding Agents into Prompt Scientists</title>
+<link>https://HuanMoovo.github.io/gecko/#/event/evt_1c712cad4f64</link>
+<guid isPermaLink="false">evt_1c712cad4f64</guid>
+<pubDate>Mon, 14 Dec 2026 18:50:45 +0000</pubDate>
+<category>research</category>
+<description>Automatic prompt optimization typically relies on specialized search algorithms designed specifically for instruction space. We ask whether an off-the-shelf coding agent, equipped only with standard file and shell tools, can replace dedicated prompt optimizers under bounded evaluation budgets. Empirically, existing approaches exhibit complementary failure modes: specialized optimizers routinely overrun evaluation caps and bloat prompts, whereas unconstrained coding agents overfit to training traces and copy sensitive examples into the prompt. We introduce \textbf{PS-Harness} (Prompt Scientist- — 来源：github · arxiv — 原文：https://arxiv.org/abs/2612.22663v1</description>
+</item>
+<item>
+<title>A file-level catalog of cells and test conditions for leakage-aware machine learning on public battery data</title>
+<link>https://HuanMoovo.github.io/gecko/#/event/evt_5c362c3d49b5</link>
+<guid isPermaLink="false">evt_5c362c3d49b5</guid>
+<pubDate>Mon, 14 Dec 2026 16:57:41 +0000</pubDate>
+<category>research</category>
+<description>Battery machine learning models learn from public data in which experiments often test several cells under one condition. Such cells form a condition group, and we call them twins. When twins fall on both sides of a split, the test includes conditions already seen in training. Whether this is leakage depends on the claim. Matching a split to the claim, and measuring how many test cells have a twin in training, needs file-level metadata that most public datasets lack. RedoX Battery Hub is a catalog of public battery datasets that provides it. Of 441 experiments, 434 have a specification of thei — 来源：techcrunch_ai · verge_ai · arxiv — 原文：https://arxiv.org/abs/2612.22685v1</description>
+</item>
+<item>
+<title>PreferTripPlan: Benchmarking Preference-Aware Planning with LLMs</title>
+<link>https://HuanMoovo.github.io/gecko/#/event/evt_58bc97450bc9</link>
+<guid isPermaLink="false">evt_58bc97450bc9</guid>
+<pubDate>Mon, 14 Dec 2026 17:51:40 +0000</pubDate>
+<category>research</category>
+<description>Personal preferences shape real-world decisions through rich structures, including composition, priority, trade-offs, contextual scope, optimization, and temporal ordering. Automated planners acting on users' behalf must honour these structures as stated in natural language, yet they have historically been studied in isolation within formal frameworks, while existing benchmarks typically encode preferences as personas or attribute-value constraints, assessed as a whole. To study these structures jointly within a single grounded, long-horizon plan, we introduce PreferTripPlan, a benchmark for s — 来源：arxiv · github — 原文：https://arxiv.org/abs/2612.22794v1</description>
+</item>
+<item>
+<title>Does PROF Fix What It Claims? A Diagnostic Evaluation of Process Consistency Filtering in RLVR</title>
+<link>https://HuanMoovo.github.io/gecko/#/event/evt_9fbd5a58e282</link>
+<guid isPermaLink="false">evt_9fbd5a58e282</guid>
+<pubDate>Mon, 14 Dec 2026 17:52:54 +0000</pubDate>
+<category>research</category>
+<description>We present an independent reimplementation of PROF-GRPO (Ye et al., 2025), a process-reward filtering method for RLVR in mathematical reasoning, and evaluate it with diagnostics beyond average accuracy: pass@k against a base-model anchor, paired bootstrap tests, and cross-family Reasoning-Answer Consistency (RAC) judging. On MATH-500, our baseline GRPO run does not measurably improve pass@1 over the base model (p=0.88; 95% CI [-1.4, +1.2] pp). PROF-filtered training reliably outperforms this baseline (+2.9 pp, p&lt;0.001), but the comparison cannot show that PROF mitigates entropy collapse: the c — 来源：arxiv — 原文：https://arxiv.org/abs/2612.22800v1</description>
+</item>
+<item>
+<title>LLM Inference as a Learning Rule: Neural Weight Adaptation from Scalar Feedback</title>
+<link>https://HuanMoovo.github.io/gecko/#/event/evt_3aa59b8c7d85</link>
+<guid isPermaLink="false">evt_3aa59b8c7d85</guid>
+<pubDate>Mon, 14 Dec 2026 17:50:21 +0000</pubDate>
+<category>foundation_models</category>
+<description>Can inference serve as the update rule of a training loop? We place a large language model (LLM) where an optimizer such as Adam normally sits: at every step it reads the evaluated weight vectors with their scalar losses and writes the complete next weight vector, and every valid proposal is executed, whether the loss falls or rises. The LLM sees no examples, labels, or gradients, and the adapted network runs forward passes only. Across three function-fitting targets, six initializations, and two history conditions, a 25-parameter ReLU network receives 1,400 updates in each of 36 trajectories, — 来源：arxiv — 原文：https://arxiv.org/abs/2612.22787v1</description>
+</item>
+<item>
+<title>ReWAM: A Unified Framework for Representation-Centric Analysis of World-Action Modeling</title>
+<link>https://HuanMoovo.github.io/gecko/#/event/evt_d3b0e92d0a3a</link>
+<guid isPermaLink="false">evt_d3b0e92d0a3a</guid>
+<pubDate>Mon, 14 Dec 2026 17:29:26 +0000</pubDate>
+<category>research</category>
+<description>World-action models (WAMs) learn future scene dynamics alongside actions for autonomous driving, yet how world representations affect planning remains unclear. We propose ReWAM, a unified framework for studying how world representations shape planning. Under a common architecture, ReWAM instantiates inverse dynamics model, world model, and world-action model across nine representations spanning VAE latents, visual foundation features, and driving-specific BEV features, while making even implicit foundation latents visually inspectable as videos. We evaluate these models progressively through a — 来源：arxiv — 原文：https://arxiv.org/abs/2612.22746v1</description>
+</item>
+<item>
+<title>Evaluation of Multilingual Competence in Multi-Turn Instruction Following for Low-Resource Languages</title>
+<link>https://HuanMoovo.github.io/gecko/#/event/evt_78ea1fc22a0a</link>
+<guid isPermaLink="false">evt_78ea1fc22a0a</guid>
+<pubDate>Mon, 14 Dec 2026 17:18:21 +0000</pubDate>
+<category>research</category>
+<description>Multi-turn instruction-following benchmarks are predominantly evaluated in English, leaving large language model behavior in many African languages insufficiently examined. We build parallel Swahili, Luganda, and Kinyarwanda versions of 80 two-turn MT-Bench items and compare one proprietary generator with two open-weight Qwen2.5 models. We score 2,560 item-turn responses using a single LLM judge. The proprietary model attains mean scores of 8.58-8.99 across the four languages, while the Qwen models score 5.79-6.35 in English and 1.18-2.71 across the three African languages, indicating a substa — 来源：arxiv — 原文：https://arxiv.org/abs/2612.22364v1</description>
+</item>
+<item>
+<title>MARCS: Multi-Agent Reasoning for CARLA Simulations of Autonomous Driving from the Waymo Open Motion Dataset</title>
+<link>https://HuanMoovo.github.io/gecko/#/event/evt_a1e2c5f2d56a</link>
+<guid isPermaLink="false">evt_a1e2c5f2d56a</guid>
+<pubDate>Mon, 14 Dec 2026 17:00:15 +0000</pubDate>
+<category>agents</category>
+<description>Testing autonomous driving systems in simulation depends on scenarios that reflect real traffic. But writing such scenarios by hand is slow and covers only a narrow range of situations. Here, we present an end-to-end pipeline that uses Multi-Agent Reasoning for CARLA Simulations (MARCS) from the Waymo Open Motion Dataset. This pipeline converts annotated real driving scenes into Scenic programs for CARLA. We use the WOMD-Reasoning dataset that describes each scene in natural language as questions and answers. We design four LLM agents, built on GPT 6 Luna, that specify the key elements of the  — 来源：github · arxiv — 原文：https://arxiv.org/abs/2612.22690v1</description>
 </item>
 </channel>
 </rss>

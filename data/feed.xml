@@ -5,7 +5,7 @@
 <link>https://HuanMoovo.github.io/gecko/</link>
 <description>AI 前沿情报聚合 · 事件追踪 · 趋势雷达 · 每日智能报告（中/英/日）</description>
 <language>zh-cn</language>
-<lastBuildDate>Fri, 18 Dec 2026 23:15:31 +0000</lastBuildDate>
+<lastBuildDate>Sat, 19 Dec 2026 03:20:58 +0000</lastBuildDate>
 <atom:link href="https://HuanMoovo.github.io/gecko/data/feed.xml" rel="self" type="application/rss+xml"/>
 <item>
 <title>Market beyond your means</title>
@@ -40,6 +40,14 @@
 <description>GLM 5.4, the latest flagship model from Z.ai, is now available on Amazon Bedrock. In this post, we show you how to try it on the Amazon Bedrock console, call it through APIs from Python, and connect it to OpenCode for AI-assisted coding. — 来源：aws_ml — 原文：https://aws.amazon.com/blogs/machine-learning/introducing-glm-5-4-on-amazon-bedrock/</description>
 </item>
 <item>
+<title>Three bugs in Anthropic's verified Rattle parser</title>
+<link>https://HuanMoovo.github.io/gecko/#/event/evt_bf9a726806e9</link>
+<guid isPermaLink="false">evt_bf9a726806e9</guid>
+<pubDate>Fri, 18 Dec 2026 23:17:24 +0000</pubDate>
+<category>industry</category>
+<description>来源：hackernews · hn_frontpage · techcrunch_ai — 原文：https://modulovalue.com/blog/bugs-in-a-verified-parser/</description>
+</item>
+<item>
 <title>Set numeric targets in Amazon SageMaker AI inference recommendations</title>
 <link>https://HuanMoovo.github.io/gecko/#/event/evt_f297deb1ca68</link>
 <guid isPermaLink="false">evt_f297deb1ca68</guid>
@@ -72,12 +80,12 @@
 <description>来源：hackernews · techcrunch_ai · arxiv · verge_ai · qbitai — 原文：https://www.qbitai.com/2026/12/517873.html</description>
 </item>
 <item>
-<title>Staying in the loop: Measuring human oversight of agent-mediated AI research</title>
+<title>Qodo reviews code 1.5x as fast with 50% fewer tokens</title>
 <link>https://HuanMoovo.github.io/gecko/#/event/evt_d2252326f8a1</link>
 <guid isPermaLink="false">evt_d2252326f8a1</guid>
 <pubDate>Fri, 18 Dec 2026 11:30:00 +0000</pubDate>
-<category>agents</category>
-<description>OpenAI measures human oversight in AI research, tracking the decisions Codex makes when designing experiments and how often researchers can identify them. — 来源：arxiv · openai_blog — 原文：https://openai.com/index/human-oversight-of-ai-research</description>
+<category>foundation_models</category>
+<description>GPT-5.6 speeds up reviews and cuts token use compared with GPT-5.5, while GPT-6 raises the share of bug findings users act on by 20%. — 来源：arxiv · openai_blog — 原文：https://openai.com/business/customer-stories/qodo</description>
 </item>
 <item>
 <title>The Issue with Nvidia No One Is Talking About</title>
@@ -96,12 +104,12 @@
 <description>Hugging Face 模型 · image-text-to-text · 下载 3 · 收藏 147 — 来源：huggingface — 原文：https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B</description>
 </item>
 <item>
-<title>Anthropic wants to pace AI development. Wall Street is betting on acceleration.</title>
-<link>https://HuanMoovo.github.io/gecko/#/event/evt_bf9a726806e9</link>
-<guid isPermaLink="false">evt_bf9a726806e9</guid>
-<pubDate>Fri, 18 Dec 2026 20:48:26 +0000</pubDate>
+<title>The judgement bubble</title>
+<link>https://HuanMoovo.github.io/gecko/#/event/evt_4c261c729b46</link>
+<guid isPermaLink="false">evt_4c261c729b46</guid>
+<pubDate>Sat, 19 Dec 2026 00:33:01 +0000</pubDate>
 <category>industry</category>
-<description>Wall Street projects trillion-dollar revenues for Anthropic, even as the AI company, safety researchers, and lawmakers push for restrictions on the pace of development of increasingly powerful AI models. — 来源：hackernews · hn_frontpage · techcrunch_ai — 原文：https://techcrunch.com/2026/12/18/anthropic-wants-to-pace-ai-development-wall-street-is-betting-on-acceleration/</description>
+<description>Hemanth Asirvatham and Elliott Mokski explore why the cost of taking advice leaves room for human judgement, even with superintelligent AI. — 来源：qbitai · openai_blog · techcrunch_ai · hackernews · simonwillison · hn_frontpage — 原文：https://openai.com/index/the-judgement-bubble</description>
 </item>
 <item>
 <title>Leading Google AI researcher resigns, warning of 'AI Chernobyl'</title>
@@ -118,22 +126,6 @@
 <pubDate>Fri, 18 Dec 2026 16:33:12 +0000</pubDate>
 <category>foundation_models</category>
 <description>Comments — 来源：google_ai_blog · deepmind_blog · hackernews · techcrunch_ai · latent_space · hn_frontpage — 原文：https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/</description>
-</item>
-<item>
-<title>The judgement bubble</title>
-<link>https://HuanMoovo.github.io/gecko/#/event/evt_4c261c729b46</link>
-<guid isPermaLink="false">evt_4c261c729b46</guid>
-<pubDate>Fri, 18 Dec 2026 16:04:39 +0000</pubDate>
-<category>industry</category>
-<description>Hemanth Asirvatham and Elliott Mokski explore why the cost of taking advice leaves room for human judgement, even with superintelligent AI. — 来源：qbitai · openai_blog · techcrunch_ai · hackernews · simonwillison · hn_frontpage — 原文：https://openai.com/index/the-judgement-bubble</description>
-</item>
-<item>
-<title>ukisai/Swift-Qwen4-35B-A3B-GSQ-RCO-GGUF</title>
-<link>https://HuanMoovo.github.io/gecko/#/event/evt_833d71d414aa</link>
-<guid isPermaLink="false">evt_833d71d414aa</guid>
-<pubDate>Fri, 18 Dec 2026 12:15:51 +0000</pubDate>
-<category>open_source</category>
-<description>Hugging Face 模型 · image-text-to-text · 下载 422,351 · 收藏 355 — 来源：qbitai · huggingface — 原文：https://huggingface.co/ukisai/Swift-Qwen4-35B-A3B-GSQ-RCO-GGUF</description>
 </item>
 <item>
 <title>Governing an AI-Built Evaluation: A Controlled Study of the audit-xls Agent Skill</title>
@@ -184,6 +176,14 @@
 <description>#CFG is the problem of counting the distinct strings of length-n generated by a context-free grammar (CFG). It is known to be #P-complete and fundamentally challenging in formal language theory, with various applications in verification, databases and software testing. The first fully polynomial-time randomized approximation scheme (FPRAS) for #CFG, by Meel and de Colnet, reduces #CFG to counting distinct monomials in a homogeneous multilinear \((+,\times)\)-program and applies a costly depth reduction to this program to control estimation errors. However, this approach is impractical due to i — 来源：arxiv · mit_tr_ai · simonwillison — 原文：https://arxiv.org/abs/2612.27744v1</description>
 </item>
 <item>
+<title>a16z star Martin Casado on why we shouldn’t fear an AI security apocalypse</title>
+<link>https://HuanMoovo.github.io/gecko/#/event/evt_5d21ce2fab08</link>
+<guid isPermaLink="false">evt_5d21ce2fab08</guid>
+<pubDate>Fri, 18 Dec 2026 23:43:27 +0000</pubDate>
+<category>industry</category>
+<description>Andreessen Horowitz's star AI investor Martin Casado says of all the things that bother him about AI (and he has his list), cybersecurity doesn't scare him. — 来源：techcrunch_ai — 原文：https://techcrunch.com/2026/12/18/a16z-star-martin-casado-on-why-we-shouldnt-fear-an-ai-security-apocalypse/</description>
+</item>
+<item>
 <title>PBS station learned “important lessons” after losing access to 50TB of data</title>
 <link>https://HuanMoovo.github.io/gecko/#/event/evt_d1cc674af69d</link>
 <guid isPermaLink="false">evt_d1cc674af69d</guid>
@@ -214,6 +214,14 @@
 <pubDate>Fri, 18 Dec 2026 00:00:00 +0000</pubDate>
 <category>infrastructure</category>
 <description>OpenAI models sped up inference on Etched chips. In 28 hours, they built and optimized a Kimi-K3 kernel to reach 97% of its estimated performance ceiling. — 来源：openai_blog — 原文：https://openai.com/index/faster-inference-with-etched</description>
+</item>
+<item>
+<title>How a small wealth firm puts ChatGPT, Codex, and dots to work</title>
+<link>https://HuanMoovo.github.io/gecko/#/event/evt_82e2ef08ecd1</link>
+<guid isPermaLink="false">evt_82e2ef08ecd1</guid>
+<pubDate>Fri, 18 Dec 2026 00:00:00 +0000</pubDate>
+<category>foundation_models</category>
+<description>Abundance Wealth Counselors leverages AI to automate paperwork, build custom tools, and catch issues before they become problems. — 来源：openai_blog — 原文：https://openai.com/business/customer-stories/abundance-wealth-counselors</description>
 </item>
 <item>
 <title>HuggingFaceSwarms/SmolSwarm-9B</title>
@@ -320,20 +328,20 @@
 <description>Anthropic says its Claude AI agents have generated "tens of thousands" of potential discoveries in biology. Now, the company needs human scientists to help test Claude's "conjectures" out in the real world, and is offering up to $100 million in grants to encourage them to do so. In a blog post published Thursday, the AI […] — 来源：verge_ai — 原文：https://www.theverge.com/ai-artificial-intelligence/1059029/anthropic-claude-conjectures-biology-hypotheses</description>
 </item>
 <item>
-<title>From baseline to best model: Customizing and hosting models with SageMaker AI optimizer</title>
-<link>https://HuanMoovo.github.io/gecko/#/event/evt_8cf416be3e8f</link>
-<guid isPermaLink="false">evt_8cf416be3e8f</guid>
-<pubDate>Thu, 17 Dec 2026 16:02:12 +0000</pubDate>
-<category>agents</category>
-<description>Amazon SageMaker AI optimizer is a new agentic experience in Amazon SageMaker AI. You describe your task and quality bar, and an AI agent proposes a plan, tests off-the-shelf models, and runs experiments from prompt optimization to fine-tuning. This post walks through its fine-tuning, leaderboard, and model hosting features on an intent classification use case. — 来源：aws_ml — 原文：https://aws.amazon.com/blogs/machine-learning/from-baseline-to-best-model-customizing-and-hosting-models-with-sagemaker-ai-optimizer/</description>
-</item>
-<item>
 <title>Where to split large models across GPU nodes, Part 1: Training</title>
 <link>https://HuanMoovo.github.io/gecko/#/event/evt_dfd8b8a6f0d9</link>
 <guid isPermaLink="false">evt_dfd8b8a6f0d9</guid>
 <pubDate>Thu, 17 Dec 2026 16:07:20 +0000</pubDate>
 <category>infrastructure</category>
 <description>When a multi-node training job splits a model across GPUs the wrong way, it can lose nearly half its throughput to the network. In this first of two posts, you build a placement-aware workflow for multi-node training on Amazon EKS and SageMaker HyperPod: verify your EFA transport, read the network topology, choose the layout, order ranks, and schedule for placement. — 来源：aws_ml — 原文：https://aws.amazon.com/blogs/machine-learning/where-to-split-large-models-across-gpu-nodes-part-1-training/</description>
+</item>
+<item>
+<title>From baseline to best model: Customizing and hosting models with SageMaker AI optimizer</title>
+<link>https://HuanMoovo.github.io/gecko/#/event/evt_8cf416be3e8f</link>
+<guid isPermaLink="false">evt_8cf416be3e8f</guid>
+<pubDate>Thu, 17 Dec 2026 16:02:12 +0000</pubDate>
+<category>agents</category>
+<description>Amazon SageMaker AI optimizer is a new agentic experience in Amazon SageMaker AI. You describe your task and quality bar, and an AI agent proposes a plan, tests off-the-shelf models, and runs experiments from prompt optimization to fine-tuning. This post walks through its fine-tuning, leaderboard, and model hosting features on an intent classification use case. — 来源：aws_ml — 原文：https://aws.amazon.com/blogs/machine-learning/from-baseline-to-best-model-customizing-and-hosting-models-with-sagemaker-ai-optimizer/</description>
 </item>
 <item>
 <title>Ask HN: What is the point of LICENCE in AI age?</title>
@@ -352,6 +360,14 @@
 <description>As an infant moves, skin contact, muscle length and the visual scene change together. Recording these changes together during everyday movement in natural environments is difficult. AKAGO enables such recording with colour and depth images from a single smartphone, without markers or sensors on the infant. From these images, AKAGO reconstructs the infant's body as an individual body surface and a musculoskeletal model, together with tracked objects and an optional scan of the room. The reconstruction gives contact on the body surface, the lengths of 162 muscles and a virtual view from the head — 来源：simonwillison · arxiv — 原文：https://arxiv.org/abs/2612.29213v1</description>
 </item>
 <item>
+<title>Expanding our safeguards on AI research</title>
+<link>https://HuanMoovo.github.io/gecko/#/event/evt_64dacc568130</link>
+<guid isPermaLink="false">evt_64dacc568130</guid>
+<pubDate>Sat, 19 Dec 2026 01:45:19 +0000</pubDate>
+<category>research</category>
+<description>来源：hackernews — 原文：https://www.anthropic.com/news/expanding-safeguards-ai-research</description>
+</item>
+<item>
 <title>When can repeated queries dominate a single query?</title>
 <link>https://HuanMoovo.github.io/gecko/#/event/evt_4444941c659e</link>
 <guid isPermaLink="false">evt_4444941c659e</guid>
@@ -368,44 +384,28 @@
 <description>还是算力的问题 — 来源：qbitai — 原文：https://www.qbitai.com/2026/12/517864.html</description>
 </item>
 <item>
+<title>AutoCV-Bench: Can Frontier Models Autonomously Solve Computer Vision Problems?</title>
+<link>https://HuanMoovo.github.io/gecko/#/event/evt_9d49ee2b45d5</link>
+<guid isPermaLink="false">evt_9d49ee2b45d5</guid>
+<pubDate>Thu, 17 Dec 2026 18:54:49 +0000</pubDate>
+<category>research</category>
+<description>Frontier models show strong semantic understanding, yet direct visual inference remains unreliable on precision-demanding tasks and costly at scale. Instead of using them as predictors, we study autonomous computer vision engineering, where frontier models build deployable vision systems. We introduce AutoCV-Bench , 46 application-level computer vision problems across six domains, diverse visual inputs, and practical challenges, each with a human expert reference and compute budget. We evaluate four frontier models as an Independent CV Agent handling end-to-end development and as a CV Expert g — 来源：arxiv — 原文：https://arxiv.org/abs/2612.29408v1</description>
+</item>
+<item>
+<title>FrontierCutBench: Benchmarking AI Agents for Professional Video Editing and Creation</title>
+<link>https://HuanMoovo.github.io/gecko/#/event/evt_ce603b415676</link>
+<guid isPermaLink="false">evt_ce603b415676</guid>
+<pubDate>Thu, 17 Dec 2026 18:58:00 +0000</pubDate>
+<category>research</category>
+<description>Real-world video production requires an agent to close the entire loop: comprehend raw multimodal footage, plan cuts, invoke code or editing tools, and render a finished video. Existing benchmarks, however, isolate visual subtasks, short-clip diffusion edits, or text-only proxies. We introduce FrontierCutBench, an end-to-end benchmark of 225 real-world tasks across 9 categories spanning everyday post-production on short-to-long audiovisual footage alongside frontier Code2Video and programmatic creation, with editable project delivery and an analyzable evaluation protocol. Tasks are organized i — 来源：arxiv — 原文：https://arxiv.org/abs/2612.29424v1</description>
+</item>
+<item>
 <title>DriveMirror: Benchmarking Executable Driving Scene Construction from Video and Language</title>
 <link>https://HuanMoovo.github.io/gecko/#/event/evt_ff95670b5c04</link>
 <guid isPermaLink="false">evt_ff95670b5c04</guid>
 <pubDate>Thu, 17 Dec 2026 18:59:50 +0000</pubDate>
 <category>research</category>
 <description>Coding agents can build 3D scenes through executable programs, but their ability to construct dynamic driving scenes from visual and textual inputs has not been systematically evaluated. Unlike static objects or rooms, driving scenes require separating ego and participant motion, preserving traffic interactions, and keeping motion plausible beyond the camera view. We therefore introduce DriveMirror, a benchmark for constructing executable Blender scenes from complex real-world driving clips. Two tasks separate replication from imagination. Video-to-code (V2C) provides a front-camera video, whi — 来源：arxiv — 原文：https://arxiv.org/abs/2612.29442v1</description>
-</item>
-<item>
-<title>RankGPO: Efficient Reward Alignment for Video Flow Models via Listwise Ranking</title>
-<link>https://HuanMoovo.github.io/gecko/#/event/evt_1eb047bb49bd</link>
-<guid isPermaLink="false">evt_1eb047bb49bd</guid>
-<pubDate>Thu, 17 Dec 2026 18:59:58 +0000</pubDate>
-<category>research</category>
-<description>Group Relative Policy Optimization (GRPO) has driven remarkable progress in aligning large language models, but extending it to video diffusion models remains a severe bottleneck. The most efficient video samplers are flow-matching models built on deterministic ODE-based generative processes, and this determinism fundamentally conflicts with the stochastic sampling that GRPO's policy-gradient framework requires. Existing work bridges the gap through ODE-to-SDE conversion, transforming the deterministic ODE into an equivalent SDE to inject the noise GRPO needs, but the resulting samplers are in — 来源：arxiv — 原文：https://arxiv.org/abs/2612.29448v1</description>
-</item>
-<item>
-<title>Inside a Visual Token: Modeling Bit Dependencies with Walsh Amplitudes</title>
-<link>https://HuanMoovo.github.io/gecko/#/event/evt_e1aa4539944e</link>
-<guid isPermaLink="false">evt_e1aa4539944e</guid>
-<pubDate>Thu, 17 Dec 2026 18:59:19 +0000</pubDate>
-<category>research</category>
-<description>Multiplying exact bit marginals can still underestimate the probability of common visual tokens. WalshDeg2 models the bits jointly by reweighting a learned product distribution with squared degree-two Walsh amplitudes and a positive tail. One network pass per context branch supports exact likelihoods and $O(Mk^2)$ sampling for $M$ channels and $k$ bits. On two frozen Imagenette contexts, four channels recover about 74% of the validation NLL gain from independent bits to bit autoregression, versus 28% for a parameter-matched Bernoulli mixture. On frozen BitDance-B and H, the gated eight-channel — 来源：arxiv — 原文：https://arxiv.org/abs/2612.29435v1</description>
-</item>
-<item>
-<title>What to Trust, What to Learn: A Grounded Learning Curriculum for Self-Evolving Large Multimodal Models</title>
-<link>https://HuanMoovo.github.io/gecko/#/event/evt_95aec15ed7b6</link>
-<guid isPermaLink="false">evt_95aec15ed7b6</guid>
-<pubDate>Thu, 17 Dec 2026 18:59:57 +0000</pubDate>
-<category>research</category>
-<description>In the self-evolving paradigm of large multimodal models, a Proposer and a Solver derived from a shared backbone cooperate in a closed training loop: the Proposer generates questions from visual input, and the Solver's most frequent answer serves as a self-defined "golden label". This avoids human labels but raises a fundamental question: how is self-evolution steered, and can its self-rewarding signal be trusted? We identify two failure modes: Proposer bias, where question rewards favor invalid or unhelpful tasks, and Solver bias, where agreement-based supervision reinforces shared errors as  — 来源：arxiv — 原文：https://arxiv.org/abs/2612.29446v1</description>
-</item>
-<item>
-<title>Accelerating Video World Models at the Edge via Defect-Adaptive Reanchoring</title>
-<link>https://HuanMoovo.github.io/gecko/#/event/evt_410a53892e0d</link>
-<guid isPermaLink="false">evt_410a53892e0d</guid>
-<pubDate>Thu, 17 Dec 2026 18:59:57 +0000</pubDate>
-<category>research</category>
-<description>Video world models require many expensive neural evaluations along their sampling trajectories. Caching skips some of them, but each approximate output alters the subsequent trajectory, and its error is unobservable precisely when the evaluation is skipped. We introduce the Defect-Adaptive Reanchoring Controller (DARC), a training-free method that uses every fresh evaluation twice: as an anchor for predicting complete model outputs, and as feedback on the forecast it replaces. DARC predicts outputs from recent anchors using latent-state and timestep geometry, calibrates this predictor from pre — 来源：arxiv — 原文：https://arxiv.org/abs/2612.29444v1</description>
 </item>
 </channel>
 </rss>

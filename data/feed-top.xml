@@ -5,8 +5,16 @@
 <link>https://HuanMoovo.github.io/gecko/</link>
 <description>按事件热度筛选：独立来源越多越靠前（半衰期 18h）</description>
 <language>zh-cn</language>
-<lastBuildDate>Sat, 19 Dec 2026 09:46:50 +0000</lastBuildDate>
+<lastBuildDate>Sat, 19 Dec 2026 16:20:08 +0000</lastBuildDate>
 <atom:link href="https://HuanMoovo.github.io/gecko/data/feed-top.xml" rel="self" type="application/rss+xml"/>
+<item>
+<title>A new kind of cyberattack is targeting coding agents</title>
+<link>https://HuanMoovo.github.io/gecko/#/event/evt_ed455fa4563c</link>
+<guid isPermaLink="false">evt_ed455fa4563c</guid>
+<pubDate>Sat, 19 Dec 2026 15:00:00 +0000</pubDate>
+<category>agents</category>
+<description>The virus works by altering a target's configuration files, which are read every time an AI agent begins a session. — 来源：hackernews · github · techcrunch_ai · verge_ai · simonwillison · arxiv — 原文：https://techcrunch.com/2026/12/15/a-new-kind-of-cyberattack-is-targeting-coding-agents/</description>
+</item>
 <item>
 <title>Market beyond your means</title>
 <link>https://HuanMoovo.github.io/gecko/#/event/evt_eece3470089f</link>
@@ -16,20 +24,28 @@
 <description>Use ChatGPT for Marketing to turn customer research into campaign briefs, on-brand emails, ads, and videos with the new Marketing plugin. — 来源：github · verge_ai · openai_blog · simonwillison · techcrunch_ai · hackernews — 原文：https://openai.com/index/market-beyond-your-means</description>
 </item>
 <item>
-<title>A new kind of cyberattack is targeting coding agents</title>
-<link>https://HuanMoovo.github.io/gecko/#/event/evt_ed455fa4563c</link>
-<guid isPermaLink="false">evt_ed455fa4563c</guid>
-<pubDate>Sat, 19 Dec 2026 07:25:36 +0000</pubDate>
-<category>agents</category>
-<description>The virus works by altering a target's configuration files, which are read every time an AI agent begins a session. — 来源：hackernews · github · techcrunch_ai · verge_ai · simonwillison · arxiv — 原文：https://techcrunch.com/2026/12/15/a-new-kind-of-cyberattack-is-targeting-coding-agents/</description>
+<title>Anthropic’s guardrails against open science will rapidly increase AI risk</title>
+<link>https://HuanMoovo.github.io/gecko/#/event/evt_bf9a726806e9</link>
+<guid isPermaLink="false">evt_bf9a726806e9</guid>
+<pubDate>Sat, 19 Dec 2026 14:24:43 +0000</pubDate>
+<category>safety</category>
+<description>Dear Anthropic: Knowledge in your hands isn’t safer than knowledge in ours. Safety is a problem you cannot solve on your own. — 来源：hackernews · hn_frontpage · techcrunch_ai · interconnects — 原文：https://www.interconnects.ai/p/anthropics-guardrails-against-open</description>
 </item>
 <item>
-<title>unsloth/Muse-Glimmer-1.5-30B-GGUF</title>
+<title>AtomicChat/Muse-Glimmer-1.5-30B-Uncensored-GGUF</title>
 <link>https://HuanMoovo.github.io/gecko/#/event/evt_53dcb33cbd44</link>
 <guid isPermaLink="false">evt_53dcb33cbd44</guid>
-<pubDate>Sat, 19 Dec 2026 09:15:33 +0000</pubDate>
+<pubDate>Sat, 19 Dec 2026 16:03:05 +0000</pubDate>
 <category>open_source</category>
-<description>Hugging Face 模型 · image-text-to-text · 下载 0 · 收藏 177 — 来源：huggingface — 原文：https://huggingface.co/unsloth/Muse-Glimmer-1.5-30B-GGUF</description>
+<description>Hugging Face 模型 · image-text-to-text · 下载 58,407 · 收藏 195 — 来源：huggingface — 原文：https://huggingface.co/AtomicChat/Muse-Glimmer-1.5-30B-Uncensored-GGUF</description>
+</item>
+<item>
+<title>Mom sues Google, says Gemini urged teen daughter to run away</title>
+<link>https://HuanMoovo.github.io/gecko/#/event/evt_4a027f04eea3</link>
+<guid isPermaLink="false">evt_4a027f04eea3</guid>
+<pubDate>Sat, 19 Dec 2026 14:40:14 +0000</pubDate>
+<category>foundation_models</category>
+<description>来源：google_ai_blog · deepmind_blog · hackernews · techcrunch_ai · latent_space · hn_frontpage — 原文：https://arstechnica.com/tech-policy/2026/12/mom-sues-google-says-gemini-urged-teen-daughter-to-run-away/</description>
 </item>
 <item>
 <title>jesdga/Mistral-5-Nano-Basalt</title>
@@ -38,14 +54,6 @@
 <pubDate>Fri, 18 Dec 2026 19:57:18 +0000</pubDate>
 <category>open_source</category>
 <description>Hugging Face 模型 · model · 下载 0 · 收藏 137 — 来源：huggingface · techcrunch_ai · hackernews — 原文：https://huggingface.co/jesdga/Mistral-5-Nano-Basalt</description>
-</item>
-<item>
-<title>Anthropic Expands Blocks on LLM Research</title>
-<link>https://HuanMoovo.github.io/gecko/#/event/evt_bf9a726806e9</link>
-<guid isPermaLink="false">evt_bf9a726806e9</guid>
-<pubDate>Sat, 19 Dec 2026 04:20:40 +0000</pubDate>
-<category>foundation_models</category>
-<description>来源：hackernews · hn_frontpage · techcrunch_ai — 原文：https://twitter.com/Sam_McCandlish/status/2134118897267728668</description>
 </item>
 <item>
 <title>Understanding AI agent costs: Agent-level cost visibility with Amazon Bedrock AgentCore</title>
@@ -102,70 +110,6 @@
 <pubDate>Fri, 18 Dec 2026 19:51:41 +0000</pubDate>
 <category>research</category>
 <description>来源：google_ai_blog · deepmind_blog · verge_ai · hackernews — 原文：https://www.theguardian.com/technology/2026/dec/18/google-ai-researcher-resigns-slowdown</description>
-</item>
-<item>
-<title>Gemini Helium</title>
-<link>https://HuanMoovo.github.io/gecko/#/event/evt_4a027f04eea3</link>
-<guid isPermaLink="false">evt_4a027f04eea3</guid>
-<pubDate>Fri, 18 Dec 2026 16:33:12 +0000</pubDate>
-<category>foundation_models</category>
-<description>Comments — 来源：google_ai_blog · deepmind_blog · hackernews · techcrunch_ai · latent_space · hn_frontpage — 原文：https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/</description>
-</item>
-<item>
-<title>google/embeddinggemma-biomed</title>
-<link>https://HuanMoovo.github.io/gecko/#/event/evt_224080d5625f</link>
-<guid isPermaLink="false">evt_224080d5625f</guid>
-<pubDate>Thu, 17 Dec 2026 17:00:00 +0000</pubDate>
-<category>open_source</category>
-<description>Hugging Face 模型 · feature-extraction · 下载 407 · 收藏 145 — 来源：google_ai_blog · huggingface — 原文：https://huggingface.co/google/embeddinggemma-biomed</description>
-</item>
-<item>
-<title>Governing an AI-Built Evaluation: A Controlled Study of the audit-xls Agent Skill</title>
-<link>https://HuanMoovo.github.io/gecko/#/event/evt_82fe758795bd</link>
-<guid isPermaLink="false">evt_82fe758795bd</guid>
-<pubDate>Thu, 17 Dec 2026 18:31:34 +0000</pubDate>
-<category>research</category>
-<description>As AI coding agents take on more implementation work, the engineer's main task shifts from writing code to specifying behaviour in advance and demonstrating that it was achieved. This report describes a 13-stage, protocol-driven methodology that applies established systems-engineering, verification-and-validation and experimental controls to AI-built systems under continuous human authority, with evidence and written human authorization required at each major transition. The methodology is demonstrated in SKV-01, a controlled evaluation of Anthropic's published financial-spreadsheet auditing s — 来源：hackernews · github · aws_ml · arxiv — 原文：https://arxiv.org/abs/2612.27668v1</description>
-</item>
-<item>
-<title>Arabic ASR with NVIDIA Nemotron 3.5 Transcribe: Why the Prompt Language Matters</title>
-<link>https://HuanMoovo.github.io/gecko/#/event/evt_59f1bf3e6f68</link>
-<guid isPermaLink="false">evt_59f1bf3e6f68</guid>
-<pubDate>Fri, 18 Dec 2026 05:00:13 +0000</pubDate>
-<category>industry</category>
-<description>来源：hf_blog — 原文：https://huggingface.co/blog/nvidia/nemotron-transcribe-arabic-prompts</description>
-</item>
-<item>
-<title>Build and refine dashboards through conversation in AWS Quick</title>
-<link>https://HuanMoovo.github.io/gecko/#/event/evt_57e55e4fa5c8</link>
-<guid isPermaLink="false">evt_57e55e4fa5c8</guid>
-<pubDate>Thu, 17 Dec 2026 21:02:54 +0000</pubDate>
-<category>industry</category>
-<description>AWS Quick now lets authors build and refine a complete multi-sheet analysis through conversation, then publish it as a dashboard. This post follows one category review from the first prompt to a finished analysis in AWS Quick chat and the docked analysis editor, and the checks that stay with you as the author. — 来源：techcrunch_ai · hackernews · aws_ml — 原文：https://aws.amazon.com/blogs/machine-learning/build-and-refine-dashboards-through-conversation-in-aws-quick/</description>
-</item>
-<item>
-<title>Hybrid Analytic Differentiability for Physics Simulation</title>
-<link>https://HuanMoovo.github.io/gecko/#/event/evt_ec9490f934db</link>
-<guid isPermaLink="false">evt_ec9490f934db</guid>
-<pubDate>Thu, 17 Dec 2026 19:55:41 +0000</pubDate>
-<category>research</category>
-<description>GPU-batched differentiable simulators usually obtain gradients through source-to-source auto-differentiation of the forward dynamics, implemented as operations in a tensor framework. Obtaining stable gradients this way can require ad hoc smoothing and modifications of the dynamics, solver, or integrator, thereby altering the forward simulation. In principle, MuJoCo's soft-contact and soft-constraint formulation reduces the constrained primal problem to unconstrained convex optimization over accelerations, for which the resulting dynamics are analytically differentiable. In practice, however, M — 来源：hackernews · arxiv · techcrunch_ai — 原文：https://arxiv.org/abs/2612.29429v1</description>
-</item>
-<item>
-<title>EFF calls on Google to let everyone turn off AI in Search, launches an AI-removing extension</title>
-<link>https://HuanMoovo.github.io/gecko/#/event/evt_7df2261b845a</link>
-<guid isPermaLink="false">evt_7df2261b845a</guid>
-<pubDate>Fri, 18 Dec 2026 22:19:44 +0000</pubDate>
-<category>industry</category>
-<description>The digital rights group also introduced a free browser extension that removes AI-generated summaries from Google and Bing. — 来源：techcrunch_ai · hackernews — 原文：https://techcrunch.com/2026/12/18/eff-calls-on-google-to-let-everyone-turn-off-ai-in-search-launches-an-ai-removing-extension/</description>
-</item>
-<item>
-<title>Towards a Faster FPRAS for #CFG</title>
-<link>https://HuanMoovo.github.io/gecko/#/event/evt_909ba1317d16</link>
-<guid isPermaLink="false">evt_909ba1317d16</guid>
-<pubDate>Thu, 17 Dec 2026 21:14:21 +0000</pubDate>
-<category>research</category>
-<description>#CFG is the problem of counting the distinct strings of length-n generated by a context-free grammar (CFG). It is known to be #P-complete and fundamentally challenging in formal language theory, with various applications in verification, databases and software testing. The first fully polynomial-time randomized approximation scheme (FPRAS) for #CFG, by Meel and de Colnet, reduces #CFG to counting distinct monomials in a homogeneous multilinear \((+,\times)\)-program and applies a costly depth reduction to this program to control estimation errors. However, this approach is impractical due to i — 来源：arxiv · mit_tr_ai · simonwillison — 原文：https://arxiv.org/abs/2612.27744v1</description>
 </item>
 </channel>
 </rss>

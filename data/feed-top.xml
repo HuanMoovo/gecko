@@ -5,23 +5,23 @@
 <link>https://HuanMoovo.github.io/gecko/</link>
 <description>按事件热度筛选：独立来源越多越靠前（半衰期 18h）</description>
 <language>zh-cn</language>
-<lastBuildDate>Sat, 19 Dec 2026 22:40:45 +0000</lastBuildDate>
+<lastBuildDate>Sun, 20 Dec 2026 03:00:36 +0000</lastBuildDate>
 <atom:link href="https://HuanMoovo.github.io/gecko/data/feed-top.xml" rel="self" type="application/rss+xml"/>
 <item>
 <title>A new kind of cyberattack is targeting coding agents</title>
 <link>https://HuanMoovo.github.io/gecko/#/event/evt_ed455fa4563c</link>
 <guid isPermaLink="false">evt_ed455fa4563c</guid>
-<pubDate>Sat, 19 Dec 2026 21:53:24 +0000</pubDate>
+<pubDate>Sat, 19 Dec 2026 22:27:57 +0000</pubDate>
 <category>agents</category>
 <description>The virus works by altering a target's configuration files, which are read every time an AI agent begins a session. — 来源：hackernews · github · techcrunch_ai · verge_ai · simonwillison · arxiv — 原文：https://techcrunch.com/2026/12/15/a-new-kind-of-cyberattack-is-targeting-coding-agents/</description>
 </item>
 <item>
-<title>Is Anthropic restricting AI research for safety — or to ‘kneecap’ its competitors?</title>
+<title>Don't let Anthropic's fear drive us into a government-enforced AI oligopoly</title>
 <link>https://HuanMoovo.github.io/gecko/#/event/evt_bf9a726806e9</link>
 <guid isPermaLink="false">evt_bf9a726806e9</guid>
-<pubDate>Sat, 19 Dec 2026 20:05:57 +0000</pubDate>
-<category>research</category>
-<description>Anthropic said, "We expect this approach to be unpopular." — 来源：hackernews · hn_frontpage · techcrunch_ai · interconnects — 原文：https://techcrunch.com/2026/12/19/is-anthropic-restricting-ai-research-for-safety-or-to-kneecap-its-competitors/</description>
+<pubDate>Sat, 19 Dec 2026 21:58:28 +0000</pubDate>
+<category>industry</category>
+<description>来源：hackernews · hn_frontpage · techcrunch_ai · interconnects — 原文：https://jacob.gold/posts/dont-let-fear-drive-us-into-a-government-enforced-ai-oligopoly/</description>
 </item>
 <item>
 <title>Market beyond your means</title>
@@ -48,12 +48,12 @@
 <description>来源：google_ai_blog · deepmind_blog · hackernews · techcrunch_ai · latent_space · hn_frontpage — 原文：https://arstechnica.com/tech-policy/2026/12/mom-sues-google-says-gemini-urged-teen-daughter-to-run-away/</description>
 </item>
 <item>
-<title>Google releases an open-source tool that reduces coding agent token usage</title>
+<title>algorithmicsuperintelligence/openevolve — Open-source implementation of AlphaEvolve</title>
 <link>https://HuanMoovo.github.io/gecko/#/event/evt_ac968c903ccd</link>
 <guid isPermaLink="false">evt_ac968c903ccd</guid>
 <pubDate>Sat, 19 Dec 2026 16:58:16 +0000</pubDate>
-<category>agents</category>
-<description>来源：simonwillison · google_ai_blog · hackernews — 原文：https://cloud.google.com/blog/products/databases/cut-ai-coding-agent-token-costs-with-code-graphs-on-spanner</description>
+<category>open_source</category>
+<description>Open-source implementation of AlphaEvolve · topics: alpha-evolve, alphacode, alphaevolve, coding-agent, deepmind, deepmind-lab · ⭐ 8,066 · Python — 来源：simonwillison · google_ai_blog · hackernews · github — 原文：https://github.com/algorithmicsuperintelligence/openevolve</description>
 </item>
 <item>
 <title>jesdga/Mistral-5-Nano-Basalt</title>
@@ -70,38 +70,6 @@
 <pubDate>Sat, 19 Dec 2026 21:29:21 +0000</pubDate>
 <category>foundation_models</category>
 <description>来源：hackernews · techcrunch_ai · verge_ai — 原文：https://dumpclaude.com/</description>
-</item>
-<item>
-<title>Understanding AI agent costs: Agent-level cost visibility with Amazon Bedrock AgentCore</title>
-<link>https://HuanMoovo.github.io/gecko/#/event/evt_a6dff007c9ef</link>
-<guid isPermaLink="false">evt_a6dff007c9ef</guid>
-<pubDate>Fri, 18 Dec 2026 18:17:12 +0000</pubDate>
-<category>agents</category>
-<description>AI agents choose their execution paths at runtime, which makes their costs hard to predict. This first post in a series explores agent cost visibility in Amazon Bedrock AgentCore Observability: how to attribute estimated costs to agents, sessions, traces, and spans, set Amazon CloudWatch cost alarms, and score cost efficiency against task success. — 来源：aws_ml — 原文：https://aws.amazon.com/blogs/machine-learning/understanding-ai-agent-costs-agent-level-cost-visibility-with-amazon-bedrock-agentcore/</description>
-</item>
-<item>
-<title>两个Meta华人大牛仿真RSI创业，一手机器人《献给爱丽丝》上万点赞</title>
-<link>https://HuanMoovo.github.io/gecko/#/event/evt_37cecb99d6ac</link>
-<guid isPermaLink="false">evt_37cecb99d6ac</guid>
-<pubDate>Fri, 18 Dec 2026 09:38:37 +0000</pubDate>
-<category>robotics</category>
-<description>来源：hackernews · techcrunch_ai · arxiv · verge_ai · qbitai — 原文：https://www.qbitai.com/2026/12/517873.html</description>
-</item>
-<item>
-<title>Qodo reviews code 1.5x as fast with 50% fewer tokens</title>
-<link>https://HuanMoovo.github.io/gecko/#/event/evt_d2252326f8a1</link>
-<guid isPermaLink="false">evt_d2252326f8a1</guid>
-<pubDate>Fri, 18 Dec 2026 11:30:00 +0000</pubDate>
-<category>foundation_models</category>
-<description>GPT-5.6 speeds up reviews and cuts token use compared with GPT-5.5, while GPT-6 raises the share of bug findings users act on by 20%. — 来源：arxiv · openai_blog — 原文：https://openai.com/business/customer-stories/qodo</description>
-</item>
-<item>
-<title>The Issue with Nvidia No One Is Talking About</title>
-<link>https://HuanMoovo.github.io/gecko/#/event/evt_afce8991c68d</link>
-<guid isPermaLink="false">evt_afce8991c68d</guid>
-<pubDate>Fri, 18 Dec 2026 21:36:10 +0000</pubDate>
-<category>industry</category>
-<description>来源：techcrunch_ai · hackernews · verge_ai · hn_frontpage — 原文：https://www.meidasplus.com/p/the-issue-with-nvidia-no-one-is-talking</description>
 </item>
 </channel>
 </rss>

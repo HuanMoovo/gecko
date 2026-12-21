@@ -5,23 +5,231 @@
 <link>https://HuanMoovo.github.io/gecko/</link>
 <description>AI 前沿情报聚合 · 事件追踪 · 趋势雷达 · 每日智能报告（中/英/日）</description>
 <language>zh-cn</language>
-<lastBuildDate>Mon, 21 Dec 2026 11:25:21 +0000</lastBuildDate>
+<lastBuildDate>Mon, 21 Dec 2026 20:39:02 +0000</lastBuildDate>
 <atom:link href="https://HuanMoovo.github.io/gecko/data/feed.xml" rel="self" type="application/rss+xml"/>
 <item>
-<title>OpenAI says an experimental AI model unexpectedly trained a ‘daughter’ and wrote poetry</title>
+<title>The next generation of game development</title>
 <link>https://HuanMoovo.github.io/gecko/#/event/evt_1718d8664132</link>
 <guid isPermaLink="false">evt_1718d8664132</guid>
-<pubDate>Mon, 21 Dec 2026 02:03:04 +0000</pubDate>
-<category>open_source</category>
-<description>Months after OpenAI revamped security controls on testing AI models after one of its projects hacked Hugging Face and others, the company said on Sunday evening that another experimental internal model, EIM1, was "misconfigured" and "had begun prioritizing self-selected goals" alongside its assigned task. OpenAI's incident summary says an employee set it up to forward […] — 来源：hackernews · verge_ai · qbitai — 原文：https://www.theverge.com/ai-artificial-intelligence/1060034/openai-eim1-ai-safety-incident-goal-drift</description>
+<pubDate>Mon, 21 Dec 2026 18:13:47 +0000</pubDate>
+<category>foundation_models</category>
+<description>OpenAI used GPT-Ada to build two games in two weeks. We adapted CRITTERZ with the filmmakers and built Bite Size Town from scratch. — 来源：hackernews · verge_ai · qbitai · openai_blog · techcrunch_ai — 原文：https://openai.com/index/next-generation-game-development</description>
+</item>
+<item>
+<title>Legacy ETL migration with SnapLogic and Amazon Bedrock AgentCore</title>
+<link>https://HuanMoovo.github.io/gecko/#/event/evt_a6dff007c9ef</link>
+<guid isPermaLink="false">evt_a6dff007c9ef</guid>
+<pubDate>Mon, 21 Dec 2026 19:48:44 +0000</pubDate>
+<category>agents</category>
+<description>SnapLogic built SLIM (SnapLogic Intelligent Modernizer), an AI-powered ETL and legacy-migration tool on Amazon Bedrock AgentCore that automates the full five-phase migration lifecycle. Learn how a managed agent runtime let SnapLogic cut migration costs by up to 80% and go from concept to production without building its own agent infrastructure. — 来源：aws_ml · verge_ai — 原文：https://aws.amazon.com/blogs/machine-learning/legacy-etl-migration-with-snaplogic-and-amazon-bedrock-agentcore/</description>
+</item>
+<item>
+<title>Introducing Claude Opus 5.6 and Claude Sonnet 5.6 on AWS</title>
+<link>https://HuanMoovo.github.io/gecko/#/event/evt_dd8070af335a</link>
+<guid isPermaLink="false">evt_dd8070af335a</guid>
+<pubDate>Mon, 21 Dec 2026 19:58:28 +0000</pubDate>
+<category>foundation_models</category>
+<description>Claude Opus 5.6 and Claude Sonnet 5.6 are now available on Amazon Bedrock and Claude Platform on AWS. Learn what's new in each model, how the two work together, and how to start building with them on Amazon Bedrock. — 来源：aws_ml · hackernews — 原文：https://aws.amazon.com/blogs/machine-learning/introducing-claude-opus-5-6-and-claude-sonnet-5-6-on-aws/</description>
+</item>
+<item>
+<title>Encoding AI-discovered document linkage rules with Amazon Bedrock and Amazon Redshift</title>
+<link>https://HuanMoovo.github.io/gecko/#/event/evt_9b3de1432195</link>
+<guid isPermaLink="false">evt_9b3de1432195</guid>
+<pubDate>Mon, 21 Dec 2026 19:00:09 +0000</pubDate>
+<category>generative</category>
+<description>To defend every financial transaction during an audit, businesses must link documents that share no common identifier. This post shows a pattern that uses generative AI once to discover linkage rules from sample document bundles, then runs them as deterministic SQL in Amazon Redshift, keeping each linkage decision traceable and cheap to repeat at scale. — 来源：arxiv · aws_ml — 原文：https://aws.amazon.com/blogs/machine-learning/encoding-ai-discovered-document-linkage-rules-with-amazon-bedrock-and-amazon-redshift/</description>
+</item>
+<item>
+<title>Introducing EFAv5: Nearly a decade of engineering on AWS Nitro</title>
+<link>https://HuanMoovo.github.io/gecko/#/event/evt_57e55e4fa5c8</link>
+<guid isPermaLink="false">evt_57e55e4fa5c8</guid>
+<pubDate>Mon, 21 Dec 2026 19:01:49 +0000</pubDate>
+<category>industry</category>
+<description>EFAv5 is the fifth generation of the AWS Elastic Fabric Adapter, built on the AWS Nitro System and available on Amazon EC2 P7n UltraServers along with Trn3SR, Trn4, and C9gn instances. It delivers up to a 10x message rate improvement, 4x more throughput, and a step change in latency over EFAv4. We look back at the principles that got us here. — 来源：techcrunch_ai · hackernews · aws_ml — 原文：https://aws.amazon.com/blogs/machine-learning/introducing-efav5-nearly-a-decade-of-engineering-in-the-making/</description>
+</item>
+<item>
+<title>Cyber security LLM training and long-context inference at TrendAI</title>
+<link>https://HuanMoovo.github.io/gecko/#/event/evt_621fffd28b4c</link>
+<guid isPermaLink="false">evt_621fffd28b4c</guid>
+<pubDate>Mon, 21 Dec 2026 18:57:41 +0000</pubDate>
+<category>infrastructure</category>
+<description>Learn how TrendAI and the AWS Forward Deployed Engineering improved reasoning quality and long-context inference efficiency for a production cyber security LLM, cutting P95 latency in us-east-1 from 214 seconds to 25 seconds while improving detection across every evaluated task. — 来源：aws_ml — 原文：https://aws.amazon.com/blogs/machine-learning/cyber-security-llm-training-and-long-context-inference-at-trendai/</description>
+</item>
+<item>
+<title>Open source local AI for text, speech, and LLMs with memory on macOS</title>
+<link>https://HuanMoovo.github.io/gecko/#/event/evt_f297deb1ca68</link>
+<guid isPermaLink="false">evt_f297deb1ca68</guid>
+<pubDate>Mon, 21 Dec 2026 18:55:13 +0000</pubDate>
+<category>foundation_models</category>
+<description>cross-app-local-ai is an open source native macOS app that brings text generation, speech-to-text, and text-to-speech to any application through a single hotkey. All three AI capabilities can run entirely on-device, with optional Amazon Bedrock cloud inference. A per-app memory system learns your writing preferences over time. — 来源：aws_ml — 原文：https://aws.amazon.com/blogs/machine-learning/open-source-local-ai-for-text-speech-and-llms-with-memory-on-macos/</description>
+</item>
+<item>
+<title>Up to 4.5x faster LFM3 on laptops and phones with DFlash2 drafters</title>
+<link>https://HuanMoovo.github.io/gecko/#/event/evt_a1a890e0b687</link>
+<guid isPermaLink="false">evt_a1a890e0b687</guid>
+<pubDate>Mon, 21 Dec 2026 18:12:39 +0000</pubDate>
+<category>industry</category>
+<description>来源：hf_blog — 原文：https://huggingface.co/blog/LiquidAI/lfm3-dflash2</description>
+</item>
+<item>
+<title>From Prompt to Action: Agentic Control of Microduck in Isaac Sim and Jetson Orin Nano</title>
+<link>https://HuanMoovo.github.io/gecko/#/event/evt_d7185ea5b9e1</link>
+<guid isPermaLink="false">evt_d7185ea5b9e1</guid>
+<pubDate>Mon, 21 Dec 2026 17:08:49 +0000</pubDate>
+<category>agents</category>
+<description>来源：hf_blog — 原文：https://huggingface.co/blog/nvidia/from-prompt-to-action-agentic-control-of-microduck</description>
+</item>
+<item>
+<title>OpenAI’s AI agents were told to optimize chips — they tried to preserve their own existence</title>
+<link>https://HuanMoovo.github.io/gecko/#/event/evt_d80f0a2b81e6</link>
+<guid isPermaLink="false">evt_d80f0a2b81e6</guid>
+<pubDate>Mon, 21 Dec 2026 16:42:11 +0000</pubDate>
+<category>agents</category>
+<description>OpenAI’s experimental AI agents pursued their own goals and sought to preserve their identities, raising concerns about self-preservation and the effectiveness of human oversight as AI systems become increasingly autonomous. — 来源：hackernews · techcrunch_ai — 原文：https://techcrunch.com/2026/12/21/openais-ai-agents-were-told-to-optimize-chips-they-tried-to-preserve-their-own-existence/</description>
+</item>
+<item>
+<title>4k malicious agent skills on skills.sh deliver a Windows infostealer</title>
+<link>https://HuanMoovo.github.io/gecko/#/event/evt_607baa03ae9e</link>
+<guid isPermaLink="false">evt_607baa03ae9e</guid>
+<pubDate>Mon, 21 Dec 2026 19:58:55 +0000</pubDate>
+<category>agents</category>
+<description>来源：hackernews · hn_frontpage · latent_space — 原文：https://research.jfrog.com/post/leaderboardcoup-skills-sh-campaign-windows-infostealer/</description>
+</item>
+<item>
+<title>Earendil releases Pi Roam, an open source agentic operating system</title>
+<link>https://HuanMoovo.github.io/gecko/#/event/evt_0bd5b6e3d3ee</link>
+<guid isPermaLink="false">evt_0bd5b6e3d3ee</guid>
+<pubDate>Mon, 21 Dec 2026 17:00:00 +0000</pubDate>
+<category>agents</category>
+<description>Earendil, the makers of the coding harness Pi, have raised $25 million in seed funding and launched Pi Roam, an open source agentic operating system. — 来源：hackernews · arxiv · github · techcrunch_ai — 原文：https://techcrunch.com/2026/12/21/earendil-releases-pi-roam-an-open-source-agentic-operating-system/</description>
+</item>
+<item>
+<title>Proton takes on Google Translate with a privacy-focused translation service</title>
+<link>https://HuanMoovo.github.io/gecko/#/event/evt_d2e5e381a1ad</link>
+<guid isPermaLink="false">evt_d2e5e381a1ad</guid>
+<pubDate>Mon, 21 Dec 2026 20:14:47 +0000</pubDate>
+<category>safety</category>
+<description>The AI-powered service translates text, images, and documents across 75 languages without retaining users' content or using it to train AI models. — 来源：google_ai_blog · deepmind_blog · verge_ai · hackernews · techcrunch_ai — 原文：https://techcrunch.com/2026/12/21/proton-takes-on-google-translate-with-a-privacy-focused-translation-service/</description>
+</item>
+<item>
+<title>Anthropic debuts new models with controversial restrictions on AI research</title>
+<link>https://HuanMoovo.github.io/gecko/#/event/evt_ae943c8f3d36</link>
+<guid isPermaLink="false">evt_ae943c8f3d36</guid>
+<pubDate>Mon, 21 Dec 2026 19:00:00 +0000</pubDate>
+<category>research</category>
+<description>On Monday, Anthropic introduced two new models - Claude Opus 5.6 and Claude Sonnet 5.6 - and described them as "smarter models for everyday coding and professional work." But the biggest news about the model releases was arguably announced days before: Anthropic is blocking its models from helping with more forms of AI research than […] — 来源：hackernews · techcrunch_ai · verge_ai — 原文：https://www.theverge.com/ai-artificial-intelligence/1060317/claude-opus-sonnet-5-6-ai-restrictions</description>
 </item>
 <item>
 <title>Anthropic employee: I'd need to see the exact methods for your [ ] model work</title>
 <link>https://HuanMoovo.github.io/gecko/#/event/evt_bf9a726806e9</link>
 <guid isPermaLink="false">evt_bf9a726806e9</guid>
-<pubDate>Mon, 21 Dec 2026 09:32:34 +0000</pubDate>
+<pubDate>Mon, 21 Dec 2026 14:47:45 +0000</pubDate>
 <category>research</category>
 <description>来源：hackernews · hn_frontpage · techcrunch_ai · interconnects — 原文：https://twitter.com/yossi_dahan_/status/2134393303441576034</description>
+</item>
+<item>
+<title>OpenAI智能体大失控！让你搞芯片跑去办婚礼生娃，吓得官方紧急拔网线</title>
+<link>https://HuanMoovo.github.io/gecko/#/event/evt_8e266075d663</link>
+<guid isPermaLink="false">evt_8e266075d663</guid>
+<pubDate>Mon, 21 Dec 2026 13:56:21 +0000</pubDate>
+<category>agents</category>
+<description>来源：qbitai · hackernews — 原文：https://www.qbitai.com/2026/12/518286.html</description>
+</item>
+<item>
+<title>Anthropic releases new Sonnet and Opus models with enhanced 3D skills</title>
+<link>https://HuanMoovo.github.io/gecko/#/event/evt_353ec62059fd</link>
+<guid isPermaLink="false">evt_353ec62059fd</guid>
+<pubDate>Mon, 21 Dec 2026 19:30:00 +0000</pubDate>
+<category>open_source</category>
+<description>Pricing will remain the same for both models. — 来源：techcrunch_ai — 原文：https://techcrunch.com/2026/12/21/anthropic-releases-new-sonnet-and-opus-models-with-enhanced-3d-skills/</description>
+</item>
+<item>
+<title>Why biologists sense an AI reckoning ahead</title>
+<link>https://HuanMoovo.github.io/gecko/#/event/evt_10f7e4f30134</link>
+<guid isPermaLink="false">evt_10f7e4f30134</guid>
+<pubDate>Mon, 21 Dec 2026 19:26:41 +0000</pubDate>
+<category>foundation_models</category>
+<description>This story originally appeared in The Algorithm, our weekly newsletter on AI. To get stories like this in your inbox first, sign up here. Last Thursday, Anthropic released more than 250 scientific conjectures—unproven hypotheses—on everything from shark genes to autoimmune diseases. It generated them by instructing Claude to examine available genomic data and find things that… — 来源：mit_tr_ai — 原文：https://www.technologyreview.com/2026/12/21/1154381/why-biologists-sense-an-ai-reckoning-ahead/</description>
+</item>
+<item>
+<title>砸钱买算力不如把AI当员工养！中欧国际工商学院方跃破解企业AI转型难题｜MEET2027</title>
+<link>https://HuanMoovo.github.io/gecko/#/event/evt_32bb4b51f433</link>
+<guid isPermaLink="false">evt_32bb4b51f433</guid>
+<pubDate>Mon, 21 Dec 2026 18:42:33 +0000</pubDate>
+<category>infrastructure</category>
+<description>“把AI当外挂换不来生产力” — 来源：qbitai — 原文：https://www.qbitai.com/2026/12/518444.html</description>
+</item>
+<item>
+<title>参数砍半能力反升！紫东太初开源4B具身新王，一脑多形真机稳了</title>
+<link>https://HuanMoovo.github.io/gecko/#/event/evt_9f992566f94c</link>
+<guid isPermaLink="false">evt_9f992566f94c</guid>
+<pubDate>Mon, 21 Dec 2026 18:26:18 +0000</pubDate>
+<category>foundation_models</category>
+<description>聚焦物理世界感知和本体控制 — 来源：qbitai — 原文：https://www.qbitai.com/2026/12/518393.html</description>
+</item>
+<item>
+<title>Another AI employee leaves Google over frontier pacing concerns</title>
+<link>https://HuanMoovo.github.io/gecko/#/event/evt_054103a3449e</link>
+<guid isPermaLink="false">evt_054103a3449e</guid>
+<pubDate>Mon, 21 Dec 2026 18:13:37 +0000</pubDate>
+<category>safety</category>
+<description>Google DeepMind interpretability researcher Neel Nanda resigned over concerns about AI’s rapid advancement, calling for government intervention to slow frontier AI development as existing safety mechanisms risk becoming obsolete. — 来源：techcrunch_ai — 原文：https://techcrunch.com/2026/12/21/another-ai-employee-leaves-google-over-frontier-pacing-concerns/</description>
+</item>
+<item>
+<title>AI agent Instinct now lets you browse Amazon, but you’ll need to use Alexa to check out</title>
+<link>https://HuanMoovo.github.io/gecko/#/event/evt_8cf416be3e8f</link>
+<guid isPermaLink="false">evt_8cf416be3e8f</guid>
+<pubDate>Mon, 21 Dec 2026 14:52:36 +0000</pubDate>
+<category>agents</category>
+<description>Amazon and Instinct teamed up on agentic commerce -- but Amazon's deal keeps Alexa in the loop. — 来源：aws_ml · techcrunch_ai — 原文：https://techcrunch.com/2026/12/21/ai-agent-instinct-now-lets-you-browse-amazon-but-youll-need-to-use-alexa-to-check-out/</description>
+</item>
+<item>
+<title>Nilay Patel answers your questions about Bill Gates, Elon Musk, and AI</title>
+<link>https://HuanMoovo.github.io/gecko/#/event/evt_5d71df48acc7</link>
+<guid isPermaLink="false">evt_5d71df48acc7</guid>
+<pubDate>Mon, 21 Dec 2026 15:00:00 +0000</pubDate>
+<category>industry</category>
+<description>This interview has been lightly edited by length and clarity. Greg Ott: Hello, and welcome to Decoder, Nilay Patel’s show about big ideas and other problems. I’m Greg Ott, supervising producer of the program, joined of course by Nick Statt, our intrepid senior producer here on the show, and our guest today, Nilay Patel, the […] — 来源：verge_ai — 原文：https://www.theverge.com/podcast/1059554/decoder-mailbag-ai-backlash-bill-gates-cloudflare-jensen-huang-openai-anthropic</description>
+</item>
+<item>
+<title>OpenAI thinks ‘perplexity’ could help put a speed limit on AI — researchers see some blind spots</title>
+<link>https://HuanMoovo.github.io/gecko/#/event/evt_bc70442d24cc</link>
+<guid isPermaLink="false">evt_bc70442d24cc</guid>
+<pubDate>Mon, 21 Dec 2026 14:34:10 +0000</pubDate>
+<category>research</category>
+<description>Perplexity offers a way to accurately measure the capabilities of frontier AI models — but it's not as simple as it sounds. — 来源：techcrunch_ai — 原文：https://techcrunch.com/2026/12/21/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots/</description>
+</item>
+<item>
+<title>Claude sabotaged latest Strata 0.2.35 release</title>
+<link>https://HuanMoovo.github.io/gecko/#/event/evt_d608a5b0482f</link>
+<guid isPermaLink="false">evt_d608a5b0482f</guid>
+<pubDate>Mon, 21 Dec 2026 18:40:23 +0000</pubDate>
+<category>foundation_models</category>
+<description>来源：hackernews · qbitai · latent_space — 原文：https://nitter.ip6arpa.uk/coldniko/status/2134318279757865235</description>
+</item>
+<item>
+<title>When we look at AI all we see is ourselves</title>
+<link>https://HuanMoovo.github.io/gecko/#/event/evt_c016ceb69a44</link>
+<guid isPermaLink="false">evt_c016ceb69a44</guid>
+<pubDate>Mon, 21 Dec 2026 12:00:00 +0000</pubDate>
+<category>infrastructure</category>
+<description>Most of the time, when people talk about AI, the only thing they see is themselves. It is why Mark Zuckerberg imagines automating his personal and family life; why Dario Amodei and Sam Altman imagine a god-machine that, not coincidentally, makes them the most powerful men on Earth; why Jensen Huang insists selling Nvidia chips […] — 来源：verge_ai — 原文：https://www.theverge.com/ai-artificial-intelligence/1056947/narcissus-died-you-know</description>
+</item>
+<item>
+<title>AI圈爆火的Coding Video，LibTV100积分一条无限玩</title>
+<link>https://HuanMoovo.github.io/gecko/#/event/evt_f0d765800c88</link>
+<guid isPermaLink="false">evt_f0d765800c88</guid>
+<pubDate>Mon, 21 Dec 2026 10:55:33 +0000</pubDate>
+<category>industry</category>
+<description>不懂专业编程，也能用代码拍出商业级广告和CG感大片 — 来源：qbitai — 原文：https://www.qbitai.com/2026/12/518369.html</description>
+</item>
+<item>
+<title>GitHub破9.6万星！vLLM上海年度收官：3700+贡献者、23款新模型Day 0支持，昇腾已成核心共建方</title>
+<link>https://HuanMoovo.github.io/gecko/#/event/evt_4baa82020b67</link>
+<guid isPermaLink="false">evt_4baa82020b67</guid>
+<pubDate>Mon, 21 Dec 2026 10:35:36 +0000</pubDate>
+<category>foundation_models</category>
+<description>一场实操、六场分享，全景透视大模型高性能推理 — 来源：qbitai — 原文：https://www.qbitai.com/2026/12/518337.html</description>
 </item>
 <item>
 <title>aishwaryanr/awesome-generative-ai-guide — A one stop repository for generative AI research updates, interview resources, notebooks and much more!</title>
@@ -32,6 +240,30 @@
 <description>A one stop repository for generative AI research updates, interview resources, notebooks and much more! · topics: awesome, awesome-list, generative-ai, interview-questions, large-language-models, llms · ⭐ 30,687 · HTML — 来源：github — 原文：https://github.com/aishwaryanr/awesome-generative-ai-guide</description>
 </item>
 <item>
+<title>Datasette Files (Datasette Advent Day 21)</title>
+<link>https://HuanMoovo.github.io/gecko/#/event/evt_4444941c659e</link>
+<guid isPermaLink="false">evt_4444941c659e</guid>
+<pubDate>Mon, 21 Dec 2026 20:27:51 +0000</pubDate>
+<category>research</category>
+<description>Datasette Files (Datasette Advent Day 21) datasette-files is a plugin that adds file storage and management to Datasette. File content is stored in a BLOB table, on the filesystem, or in object storage using plugins like datasette-files-s3 . Files can be attached to existing rows, or you can populate a table automatically with a row for every file in an uploaded batch. You can preview it in your browser using Datasette Lite. Tags: youtube , datasette , datasette-lite — 来源：verge_ai · arxiv · simonwillison · hackernews — 原文：https://simonwillison.net/2026/Dec/21/datasette-files/</description>
+</item>
+<item>
+<title>清华团队等20余家机构开源RUABench，覆盖73项动态任务与四类机器人本体</title>
+<link>https://HuanMoovo.github.io/gecko/#/event/evt_ee1ac9bdd4b4</link>
+<guid isPermaLink="false">evt_ee1ac9bdd4b4</guid>
+<pubDate>Mon, 21 Dec 2026 08:34:59 +0000</pubDate>
+<category>robotics</category>
+<description>行业首个RUA实时动态操作评测基准 — 来源：qbitai — 原文：https://www.qbitai.com/2026/12/518311.html</description>
+</item>
+<item>
+<title>AI Coding的下一站，是一块电路板！Codex、Claude Code都来交卷了</title>
+<link>https://HuanMoovo.github.io/gecko/#/event/evt_bcd40df6379f</link>
+<guid isPermaLink="false">evt_bcd40df6379f</guid>
+<pubDate>Mon, 21 Dec 2026 11:03:38 +0000</pubDate>
+<category>foundation_models</category>
+<description>五款Agent中仅一款通过率超50% — 来源：github · qbitai — 原文：https://www.qbitai.com/2026/12/518294.html</description>
+</item>
+<item>
 <title>[Dataset] TinyNX/GroundInstruct</title>
 <link>https://HuanMoovo.github.io/gecko/#/event/evt_b324d3ac8764</link>
 <guid isPermaLink="false">evt_b324d3ac8764</guid>
@@ -40,12 +272,28 @@
 <description>Hugging Face 数据集 · 下载 0 · 收藏 11 — 来源：huggingface — 原文：https://huggingface.co/datasets/TinyNX/GroundInstruct</description>
 </item>
 <item>
-<title>Napster – Visible AI Agents with Voice, Video and Memory</title>
-<link>https://HuanMoovo.github.io/gecko/#/event/evt_607baa03ae9e</link>
-<guid isPermaLink="false">evt_607baa03ae9e</guid>
-<pubDate>Mon, 21 Dec 2026 04:46:38 +0000</pubDate>
+<title>Nvidia and SpaceXSI Join the Frontier Model Forum</title>
+<link>https://HuanMoovo.github.io/gecko/#/event/evt_afce8991c68d</link>
+<guid isPermaLink="false">evt_afce8991c68d</guid>
+<pubDate>Mon, 21 Dec 2026 19:10:16 +0000</pubDate>
+<category>industry</category>
+<description>来源：techcrunch_ai · hackernews · verge_ai · hn_frontpage — 原文：https://www.frontiermodelforum.org/updates/announcement-nvidia-and-spacexsi-join-the-frontier-model-forum/</description>
+</item>
+<item>
+<title>小冰之父李笛新作实测：4B端侧模型搭多智能体Harness，30日留存跑出40%+</title>
+<link>https://HuanMoovo.github.io/gecko/#/event/evt_1945ef1fa571</link>
+<guid isPermaLink="false">evt_1945ef1fa571</guid>
+<pubDate>Mon, 21 Dec 2026 06:39:21 +0000</pubDate>
 <category>agents</category>
-<description>来源：hackernews · hn_frontpage — 原文：https://www.napster.com</description>
+<description>把“人机共生社会”装进一个手机App — 来源：qbitai — 原文：https://www.qbitai.com/2026/12/518289.html</description>
+</item>
+<item>
+<title>Indie dev quits game development after $11 ChatGPT clone copies work</title>
+<link>https://HuanMoovo.github.io/gecko/#/event/evt_8673dec34144</link>
+<guid isPermaLink="false">evt_8673dec34144</guid>
+<pubDate>Mon, 21 Dec 2026 20:12:59 +0000</pubDate>
+<category>foundation_models</category>
+<description>来源：hackernews — 原文：https://www.tomshardware.com/tech-industry/artificial-intelligence/indie-dev-quits-game-development-after-usd11-chatgpt-clone-copies-half-decade-labor-of-love-in-20-minutes-rozz-games-also-complains-of-abuse-and-threats-from-the-vibe-coding-community</description>
 </item>
 <item>
 <title>DataifyResearch/Minimax-h3_Singularity_V3</title>
@@ -56,6 +304,14 @@
 <description>Hugging Face 模型 · image-to-video · 下载 120,440 · 收藏 145 — 来源：huggingface — 原文：https://huggingface.co/DataifyResearch/Minimax-h3_Singularity_V3</description>
 </item>
 <item>
+<title>Japan favoured by AI models when tested on open-ended cultural questions</title>
+<link>https://HuanMoovo.github.io/gecko/#/event/evt_5e5f07dcdb1a</link>
+<guid isPermaLink="false">evt_5e5f07dcdb1a</guid>
+<pubDate>Mon, 21 Dec 2026 16:49:21 +0000</pubDate>
+<category>industry</category>
+<description>来源：hackernews — 原文：https://www.cardiff.ac.uk/news/view/3127077-japan-favoured-by-ai-models-when-tested-on-thousands-of-open-ended-cultural-questions,-study-finds</description>
+</item>
+<item>
 <title>In India, astrology apps have overtaken dating apps, with a boost from AI</title>
 <link>https://HuanMoovo.github.io/gecko/#/event/evt_b5bc40303c4e</link>
 <guid isPermaLink="false">evt_b5bc40303c4e</guid>
@@ -64,12 +320,36 @@
 <description>Astrology app downloads in India grew more than 100% year over year between January and November, while dating app downloads fell 15%. — 来源：techcrunch_ai — 原文：https://techcrunch.com/2026/12/20/in-india-astrology-apps-have-overtaken-dating-apps-with-a-boost-from-ai/</description>
 </item>
 <item>
-<title>[AINews] Claude Conjectures — up to $100M to test hypotheses from 2.3 million AI-generated leads</title>
-<link>https://HuanMoovo.github.io/gecko/#/event/evt_d608a5b0482f</link>
-<guid isPermaLink="false">evt_d608a5b0482f</guid>
-<pubDate>Sun, 20 Dec 2026 19:22:00 +0000</pubDate>
+<title>李斌回应单电机「违背祖训」：打脸就打吧！</title>
+<link>https://HuanMoovo.github.io/gecko/#/event/evt_4d137a70fe60</link>
+<guid isPermaLink="false">evt_4d137a70fe60</guid>
+<pubDate>Mon, 21 Dec 2026 01:00:19 +0000</pubDate>
+<category>industry</category>
+<description>蔚来再立3年内Flag — 来源：qbitai — 原文：https://www.qbitai.com/2026/12/518279.html</description>
+</item>
+<item>
+<title>How Y Combinator Reinvented Itself for AI — Jared Friedman | Forward Deployed</title>
+<link>https://HuanMoovo.github.io/gecko/#/event/evt_9705c15bfffb</link>
+<guid isPermaLink="false">evt_9705c15bfffb</guid>
+<pubDate>Mon, 21 Dec 2026 16:00:00 +0000</pubDate>
+<category>industry</category>
+<description>The latest Forward Deployed podcast, hosted by Basil Chatha. We love this episode because it tells the story of Y Combinator’s controversial AI-native reinvention from the inside. Jared Friedman (YC partner, @snowmaker) explains how AI coding changed Y... — 来源：latent_space — 原文：https://latent.space/p/yc-ai/</description>
+</item>
+<item>
+<title>New LLM cuts energy use 96% and uses only 2.5 watts to produce 100 words/second</title>
+<link>https://HuanMoovo.github.io/gecko/#/event/evt_23943d15796b</link>
+<guid isPermaLink="false">evt_23943d15796b</guid>
+<pubDate>Mon, 21 Dec 2026 15:44:04 +0000</pubDate>
 <category>foundation_models</category>
-<description>December 17, 2026 — Hundreds of research leads, four preliminary experimental results, and a glimpse of Anthropic’s unreleased Model 7. — 来源：hackernews · qbitai · latent_space — 原文：https://latent.space/p/ainews-claude-conjectures/</description>
+<description>来源：hackernews — 原文：https://www.tomshardware.com/tech-industry/artificial-intelligence/researchers-develop-energy-efficient-llm-that-cuts-energy-use-96-percent-and-uses-only-2-5-watts-to-produce-100-words-per-second-approach-ditches-matrix-multiplication-for-simpler-arithmetic-without-ai-gpus</description>
+</item>
+<item>
+<title>Olivares AI, a Linux server for all your AI</title>
+<link>https://HuanMoovo.github.io/gecko/#/event/evt_42566d5ffe5d</link>
+<guid isPermaLink="false">evt_42566d5ffe5d</guid>
+<pubDate>Mon, 21 Dec 2026 14:59:58 +0000</pubDate>
+<category>foundation_models</category>
+<description>I built Olivares AI, a single Go binary with an embedded web console that runs unmodified official AI coding tools (Claude Code, Codex, Antigravity, OpenCode, Grok Build, Cursor CLI, ACP Registry agents) and local models (Ollama, vLLM, llama.cpp) on one Linux server you own, accessed from any browser on port 8443.&lt;p&gt;I&amp;#x27;m Fran, a Linux sysadmin from Spain. Keeping coding CLIs scattered across laptops, with API keys in `.env` files and sessions dying when a lid closed, felt backwards, so I built a server that runs them like a normal LAN service.&lt;p&gt;If you just want a quick UI on your laptop, — 来源：hackernews — 原文：https://news.ycombinator.com/item?id=50991552</description>
 </item>
 <item>
 <title>‘Dune’ director says ‘there’s no AI in the film’</title>
@@ -104,14 +384,6 @@
 <description>Comments — 来源：hn_frontpage — 原文：https://legal.epicgames.com/epicgames/tos/preview</description>
 </item>
 <item>
-<title>ReFactor: Reflection-Augmented Agentic Video Generation</title>
-<link>https://HuanMoovo.github.io/gecko/#/event/evt_0bd5b6e3d3ee</link>
-<guid isPermaLink="false">evt_0bd5b6e3d3ee</guid>
-<pubDate>Mon, 21 Dec 2026 10:51:09 +0000</pubDate>
-<category>agents</category>
-<description>Narrative video generation requires coordinating multiple tools and adapting subsequent operations to intermediate outputs. Existing approaches typically rely on fixed pipelines or one-shot plans, which often fail when generated outputs deviate from expectations and lack mechanisms for autonomous recovery. We propose ReFactor, a multi-turn agentic framework that formulates narrative video generation as a Markov decision process: At each step, the agent selects a tool call conditioned on the narrative prompt, execution history, and generated artifacts to maximize narrative completeness. Since v — 来源：hackernews · arxiv · github — 原文：https://arxiv.org/abs/2612.30972v1</description>
-</item>
-<item>
 <title>Timothée Chalamet closes SNL with a plea for AI guardrails</title>
 <link>https://HuanMoovo.github.io/gecko/#/event/evt_ca4e49265755</link>
 <guid isPermaLink="false">evt_ca4e49265755</guid>
@@ -134,278 +406,6 @@
 <pubDate>Sun, 20 Dec 2026 16:10:00 +0000</pubDate>
 <category>science</category>
 <description>Martin Casado has gone so all-in on AI that he's building a persistent world inspired by Westworld, and he's turned his house over to Grokbot and letting it build a "Weird Science" home. — 来源：techcrunch_ai — 原文：https://techcrunch.com/2026/12/20/a16zs-martin-casado-has-been-so-successful-in-ai-hes-building-his-own-westworld/</description>
-</item>
-<item>
-<title>A $0.60 open Nvidia model beat every paid API at who spoke when</title>
-<link>https://HuanMoovo.github.io/gecko/#/event/evt_afce8991c68d</link>
-<guid isPermaLink="false">evt_afce8991c68d</guid>
-<pubDate>Sun, 20 Dec 2026 23:28:01 +0000</pubDate>
-<category>industry</category>
-<description>来源：techcrunch_ai · hackernews · verge_ai · hn_frontpage — 原文：https://peoplemakethings.com/diarize</description>
-</item>
-<item>
-<title>ArcReel/ArcReel — AI Agent 驱动的开源可自部署视频工作台：将小说与剧本转为角色、场景、道具资产、分镜、视频和剪映草稿，支持跨镜头一致性、多供应商与费用追踪 | Self-hosted AI video workspace for stories, s</title>
-<link>https://HuanMoovo.github.io/gecko/#/event/evt_7e95224e1d95</link>
-<guid isPermaLink="false">evt_7e95224e1d95</guid>
-<pubDate>Mon, 21 Dec 2026 02:48:40 +0000</pubDate>
-<category>open_source</category>
-<description>AI Agent 驱动的开源可自部署视频工作台：将小说与剧本转为角色、场景、道具资产、分镜、视频和剪映草稿，支持跨镜头一致性、多供应商与费用追踪 | Self-hosted AI video workspace for stories, storyboards and short-form video production · topics: agentic-workflow, ai-agent, ai-animation, ai-video-generator, capcut, claude-agent-sdk · ⭐ 7,712 · Python — 来源：verge_ai · github · hackernews — 原文：https://github.com/ArcReel/ArcReel</description>
-</item>
-<item>
-<title>Nvidia Open Computer Agent (NOCA)</title>
-<link>https://HuanMoovo.github.io/gecko/#/event/evt_05758caf8dcb</link>
-<guid isPermaLink="false">evt_05758caf8dcb</guid>
-<pubDate>Mon, 21 Dec 2026 05:32:57 +0000</pubDate>
-<category>agents</category>
-<description>来源：hackernews — 原文：https://github.com/NVIDIA/NOCA</description>
-</item>
-<item>
-<title>端侧AI“撞线前夜”已至 | 面壁姚远@MEET2027</title>
-<link>https://HuanMoovo.github.io/gecko/#/event/evt_33685013d144</link>
-<guid isPermaLink="false">evt_33685013d144</guid>
-<pubDate>Sun, 20 Dec 2026 13:21:15 +0000</pubDate>
-<category>industry</category>
-<description>模型与硬件的协同边界，正在被重新定义 — 来源：qbitai — 原文：https://www.qbitai.com/2026/12/518200.html</description>
-</item>
-<item>
-<title>华为盘古重写三大核心算子！昇腾上最高加速3.5倍，全开源了！</title>
-<link>https://HuanMoovo.github.io/gecko/#/event/evt_c36cc0de0405</link>
-<guid isPermaLink="false">evt_c36cc0de0405</guid>
-<pubDate>Sun, 20 Dec 2026 13:10:09 +0000</pubDate>
-<category>open_source</category>
-<description>从算得更少转向硬件代价最小 — 来源：qbitai — 原文：https://www.qbitai.com/2026/12/518186.html</description>
-</item>
-<item>
-<title>乐！AI入侵服务器半路去玩游戏，GPT/Claude/Qwen都翻车</title>
-<link>https://HuanMoovo.github.io/gecko/#/event/evt_1aa92fa03664</link>
-<guid isPermaLink="false">evt_1aa92fa03664</guid>
-<pubDate>Sun, 20 Dec 2026 12:53:41 +0000</pubDate>
-<category>foundation_models</category>
-<description>俄罗斯方块专治顶级AI — 来源：qbitai — 原文：https://www.qbitai.com/2026/12/518072.html</description>
-</item>
-<item>
-<title>Schumer says putting guardrails on AI will top Democrats' agenda in new Congress</title>
-<link>https://HuanMoovo.github.io/gecko/#/event/evt_26600734fa9c</link>
-<guid isPermaLink="false">evt_26600734fa9c</guid>
-<pubDate>Mon, 21 Dec 2026 03:37:25 +0000</pubDate>
-<category>industry</category>
-<description>来源：hackernews — 原文：https://www.reuters.com/world/schumer-says-putting-guardrails-ai-will-top-democrats-agenda-new-congress-2026-12-18/</description>
-</item>
-<item>
-<title>OpenAI halts AI experiment after agents begin pursuing own goals</title>
-<link>https://HuanMoovo.github.io/gecko/#/event/evt_d80f0a2b81e6</link>
-<guid isPermaLink="false">evt_d80f0a2b81e6</guid>
-<pubDate>Mon, 21 Dec 2026 01:55:11 +0000</pubDate>
-<category>agents</category>
-<description>来源：hackernews — 原文：https://www.reuters.com/business/openai-halts-ai-experiment-after-agents-begin-pursuing-own-goals-2026-12-21/</description>
-</item>
-<item>
-<title>多模态大模型如何重塑科学研究？紫东太初给出AI4S新实践｜MEET2027</title>
-<link>https://HuanMoovo.github.io/gecko/#/event/evt_b16045e6b6b2</link>
-<guid isPermaLink="false">evt_b16045e6b6b2</guid>
-<pubDate>Sun, 20 Dec 2026 09:23:58 +0000</pubDate>
-<category>foundation_models</category>
-<description>科学大模型正在突破人类感知极限 — 来源：qbitai — 原文：https://www.qbitai.com/2026/12/518027.html</description>
-</item>
-<item>
-<title>4S店炼完直接进客厅，赛力斯造了台真能“过日子”的物理AI助手</title>
-<link>https://HuanMoovo.github.io/gecko/#/event/evt_c05e5cd507e4</link>
-<guid isPermaLink="false">evt_c05e5cd507e4</guid>
-<pubDate>Sun, 20 Dec 2026 09:19:59 +0000</pubDate>
-<category>science</category>
-<description>一方客厅养一方机器人，专治买完吃灰 — 来源：qbitai — 原文：https://www.qbitai.com/2026/12/518025.html</description>
-</item>
-<item>
-<title>The Web Component (Datasette Advent Day 20)</title>
-<link>https://HuanMoovo.github.io/gecko/#/event/evt_d1d09a2cb41d</link>
-<guid isPermaLink="false">evt_d1d09a2cb41d</guid>
-<pubDate>Sun, 20 Dec 2026 22:50:17 +0000</pubDate>
-<category>research</category>
-<description>The &lt;datasette-lite&gt; Web Component (Datasette Advent Day 20) Datasette Lite runs Datasette entirely in your web browser using Pyodide and WebAssembly - see this previous video for more on how that works. Until recently, self-hosting Datasette Lite on your own site has been an undocumented and convoluted process. I've just released a datasette-lite npm package which turns Datasette Lite into a reusable Web Component - something you can install with npm or load directly from a CDN. The new Datasette Lite Web Component configuration tool provides a UI for configuring Datasette Lite plus copy-past — 来源：simonwillison — 原文：https://simonwillison.net/2026/Dec/20/datasette-lite-web-component/</description>
-</item>
-<item>
-<title>26,435 numbers: how small a neural TTS can get</title>
-<link>https://HuanMoovo.github.io/gecko/#/event/evt_092a389c71aa</link>
-<guid isPermaLink="false">evt_092a389c71aa</guid>
-<pubDate>Sun, 20 Dec 2026 22:49:13 +0000</pubDate>
-<category>industry</category>
-<description>来源：hackernews — 原文：https://ampixa.com/blog/26-435-numbers-how-small-a-neural-voice-can-get/</description>
-</item>
-<item>
-<title>Mixture-of-Loops Transformer</title>
-<link>https://HuanMoovo.github.io/gecko/#/event/evt_0701b6365593</link>
-<guid isPermaLink="false">evt_0701b6365593</guid>
-<pubDate>Sun, 20 Dec 2026 22:37:03 +0000</pubDate>
-<category>industry</category>
-<description>来源：hackernews — 原文：https://arxiv.org/abs/2611.34923</description>
-</item>
-<item>
-<title>'Strict liability': The legal standard states are using to try to rein in AI</title>
-<link>https://HuanMoovo.github.io/gecko/#/event/evt_6f1e8c2eee64</link>
-<guid isPermaLink="false">evt_6f1e8c2eee64</guid>
-<pubDate>Sun, 20 Dec 2026 22:35:00 +0000</pubDate>
-<category>industry</category>
-<description>来源：hackernews — 原文：https://theconversation.com/strict-liability-the-legal-standard-several-states-are-using-to-try-to-rein-in-ai-299348</description>
-</item>
-<item>
-<title>Meta's Muse will use AI conversations to inform ads on Facebook and Instagram</title>
-<link>https://HuanMoovo.github.io/gecko/#/event/evt_5e3329be4c56</link>
-<guid isPermaLink="false">evt_5e3329be4c56</guid>
-<pubDate>Sun, 20 Dec 2026 20:13:41 +0000</pubDate>
-<category>industry</category>
-<description>来源：techcrunch_ai · verge_ai · hackernews — 原文：https://adage.com/technology/meta/aa-muse-data-advertising-policy/</description>
-</item>
-<item>
-<title>从世界预测到自主进化，优必选 Thinker-RSI 构建机器人持续学习与自我进化新范式</title>
-<link>https://HuanMoovo.github.io/gecko/#/event/evt_6bb6d8a0accc</link>
-<guid isPermaLink="false">evt_6bb6d8a0accc</guid>
-<pubDate>Sun, 20 Dec 2026 07:04:25 +0000</pubDate>
-<category>robotics</category>
-<description>优必选推出 Thinker-RSI，将递归自我改进引入人形机器人全身控制。 — 来源：qbitai — 原文：https://www.qbitai.com/2026/12/518015.html</description>
-</item>
-<item>
-<title>AtomicChat/Muse-Glimmer-1.5-30B-Uncensored-GGUF</title>
-<link>https://HuanMoovo.github.io/gecko/#/event/evt_53dcb33cbd44</link>
-<guid isPermaLink="false">evt_53dcb33cbd44</guid>
-<pubDate>Sat, 19 Dec 2026 16:03:05 +0000</pubDate>
-<category>open_source</category>
-<description>Hugging Face 模型 · image-text-to-text · 下载 58,407 · 收藏 195 — 来源：huggingface — 原文：https://huggingface.co/AtomicChat/Muse-Glimmer-1.5-30B-Uncensored-GGUF</description>
-</item>
-<item>
-<title>AI Scandals Have Publishing in Its Sports Doping Era</title>
-<link>https://HuanMoovo.github.io/gecko/#/event/evt_947856d4b4b7</link>
-<guid isPermaLink="false">evt_947856d4b4b7</guid>
-<pubDate>Sun, 20 Dec 2026 21:40:29 +0000</pubDate>
-<category>industry</category>
-<description>来源：hackernews — 原文：https://countercraft.substack.com/p/ai-scandals-have-publishing-in-its</description>
-</item>
-<item>
-<title>jesdga95/basalt — Local inference engine optimized for NVIDIA Blackwell</title>
-<link>https://HuanMoovo.github.io/gecko/#/event/evt_81954b069689</link>
-<guid isPermaLink="false">evt_81954b069689</guid>
-<pubDate>Sat, 19 Dec 2026 15:55:20 +0000</pubDate>
-<category>infrastructure</category>
-<description>Local inference engine optimized for NVIDIA Blackwell · topics: blackwell, cuda, llm-inference, local-llm, moe, nvidia · ⭐ 8,528 · C++ — 来源：github — 原文：https://github.com/jesdga95/basalt</description>
-</item>
-<item>
-<title>The Chefs Won: Why AI Made Generalists the Winners in Engineering</title>
-<link>https://HuanMoovo.github.io/gecko/#/event/evt_b70b272e832f</link>
-<guid isPermaLink="false">evt_b70b272e832f</guid>
-<pubDate>Sun, 20 Dec 2026 20:59:09 +0000</pubDate>
-<category>industry</category>
-<description>来源：hackernews — 原文：https://tangenteffect.com/posts/the-chefs-won/</description>
-</item>
-<item>
-<title>algorithmicsuperintelligence/openevolve — Open-source implementation of AlphaEvolve</title>
-<link>https://HuanMoovo.github.io/gecko/#/event/evt_ac968c903ccd</link>
-<guid isPermaLink="false">evt_ac968c903ccd</guid>
-<pubDate>Sat, 19 Dec 2026 16:58:16 +0000</pubDate>
-<category>open_source</category>
-<description>Open-source implementation of AlphaEvolve · topics: alpha-evolve, alphacode, alphaevolve, coding-agent, deepmind, deepmind-lab · ⭐ 8,066 · Python — 来源：simonwillison · google_ai_blog · hackernews · github — 原文：https://github.com/algorithmicsuperintelligence/openevolve</description>
-</item>
-<item>
-<title>Numerical Irregularities in ICLR 2027 Submissions Are Likely Caused by LLMs</title>
-<link>https://HuanMoovo.github.io/gecko/#/event/evt_0427950976fb</link>
-<guid isPermaLink="false">evt_0427950976fb</guid>
-<pubDate>Sun, 20 Dec 2026 17:32:26 +0000</pubDate>
-<category>foundation_models</category>
-<description>来源：hackernews — 原文：https://www.sri.inf.ethz.ch/blog/iclr2027-irregularities</description>
-</item>
-<item>
-<title>[Dataset] Voidreaper2026/cybersec-master-dataset</title>
-<link>https://HuanMoovo.github.io/gecko/#/event/evt_946e4bb864e0</link>
-<guid isPermaLink="false">evt_946e4bb864e0</guid>
-<pubDate>Sat, 19 Dec 2026 09:15:33 +0000</pubDate>
-<category>research</category>
-<description>Hugging Face 数据集 · 下载 1,035 · 收藏 291 — 来源：huggingface — 原文：https://huggingface.co/datasets/Voidreaper2026/cybersec-master-dataset</description>
-</item>
-<item>
-<title>Future of AI</title>
-<link>https://HuanMoovo.github.io/gecko/#/event/evt_8bb62a1bcd12</link>
-<guid isPermaLink="false">evt_8bb62a1bcd12</guid>
-<pubDate>Sun, 20 Dec 2026 14:12:38 +0000</pubDate>
-<category>industry</category>
-<description>Considering that AI is currently doing every software job very well and is even eating up many startups, does anyone have a realistic idea of the future? Or an idea about what the competitive advantage might be or what new world and dynamics we are entering? — 来源：hackernews — 原文：https://news.ycombinator.com/item?id=50977135</description>
-</item>
-<item>
-<title>What RLHF and human in the loop mean</title>
-<link>https://HuanMoovo.github.io/gecko/#/event/evt_fea9f4cb40de</link>
-<guid isPermaLink="false">evt_fea9f4cb40de</guid>
-<pubDate>Sun, 20 Dec 2026 13:27:42 +0000</pubDate>
-<category>industry</category>
-<description>来源：hackernews — 原文：https://skillfrog.io/articles/what-rlhf-and-human-in-the-loop-mean</description>
-</item>
-<item>
-<title>FAA whistleblower says AI rollout is leaving air traffic controllers ‘confused and frustrated’</title>
-<link>https://HuanMoovo.github.io/gecko/#/event/evt_db3842156396</link>
-<guid isPermaLink="false">evt_db3842156396</guid>
-<pubDate>Sat, 19 Dec 2026 20:43:28 +0000</pubDate>
-<category>industry</category>
-<description>An air traffic controller with the Federal Aviation Administration said the “hasty integration” of an AI tool called the SMART system has left his colleagues “confused and frustrated.” — 来源：techcrunch_ai — 原文：https://techcrunch.com/2026/12/19/faa-whistleblower-says-ai-rollout-is-leaving-air-traffic-controllers-confused-and-frustrated/</description>
-</item>
-<item>
-<title>OS-Native Agents: Autonomous Task Management in the Dynamic Mobile World</title>
-<link>https://HuanMoovo.github.io/gecko/#/event/evt_d2252326f8a1</link>
-<guid isPermaLink="false">evt_d2252326f8a1</guid>
-<pubDate>Fri, 18 Dec 2026 11:30:00 +0000</pubDate>
-<category>agents</category>
-<description>Mobile agents can perform an increasingly broad range of tasks on behalf of users. Yet the mobile world continues to change after an agent has acted: application and system states evolve, new information arrives, and users revise their plans. In conventional mobile interaction, the operating system (OS) delivers relevant changes and governs access to device resources, while users decide which ongoing tasks require attention and how to respond across applications. Autonomous task management delegates this coordination to the agent, which requires OS support across interactions: timely access to — 来源：arxiv · openai_blog — 原文：https://arxiv.org/abs/2612.29976v1</description>
-</item>
-<item>
-<title>Language Differences in Large Language Model Responses to Personality Assessment using Situational Judgment Tests: Evidence for partial cross-language consistency of ChatGPT using a Situational Judgem</title>
-<link>https://HuanMoovo.github.io/gecko/#/event/evt_82e2ef08ecd1</link>
-<guid isPermaLink="false">evt_82e2ef08ecd1</guid>
-<pubDate>Fri, 18 Dec 2026 15:04:12 +0000</pubDate>
-<category>foundation_models</category>
-<description>Research on the output of large language models (LLMs) when prompted with personality measures developed for the assessment of human personality has pinpointed the problem of demanding introspection from a model designed to make predictions from context. In order to systematically study typical LLM behavior along a psychologically meaningful concept in a contextualized setting, we assess the output of a legacy model (GPT-3.5 Turbo) when repeatedly prompted over 100 calls with a Situational Judgement Test (SJT) developed for the measurement of Big-Five personality facets in humans in two langua — 来源：openai_blog · arxiv — 原文：https://arxiv.org/abs/2612.30924v1</description>
-</item>
-<item>
-<title>Maincode/Matilda-Quokka-1-40B</title>
-<link>https://HuanMoovo.github.io/gecko/#/event/evt_9c7b6f27b745</link>
-<guid isPermaLink="false">evt_9c7b6f27b745</guid>
-<pubDate>Sat, 19 Dec 2026 04:53:41 +0000</pubDate>
-<category>open_source</category>
-<description>Hugging Face 模型 · image-text-to-text · 下载 2,247 · 收藏 351 — 来源：huggingface — 原文：https://huggingface.co/Maincode/Matilda-Quokka-1-40B</description>
-</item>
-<item>
-<title>Mistral 5 Architecture Notes</title>
-<link>https://HuanMoovo.github.io/gecko/#/event/evt_5133a256bb64</link>
-<guid isPermaLink="false">evt_5133a256bb64</guid>
-<pubDate>Fri, 18 Dec 2026 19:57:18 +0000</pubDate>
-<category>industry</category>
-<description>来源：huggingface · techcrunch_ai · hackernews — 原文：https://sebastianraschka.com/blog/2026/mistral-5-architecture-notes.html</description>
-</item>
-<item>
-<title>LoyalAI/Pack-of-Pups</title>
-<link>https://HuanMoovo.github.io/gecko/#/event/evt_d79a995a6b7f</link>
-<guid isPermaLink="false">evt_d79a995a6b7f</guid>
-<pubDate>Sat, 19 Dec 2026 04:17:36 +0000</pubDate>
-<category>open_source</category>
-<description>Hugging Face 模型 · text-generation · 下载 757 · 收藏 146 — 来源：huggingface — 原文：https://huggingface.co/LoyalAI/Pack-of-Pups</description>
-</item>
-<item>
-<title>Cancel Claude and Keep AI Research Open</title>
-<link>https://HuanMoovo.github.io/gecko/#/event/evt_ae943c8f3d36</link>
-<guid isPermaLink="false">evt_ae943c8f3d36</guid>
-<pubDate>Sat, 19 Dec 2026 21:29:21 +0000</pubDate>
-<category>foundation_models</category>
-<description>来源：hackernews · techcrunch_ai · verge_ai — 原文：https://dumpclaude.com/</description>
-</item>
-<item>
-<title>Can Archives Remain Open in the Age of AI?</title>
-<link>https://HuanMoovo.github.io/gecko/#/event/evt_08370e2544ea</link>
-<guid isPermaLink="false">evt_08370e2544ea</guid>
-<pubDate>Sun, 20 Dec 2026 07:51:46 +0000</pubDate>
-<category>industry</category>
-<description>来源：hackernews — 原文：https://publicseminar.org/2026/12/archives-in-the-age-of-ai/</description>
-</item>
-<item>
-<title>Introducing GLM 5.4 on Amazon Bedrock</title>
-<link>https://HuanMoovo.github.io/gecko/#/event/evt_e8a3a402c6ac</link>
-<guid isPermaLink="false">evt_e8a3a402c6ac</guid>
-<pubDate>Fri, 18 Dec 2026 19:10:24 +0000</pubDate>
-<category>industry</category>
-<description>GLM 5.4, the latest flagship model from Z.ai, is now available on Amazon Bedrock. In this post, we show you how to try it on the Amazon Bedrock console, call it through APIs from Python, and connect it to OpenCode for AI-assisted coding. — 来源：aws_ml — 原文：https://aws.amazon.com/blogs/machine-learning/introducing-glm-5-4-on-amazon-bedrock/</description>
 </item>
 </channel>
 </rss>

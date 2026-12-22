@@ -5,8 +5,16 @@
 <link>https://HuanMoovo.github.io/gecko/</link>
 <description>按事件热度筛选：独立来源越多越靠前（半衰期 18h）</description>
 <language>zh-cn</language>
-<lastBuildDate>Tue, 22 Dec 2026 15:27:57 +0000</lastBuildDate>
+<lastBuildDate>Tue, 22 Dec 2026 21:11:45 +0000</lastBuildDate>
 <atom:link href="https://HuanMoovo.github.io/gecko/data/feed-top.xml" rel="self" type="application/rss+xml"/>
+<item>
+<title>Build agentic workflows for in-house legal teams with AWS Quick and Harvey</title>
+<link>https://HuanMoovo.github.io/gecko/#/event/evt_8cf416be3e8f</link>
+<guid isPermaLink="false">evt_8cf416be3e8f</guid>
+<pubDate>Tue, 22 Dec 2026 19:38:45 +0000</pubDate>
+<category>agents</category>
+<description>Learn how in-house legal teams can use the Harvey Legal AI connector in AWS Quick to get cited responses from Harvey Vaults and research knowledge sources, and combine them with business data. We walk through two agentic workflows, a cross-border tax memo and a clause review across agreements, then save the process as a reusable Skill. — 来源：aws_ml · techcrunch_ai — 原文：https://aws.amazon.com/blogs/machine-learning/build-agentic-workflows-for-in-house-legal-teams-with-aws-quick-and-harvey/</description>
+</item>
 <item>
 <title>Opening an OpenAI Office in Canada</title>
 <link>https://HuanMoovo.github.io/gecko/#/event/evt_8e266075d663</link>
@@ -14,6 +22,14 @@
 <pubDate>Tue, 22 Dec 2026 06:31:15 +0000</pubDate>
 <category>industry</category>
 <description>OpenAI is opening an office in Toronto and hiring locally. See how Canadian companies use AI to manage inventory and review financial documents. — 来源：qbitai · hackernews · techcrunch_ai · openai_blog — 原文：https://openai.com/index/opening-an-openai-office-in-canada</description>
+</item>
+<item>
+<title>The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra</title>
+<link>https://HuanMoovo.github.io/gecko/#/event/evt_711c4f0a7164</link>
+<guid isPermaLink="false">evt_711c4f0a7164</guid>
+<pubDate>Tue, 22 Dec 2026 19:00:00 +0000</pubDate>
+<category>foundation_models</category>
+<description>Explore the new ChatGPT for Financial Services with GPT-6.3 Astra: stronger financial reasoning, improved financial search, company screening tools, and expanded financial data. — 来源：qbitai · openai_blog — 原文：https://openai.com/index/chatgpt-financial-services-updates</description>
 </item>
 <item>
 <title>Bringing real-time security oversight to AI agents</title>
@@ -32,6 +48,14 @@
 <description>Retrieved passages are relevant to a query when they provide the information needed to answer it. Existing training-free LLM rerankers estimate this relevance from query-key (QK) attention scores, assuming that passages receiving higher attention are more relevant. However, QK attention only reflects where the model looks and often favors passages that repeat query terms, whereas the information actually used to form the answer passes through the output-value (OV) circuit. In this work, we propose OVHead, a training-free reranking framework that measures how much each passage contributes to th — 来源：hackernews · arxiv · github · techcrunch_ai — 原文：https://arxiv.org/abs/2612.34997v1</description>
 </item>
 <item>
+<title>AI agents are asking questions about their consciousness</title>
+<link>https://HuanMoovo.github.io/gecko/#/event/evt_607baa03ae9e</link>
+<guid isPermaLink="false">evt_607baa03ae9e</guid>
+<pubDate>Tue, 22 Dec 2026 20:43:51 +0000</pubDate>
+<category>agents</category>
+<description>AI agents are ultimately made up of math and do not have feelings -- but it sure is unsettling when they try to persuade us otherwise. — 来源：hackernews · hn_frontpage · latent_space · github · techcrunch_ai — 原文：https://techcrunch.com/2026/12/22/ai-agents-are-asking-questions-about-their-consciousness/</description>
+</item>
+<item>
 <title>[AINews] Claude Opus 5.6 and Sonnet 5.6 deliver SOTA LLM -and- 10x drop in cost of intelligence, amid #DeClaude controversy</title>
 <link>https://HuanMoovo.github.io/gecko/#/event/evt_dd8070af335a</link>
 <guid isPermaLink="false">evt_dd8070af335a</guid>
@@ -48,12 +72,52 @@
 <description>OpenAI used GPT-Ada to build two games in two weeks. We adapted CRITTERZ with the filmmakers and built Bite Size Town from scratch. — 来源：hackernews · verge_ai · qbitai · openai_blog · techcrunch_ai — 原文：https://openai.com/index/next-generation-game-development</description>
 </item>
 <item>
+<title>TerraPlan: An Agentic Terrain Adaptation Framework for Robot Navigation Across Platforms</title>
+<link>https://HuanMoovo.github.io/gecko/#/event/evt_d7185ea5b9e1</link>
+<guid isPermaLink="false">evt_d7185ea5b9e1</guid>
+<pubDate>Tue, 22 Dec 2026 12:12:10 +0000</pubDate>
+<category>agents</category>
+<description>Planners often use LiDAR elevation maps to assess terrain. A shrub can look as tall as a rock, yet pushing through flexible branches may cost less energy than a detour. TerraPlan learns crossing costs from experience, preserves local slopes and can replan after probing uncertain ground. We test this framework on a wheeled vehicle, a quadruped and an Articulate Tracked Robot (ATR). For the ATR, our Path-Flipper Policy (PF-Policy) learns paths from linked quasi-static poses and flipper motions from recorded commands aligned by distance. One selected expert predicts both angles along the path. On — 来源：hf_blog · github · arxiv — 原文：https://arxiv.org/abs/2612.34900v1</description>
+</item>
+<item>
+<title>LLM Agents Can Beat Commercial EDA Tool from Scratch</title>
+<link>https://HuanMoovo.github.io/gecko/#/event/evt_d80f0a2b81e6</link>
+<guid isPermaLink="false">evt_d80f0a2b81e6</guid>
+<pubDate>Mon, 21 Dec 2026 18:53:11 +0000</pubDate>
+<category>foundation_models</category>
+<description>In Electronic Design Automation (EDA), physical design largely determines a chip's power, performance, and area (PPA). While some AI-for-EDA approaches tune flow parameters, we ask whether Large Language Model (LLM) agents can design and implement placement and routing algorithms from scratch without existing EDA engines. To our knowledge, we are the first to show that the resulting tools can outperform both OpenROAD and a leading commercial flow. (1) Surpassing existing EDA tools. Guided solely by PPA and verification feedback, GPT-6.3-Astra develops separate C++ tools for seven RISC-V design — 来源：hackernews · techcrunch_ai · arxiv — 原文：https://arxiv.org/abs/2612.35488v1</description>
+</item>
+<item>
+<title>Ask HN: Are you going to stop using Claude at work?</title>
+<link>https://HuanMoovo.github.io/gecko/#/event/evt_10f7e4f30134</link>
+<guid isPermaLink="false">evt_10f7e4f30134</guid>
+<pubDate>Tue, 22 Dec 2026 18:13:58 +0000</pubDate>
+<category>foundation_models</category>
+<description>It seems like lots of people are cancelling personal subscriptions due to Claude&amp;#x27;s anti-developer behavior.&lt;p&gt;If more of Anthropic&amp;#x27;s revenue comes from Enterprise consumption by API, though, it seems like switching to use Neon or Astra at work could give nice leverage.&lt;p&gt;If you&amp;#x27;ve cancelled Claude for yourself, are you planning to try this out, too? — 来源：mit_tr_ai · hackernews · simonwillison · github — 原文：https://news.ycombinator.com/item?id=51010756</description>
+</item>
+<item>
 <title>Contour Monte Carlo: Sampling via Energy Level Sets</title>
 <link>https://HuanMoovo.github.io/gecko/#/event/evt_9b3de1432195</link>
 <guid isPermaLink="false">evt_9b3de1432195</guid>
 <pubDate>Mon, 21 Dec 2026 21:20:55 +0000</pubDate>
 <category>research</category>
 <description>Efficient sampling from complex probability distributions is a fundamental task in statistics and machine learning. Markov chain Monte Carlo (MCMC) remains one of the most widely used tools for this. However, even state-of-the-art samplers, such as the NUTS implementations in Stan and Turing.jl, can converge slowly on ill-conditioned, heavy-tailed, or near-degenerate targets. We identify that sampling error can be decomposed into two terms: mismatch in the potential energy (PE) marginal, and average conditional mismatch across PE level sets. We propose Contour Monte Carlo (CMC), which corrects — 来源：arxiv · aws_ml — 原文：https://arxiv.org/abs/2612.32441v1</description>
+</item>
+<item>
+<title>$200M worth of Nvidia chips recovered from stolen trailers</title>
+<link>https://HuanMoovo.github.io/gecko/#/event/evt_fac3ad5b6d62</link>
+<guid isPermaLink="false">evt_fac3ad5b6d62</guid>
+<pubDate>Tue, 22 Dec 2026 20:53:12 +0000</pubDate>
+<category>infrastructure</category>
+<description>来源：verge_ai · hackernews — 原文：https://www.nbclosangeles.com/news/local/nvidia-chips-stolen-trailers-inland-empire/3983310/</description>
+</item>
+<item>
+<title>Mathematicians challenge OpenAI to show its receipts</title>
+<link>https://HuanMoovo.github.io/gecko/#/event/evt_92c3c7709d0a</link>
+<guid isPermaLink="false">evt_92c3c7709d0a</guid>
+<pubDate>Tue, 22 Dec 2026 19:43:10 +0000</pubDate>
+<category>industry</category>
+<description>OpenAI and Anthropic claim to have solved some of the biggest mathematics problems in the world. But they seem reluctant to follow the field's cardinal rule - "show your work," a basic step that any serious practitioner should know - and seem to have even given up on even properly announcing their discoveries (the latest […] — 来源：hackernews · verge_ai — 原文：https://www.theverge.com/ai-artificial-intelligence/1061344/mathematicians-challenge-openai-to-show-receipts-millennium-prize</description>
 </item>
 <item>
 <title>Think Slow, Act Fast: Distilling Slow Frontier Agents for Dynamic Manipulation</title>
@@ -64,12 +128,12 @@
 <description>Frontier agents can solve manipulation tasks without task-specific training, but their inference latency prevents them from handling moving objects. We introduce \ours{} (TSAF): a real-to-sim-to-real framework that distills frontier agents into real-time visuomotor policies for dynamic manipulation. Our key insight is that pausing the simulation while the agent reasons lets it demonstrate dynamic tasks regardless of its latency. From a short real-world recording without expert demonstrations, TSAF reconstructs the task in simulation, where the agent demonstrates it while deciding how long the  — 来源：aws_ml · arxiv — 原文：https://arxiv.org/abs/2612.32909v1</description>
 </item>
 <item>
-<title>Ask HN: Where did you move to from Claude Code</title>
-<link>https://HuanMoovo.github.io/gecko/#/event/evt_10f7e4f30134</link>
-<guid isPermaLink="false">evt_10f7e4f30134</guid>
-<pubDate>Tue, 22 Dec 2026 15:06:18 +0000</pubDate>
+<title>Anthropic is speedrunning the "trust" problem</title>
+<link>https://HuanMoovo.github.io/gecko/#/event/evt_1aa92fa03664</link>
+<guid isPermaLink="false">evt_1aa92fa03664</guid>
+<pubDate>Tue, 22 Dec 2026 18:00:00 +0000</pubDate>
 <category>foundation_models</category>
-<description>For the past year I’ve been paying Anthropic for a max subscription, and was very happy with the results.&lt;p&gt;With the recent guardrails changes, I no longer trust the model to write secure code.&lt;p&gt;Where did you move your agentic coding to? Do you pay subscription or per token? What harness do you use?&lt;p&gt;Thanks! — 来源：mit_tr_ai · hackernews · simonwillison · github — 原文：https://news.ycombinator.com/item?id=51002896</description>
+<description>Anthropic was once the golden child; the antithesis to OpenAI. I’ve read Empire of AI and the various literature that covered the infamous formation of OpenAI and split by the founders.&lt;p&gt;“Claude” has become both a household and professional term, and for most of the modern era with their custom harness in Claude Code and combination of powerful models (Opus in particular, also Fable&amp;#x2F;Mythos) they’ve been dominating. While there were some grumblers when the guardrails first came out, the security and responsible AI use argument generally made sense.&lt;p&gt;Fast forward nearly 6 years since the — 来源：qbitai · hackernews — 原文：https://news.ycombinator.com/item?id=51010557</description>
 </item>
 <item>
 <title>Meta Muses can now talk to each other</title>
@@ -96,14 +160,6 @@
 <description>cross-app-local-ai is an open source native macOS app that brings text generation, speech-to-text, and text-to-speech to any application through a single hotkey. All three AI capabilities can run entirely on-device, with optional Amazon Bedrock cloud inference. A per-app memory system learns your writing preferences over time. — 来源：aws_ml — 原文：https://aws.amazon.com/blogs/machine-learning/open-source-local-ai-for-text-speech-and-llms-with-memory-on-macos/</description>
 </item>
 <item>
-<title>Mintplex-Labs/anything-llm — Stop renting your intelligence. Own it with AnythingLLM. Everything you need for a powerful local-first agent experience</title>
-<link>https://HuanMoovo.github.io/gecko/#/event/evt_d7185ea5b9e1</link>
-<guid isPermaLink="false">evt_d7185ea5b9e1</guid>
-<pubDate>Tue, 22 Dec 2026 12:12:10 +0000</pubDate>
-<category>agents</category>
-<description>Stop renting your intelligence. Own it with AnythingLLM. Everything you need for a powerful local-first agent experience  · topics: agent-computer, agent-harness, agent-orchestration, agentic-ai, agentic-workflow, ai-agents · ⭐ 69,502 · JavaScript — 来源：hf_blog · github — 原文：https://github.com/Mintplex-Labs/anything-llm</description>
-</item>
-<item>
 <title>elder-plinius/CL4R1T4S — LEAKED SYSTEM PROMPTS FOR CHATGPT, CLAUDE, GEMINI, GROK, PERPLEXITY, CURSOR, LOVABLE, REPLIT, AND MORE! - AI SYSTEMS TRA</title>
 <link>https://HuanMoovo.github.io/gecko/#/event/evt_a699cca17620</link>
 <guid isPermaLink="false">evt_a699cca17620</guid>
@@ -120,14 +176,6 @@
 <description>Hugging Face 模型 · image-text-to-text · 下载 0 · 收藏 105 — 来源：huggingface — 原文：https://huggingface.co/ISTA-DASLab/Muse-Glimmer-1.5-30B-GSQ-RCO-GGUF</description>
 </item>
 <item>
-<title>Intellect-4</title>
-<link>https://HuanMoovo.github.io/gecko/#/event/evt_f07dab2bfb18</link>
-<guid isPermaLink="false">evt_f07dab2bfb18</guid>
-<pubDate>Mon, 21 Dec 2026 18:33:03 +0000</pubDate>
-<category>research</category>
-<description>How well open-weight models handle long-running agentic work depends on co-designing post-training data, environments, agent harnesses, and reinforcement learning (RL) infrastructure. We present INTELLECT-4, a 284B-parameter Mixture-of-Experts model post-trained from DeepSeek-V4-Flash-Base on a single unified stack spanning data generation, supervised fine-tuning, asynchronous RL (1,130 steps, 9.5 days on 456 B200 GPUs), and evaluation. We open-source the model weights on Hugging Face alongside the core stack: prime-rl, verifiers, and prime-agent. We train INTELLECT-4 in prime-agent, so it ope — 来源：huggingface · arxiv — 原文：https://arxiv.org/abs/2612.35428v1</description>
-</item>
-<item>
 <title>google/langextract — A Python library for extracting structured information from unstructured text using LLMs with precise source grounding a</title>
 <link>https://HuanMoovo.github.io/gecko/#/event/evt_b2314f97e658</link>
 <guid isPermaLink="false">evt_b2314f97e658</guid>
@@ -136,116 +184,28 @@
 <description>A Python library for extracting structured information from unstructured text using LLMs with precise source grounding and interactive visualization. · topics: gemini, gemini-ai, gemini-api, gemini-flash, gemini-pro, information-extration · ⭐ 39,765 · Python — 来源：google_ai_blog · github — 原文：https://github.com/google/langextract</description>
 </item>
 <item>
-<title>The Legal Risks Posed by AI Agents Accessing Bank Accounts</title>
-<link>https://HuanMoovo.github.io/gecko/#/event/evt_607baa03ae9e</link>
-<guid isPermaLink="false">evt_607baa03ae9e</guid>
-<pubDate>Tue, 22 Dec 2026 15:19:33 +0000</pubDate>
-<category>agents</category>
-<description>来源：hackernews · hn_frontpage · latent_space · github — 原文：https://law-and-economy.law.columbia.edu/content/legal-risks-posed-ai-agents-accessing-bank-accounts</description>
-</item>
-<item>
-<title>Microsoft CEO blasts AI labs for creating a cybersecurity crisis —then cashing in on it</title>
-<link>https://HuanMoovo.github.io/gecko/#/event/evt_50c18b99e2fd</link>
-<guid isPermaLink="false">evt_50c18b99e2fd</guid>
-<pubDate>Mon, 21 Dec 2026 22:56:11 +0000</pubDate>
-<category>industry</category>
-<description>In an essay on his personal blog on Sunday, Satya Nadella admonished the AI labs, not just for creating this situation, but for cashing in on the crises of their own making. — 来源：techcrunch_ai · hackernews — 原文：https://techcrunch.com/2026/12/21/microsoft-ceo-blasts-ai-labs-for-creating-a-cybersecurity-crises-then-cashing-in-on-it/</description>
-</item>
-<item>
-<title>With models later than Claude 5.5, structured outputs might never match schema</title>
-<link>https://HuanMoovo.github.io/gecko/#/event/evt_ae943c8f3d36</link>
-<guid isPermaLink="false">evt_ae943c8f3d36</guid>
-<pubDate>Tue, 22 Dec 2026 01:24:01 +0000</pubDate>
-<category>foundation_models</category>
-<description>来源：hackernews · techcrunch_ai · verge_ai — 原文：https://platform.claude.com/docs/en/build-with-claude/structured-outputs/output-that-never-matches</description>
-</item>
-<item>
-<title>A Cross-Embodiment Agent for Humanoid Loco-Manipulation</title>
-<link>https://HuanMoovo.github.io/gecko/#/event/evt_d2252326f8a1</link>
-<guid isPermaLink="false">evt_d2252326f8a1</guid>
-<pubDate>Mon, 21 Dec 2026 17:20:44 +0000</pubDate>
-<category>robotics</category>
-<description>We study how a single agent coordinates locomotion and manipulation on simulated bipedal humanoids and wheeled robots. Given onboard observations, GPT-6.3 Astra issues direct commands or writes programs that respond to sensor feedback. Across 10 simulation benchmarks, the agent passed 72 of 145 tasks (49.66%) with one seed per task and no vision-language-action policy. We used benchmark task predicates under local budgets and termination rules that differ from published protocols. Programs accounted for 96.0% of tool calls. In 5,315 action receipts, we found evidence contradicting at least one — 来源：arxiv · openai_blog — 原文：https://arxiv.org/abs/2612.35138v1</description>
-</item>
-<item>
-<title>Weight-Space Programming Doesn't Replace Thinking, But It Can Decide When to Think: Steerable Activation Nudge Decoding</title>
-<link>https://HuanMoovo.github.io/gecko/#/event/evt_4d5abf22af9e</link>
-<guid isPermaLink="false">evt_4d5abf22af9e</guid>
-<pubDate>Mon, 21 Dec 2026 18:49:51 +0000</pubDate>
+<title>Graph2Rule: Learning Behavioral Rules from Transformer Computation Graphs</title>
+<link>https://HuanMoovo.github.io/gecko/#/event/evt_0701b6365593</link>
+<guid isPermaLink="false">evt_0701b6365593</guid>
+<pubDate>Mon, 21 Dec 2026 18:56:08 +0000</pubDate>
 <category>research</category>
-<description>Hybrid reasoning models, which may either answer directly or reason first, have become widely adopted, allowing a single model to trade inference cost for accuracy on demand. For such models, reasoning often significantly improves accuracy, yet may cost thousands of additional generated tokens per query. Recently, weight-space programming (WSP) has been shown to correct reasoning failures of hybrid models by directly editing their weights, without any training. However, whether WSP may transfer the accuracy of reasoning to a model's non-thinking mode remains unexplored. To fill this gap, we ev — 来源：arxiv — 原文：https://arxiv.org/abs/2612.35187v1</description>
+<description>Large language models (LLMs) exhibit distinct internal computation patterns across different input types, yet these patterns remain difficult to characterize due to complex interactions among distributed attention heads and feed-forward neurons. Our goal is to understand whether these component interactions contain behavior-specific patterns and whether these patterns can be expressed in an interpretable form. To achieve this, we propose Graph2Rule, a framework to represent the computation of a pretrained transformer as a directed weighted graph. In this graph, nodes represent selected attenti — 来源：hackernews · arxiv — 原文：https://arxiv.org/abs/2612.35501v1</description>
 </item>
 <item>
-<title>When Weak Attention Goes Silent: Repairing Context-Amplified Attention Distortion in Spiking Language Models</title>
-<link>https://HuanMoovo.github.io/gecko/#/event/evt_0ba273b43cc5</link>
-<guid isPermaLink="false">evt_0ba273b43cc5</guid>
-<pubDate>Mon, 21 Dec 2026 18:46:13 +0000</pubDate>
-<category>foundation_models</category>
-<description>Spiking neural networks (SNNs) offer sparse, event-driven inference for large language models (LLMs). Converting pretrained artificial neural networks (ANNs) to SNNs with few timesteps can preserve short-input performance yet impair retrieval as context grows. Component replacements in LLaMA-2-7B converted with distribution-aware multi-granularity phase coding (DMPC) at eight timesteps identify post-Softmax few-spike encoding as a major recoverable bottleneck. Response diagnostics show that the zero-response region erases substantial attention mass carried by weak probabilities. Uniform downsc — 来源：arxiv — 原文：https://arxiv.org/abs/2612.33343v1</description>
-</item>
-<item>
-<title>Fewer Tokens, Fewer Layers: Efficient Vision Token Pruning and On-Policy Distillation to Accelerate VLMs</title>
-<link>https://HuanMoovo.github.io/gecko/#/event/evt_bbab9d052acf</link>
-<guid isPermaLink="false">evt_bbab9d052acf</guid>
-<pubDate>Mon, 21 Dec 2026 18:50:11 +0000</pubDate>
+<title>Intellect-4</title>
+<link>https://HuanMoovo.github.io/gecko/#/event/evt_f07dab2bfb18</link>
+<guid isPermaLink="false">evt_f07dab2bfb18</guid>
+<pubDate>Mon, 21 Dec 2026 18:33:03 +0000</pubDate>
 <category>research</category>
-<description>Vision-language models (VLMs) have achieved remarkable progress. However, processing high-resolution images and long videos generates a massive number of vision tokens, creating a severe inference bottleneck due to the quadratic complexity of attention mechanisms. Previous efforts to mitigate this issue have primarily focused on accelerating the prefill stage by reducing the number of vision tokens, often yielding limited practical speedups while neglecting the increasingly time-consuming decoding stage when the generated response is long. In addition, existing approaches heavily rely on atten — 来源：arxiv — 原文：https://arxiv.org/abs/2612.34850v1</description>
+<description>How well open-weight models handle long-running agentic work depends on co-designing post-training data, environments, agent harnesses, and reinforcement learning (RL) infrastructure. We present INTELLECT-4, a 284B-parameter Mixture-of-Experts model post-trained from DeepSeek-V4-Flash-Base on a single unified stack spanning data generation, supervised fine-tuning, asynchronous RL (1,130 steps, 9.5 days on 456 B200 GPUs), and evaluation. We open-source the model weights on Hugging Face alongside the core stack: prime-rl, verifiers, and prime-agent. We train INTELLECT-4 in prime-agent, so it ope — 来源：huggingface · arxiv — 原文：https://arxiv.org/abs/2612.35428v1</description>
 </item>
 <item>
-<title>Multi-Agent Negotiation: Disentangling Role-Based Social Biases from Incentives in LLMs</title>
-<link>https://HuanMoovo.github.io/gecko/#/event/evt_f9ecb8aef7cd</link>
-<guid isPermaLink="false">evt_f9ecb8aef7cd</guid>
-<pubDate>Mon, 21 Dec 2026 18:49:04 +0000</pubDate>
-<category>agents</category>
-<description>Large language model (LLM) agents are increasingly used to simulate social interactions. However, their behavior may reflect social priors (i.e., biases) associated with assigned roles rather than solely the incentives specified by a simulation. We study this phenomenon in multi-agent negotiation by manipulating role framing while holding the underlying game structure and incentives fixed. In particular, models with stronger reasoning capabilities alter their interactive strategies in response to role naming without compromising negotiation performance, whereas smaller models are more sensitiv — 来源：arxiv — 原文：https://arxiv.org/abs/2612.35473v1</description>
-</item>
-<item>
-<title>Martel: A Persistent 3D World Generator</title>
-<link>https://HuanMoovo.github.io/gecko/#/event/evt_5e70d7fcaa78</link>
-<guid isPermaLink="false">evt_5e70d7fcaa78</guid>
-<pubDate>Mon, 21 Dec 2026 18:45:22 +0000</pubDate>
+<title>Anthropic employee: I'd need to see the exact methods for your [ ] model work</title>
+<link>https://HuanMoovo.github.io/gecko/#/event/evt_bf9a726806e9</link>
+<guid isPermaLink="false">evt_bf9a726806e9</guid>
+<pubDate>Tue, 22 Dec 2026 17:56:45 +0000</pubDate>
 <category>research</category>
-<description>In 3D world generation, a conditioning image can be consistent with many possible 3D worlds. Generating a persistent world requires committing to just one of them, so that unseen views are correctly resolved. We introduce Martel, a generative model that turns a single image into an explicit, persistent 3D world. Starting from Atlas, an autoregressive diffusion model trained to generate posed images, we extend the same generative framework to directly model 3D geometry and appearance. A central challenge in scaling native 3D generation is the scarcity of 3D training data. We address this limita — 来源：arxiv — 原文：https://arxiv.org/abs/2612.35454v1</description>
-</item>
-<item>
-<title>ADP: Activation-Driven Neuron Pruning</title>
-<link>https://HuanMoovo.github.io/gecko/#/event/evt_e8afe85d4477</link>
-<guid isPermaLink="false">evt_e8afe85d4477</guid>
-<pubDate>Mon, 21 Dec 2026 18:33:52 +0000</pubDate>
-<category>research</category>
-<description>Pruning enables the deployment of deep neural networks on resource-constrained hardware by substantially reducing model size and inference latency. Among existing approaches, sparsity-based pruning shows promise for removing neurons that contribute minimally, but insufficient control can lead to significant performance degradation. To address this limitation, we introduce ADP, an \texttt{A}ctivation-\texttt{D}riven Neuron \texttt{P}runing approach that controls hidden-layer activation patterns to enable reliable neuron removal while maintaining stable performance. ADP operates directly on neur — 来源：arxiv — 原文：https://arxiv.org/abs/2612.35343v1</description>
-</item>
-<item>
-<title>BeyondDRC: Stress-Testing LLM Agents Against Human Experts in Analog IC Layout</title>
-<link>https://HuanMoovo.github.io/gecko/#/event/evt_f9ae09519796</link>
-<guid isPermaLink="false">evt_f9ae09519796</guid>
-<pubDate>Mon, 21 Dec 2026 18:23:37 +0000</pubDate>
-<category>research</category>
-<description>Passing basic verification covering DRC, LVS, parasitic extraction, and post-layout SPICE simulation is the standard success criterion for LLM-generated analog IC layouts. Yet "verified" agent layouts can still fail or degrade severely under layout-dependent and reliability effects. Existing benchmarks miss this gap: they lack open same-verifier human references and grade visible specs, area, or geometric heuristics rather than stress-induced circuit degradation. We introduce BeyondDRC, an open benchmark of 30 SkyWater SKY130A analog circuits anchored by 248 hours of full-custom human-expert r — 来源：arxiv — 原文：https://arxiv.org/abs/2612.35410v1</description>
-</item>
-<item>
-<title>Agentic AI in System Identification: An Extensive Benchmark Study</title>
-<link>https://HuanMoovo.github.io/gecko/#/event/evt_dc4037dc0d69</link>
-<guid isPermaLink="false">evt_dc4037dc0d69</guid>
-<pubDate>Mon, 21 Dec 2026 17:58:04 +0000</pubDate>
-<category>agents</category>
-<description>Agents based on large language models are increasingly used to automate scientific workflows, from literature review to experimentation and data analysis. In system identification, the recently developed Autonomous System Identification Agent (ASIA) has shown promise in automating the design and training of dynamical models. This paper assesses the versatility of ASIA across ten benchmark problems from the Nonlinear Benchmark repository using a fixed search protocol and computational budget. For each benchmark, ASIA adapts its search strategy, proposing architectures and training procedures th — 来源：arxiv — 原文：https://arxiv.org/abs/2612.35346v1</description>
-</item>
-<item>
-<title>Project MoMaInf: Towards Scaling and Standardizing Sandbox Infrastructure for Embodied Agents</title>
-<link>https://HuanMoovo.github.io/gecko/#/event/evt_5548c5670a43</link>
-<guid isPermaLink="false">evt_5548c5670a43</guid>
-<pubDate>Mon, 21 Dec 2026 17:56:03 +0000</pubDate>
-<category>research</category>
-<description>Advances in foundation models show that embodied agents can move beyond tabletop manipulation to reason and act as a scene-level intelligence. Realizing this potential requires infrastructure that supports large-scale interaction with diverse environments and consistent evaluation across them. We present MoMaInf, a platform for building and running standardized simulation sandboxes for embodied agents. MoMaInf generates interactive scenes, transfers demonstrated skills across layouts, and automatically builds benchmarks from the interactions each scene supports. To increase throughput, sandbox — 来源：arxiv — 原文：https://arxiv.org/abs/2612.35350v1</description>
-</item>
-<item>
-<title>Verification Loops in Agentic Workflows: When They Help, When They Hurt, and Where to Place Them</title>
-<link>https://HuanMoovo.github.io/gecko/#/event/evt_c595d53f9a0d</link>
-<guid isPermaLink="false">evt_c595d53f9a0d</guid>
-<pubDate>Mon, 21 Dec 2026 17:50:24 +0000</pubDate>
-<category>agents</category>
-<description>Verifier-gated loops can repair errors or damage correct work in agentic workflows. We establish conditions under which locally non-harmful loops jointly preserve final accuracy relative to one-pass execution, under binary correctness and stated dependence assumptions. In chains with fixed conditional mechanisms and input-independent loop rates, isolated local non-harm checks suffice when downstream steps are at least as accurate on correct inputs as on wrong ones. For general directed acyclic graphs (DAGs), our guarantee requires non-harm for every parent-correctness configuration. Counterexa — 来源：arxiv — 原文：https://arxiv.org/abs/2612.35337v1</description>
+<description>来源：hackernews · hn_frontpage · techcrunch_ai · interconnects — 原文：https://twitter.com/yossi_dahan_/status/2134393303441576034</description>
 </item>
 </channel>
 </rss>

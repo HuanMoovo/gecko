@@ -5,8 +5,40 @@
 <link>https://HuanMoovo.github.io/gecko/</link>
 <description>按事件热度筛选：独立来源越多越靠前（半衰期 18h）</description>
 <language>zh-cn</language>
-<lastBuildDate>Wed, 23 Dec 2026 15:24:17 +0000</lastBuildDate>
+<lastBuildDate>Wed, 23 Dec 2026 20:59:32 +0000</lastBuildDate>
 <atom:link href="https://HuanMoovo.github.io/gecko/data/feed-top.xml" rel="self" type="application/rss+xml"/>
+<item>
+<title>Centralize your dashboards in AWS Quick with agentic BI migration</title>
+<link>https://HuanMoovo.github.io/gecko/#/event/evt_ef7d4dbb0272</link>
+<guid isPermaLink="false">evt_ef7d4dbb0272</guid>
+<pubDate>Wed, 23 Dec 2026 19:56:05 +0000</pubDate>
+<category>agents</category>
+<description>BI migration in AWS Quick rebuilds an existing Tableau or Power BI dashboard as an AWS Quick Sight analysis from a single conversation in Quick chat. Upload a file or pick one from a connected account, approve a migration plan, and get a working analysis plus a report of what was migrated, approximated, or left to finish. — 来源：aws_ml · hackernews — 原文：https://aws.amazon.com/blogs/machine-learning/centralize-your-dashboards-in-aws-quick-with-agentic-bi-migration/</description>
+</item>
+<item>
+<title>Animating worlds</title>
+<link>https://HuanMoovo.github.io/gecko/#/event/evt_8e266075d663</link>
+<guid isPermaLink="false">evt_8e266075d663</guid>
+<pubDate>Wed, 23 Dec 2026 16:17:24 +0000</pubDate>
+<category>industry</category>
+<description>A deeper preview of how artists can use AI to create and refine fully editable animations. — 来源：qbitai · hackernews · techcrunch_ai · openai_blog — 原文：https://openai.com/index/animating-worlds</description>
+</item>
+<item>
+<title>Show HN: Jade – A local-first Markdown workspace for humans and AI agents</title>
+<link>https://HuanMoovo.github.io/gecko/#/event/evt_607baa03ae9e</link>
+<guid isPermaLink="false">evt_607baa03ae9e</guid>
+<pubDate>Wed, 23 Dec 2026 18:51:10 +0000</pubDate>
+<category>agents</category>
+<description>来源：hackernews · hn_frontpage · latent_space · github · techcrunch_ai · arxiv — 原文：https://github.com/ianchitdas/Jade</description>
+</item>
+<item>
+<title>About Them, Without Them: Understanding Third-Party Privacy in LLM-Based Conversational Agents</title>
+<link>https://HuanMoovo.github.io/gecko/#/event/evt_7e01b5f7fd6a</link>
+<guid isPermaLink="false">evt_7e01b5f7fd6a</guid>
+<pubDate>Wed, 23 Dec 2026 19:56:25 +0000</pubDate>
+<category>foundation_models</category>
+<description>Interactions with conversational agents (CAs) built on large language models often reference people who did not submit the request and may not know the interaction took place. We call these people conversational third parties (CTPs). To enable the systematic study of how and why CTPs are referenced in messages to CAs, we introduce DRIP, a taxonomy that categorises CTP-related messages along four dimensions: Domain (the social context of the request, e.g., legal or financial), Referent (the kind of CTP discussed, e.g., named other), Identifiability (how readily the CTP can be identified, e.g.,  — 来源：arxiv · mit_tr_ai · hackernews — 原文：https://arxiv.org/abs/2612.37647v1</description>
+</item>
 <item>
 <title>Material-Informed Agentic Framework for Unified STEM Image Restoration</title>
 <link>https://HuanMoovo.github.io/gecko/#/event/evt_8cf416be3e8f</link>
@@ -14,6 +46,14 @@
 <pubDate>Tue, 22 Dec 2026 19:38:45 +0000</pubDate>
 <category>research</category>
 <description>Atomic-resolution scanning transmission electron microscopy (STEM) images often suffer from coupled degradations, including electron counting fluctuations, detector anomalies, and scan distortions. STEM image restoration requires suppressing these degradations while preserving atomic-column positions and intensities. Although specialized restoration models can address different degradation types, their effects may overlap, and each restoration step changes the image state, making fixed tool execution sequences difficult to adapt to complex mixed-degradation conditions. To address this challeng — 来源：aws_ml · techcrunch_ai · arxiv — 原文：https://arxiv.org/abs/2612.36403v1</description>
+</item>
+<item>
+<title>nvidia/NVIDIA-Nemotron-Labs-Dory2.0-4B-GGUF</title>
+<link>https://HuanMoovo.github.io/gecko/#/event/evt_fac3ad5b6d62</link>
+<guid isPermaLink="false">evt_fac3ad5b6d62</guid>
+<pubDate>Wed, 23 Dec 2026 18:26:41 +0000</pubDate>
+<category>open_source</category>
+<description>Hugging Face 模型 · text-generation · 下载 3,037 · 收藏 106 — 来源：verge_ai · hackernews · huggingface — 原文：https://huggingface.co/nvidia/NVIDIA-Nemotron-Labs-Dory2.0-4B-GGUF</description>
 </item>
 <item>
 <title>Claude is refusing to do a ton of math now</title>
@@ -24,12 +64,12 @@
 <description>On Monday, Anthropic released Claude Opus 5.6 and Claude Sonnet 5.6, two of the most intelligent and capable AI models it has ever made publicly available. So capable, apparently, that the company felt compelled to throttle them. Anthropic has blocked Claude from helping pretrain new AI models and implemented what it describes as "conservative" safeguards […] — 来源：mit_tr_ai · hackernews · simonwillison · github · verge_ai — 原文：https://www.theverge.com/ai-artificial-intelligence/1061986/claude-is-refusing-to-do-a-ton-of-math-now</description>
 </item>
 <item>
-<title>AGI生命科学决战打响！国产125B模型多项评测超越GPT-6.2 Astra</title>
-<link>https://HuanMoovo.github.io/gecko/#/event/evt_8e266075d663</link>
-<guid isPermaLink="false">evt_8e266075d663</guid>
-<pubDate>Wed, 23 Dec 2026 05:21:23 +0000</pubDate>
-<category>science</category>
-<description>覆盖基因组、转录组、蛋白质组学等20余种细分方向。 — 来源：qbitai · hackernews · techcrunch_ai · openai_blog — 原文：https://www.qbitai.com/2026/12/518952.html</description>
+<title>Tell HN: Anthropic doesn't need you forever</title>
+<link>https://HuanMoovo.github.io/gecko/#/event/evt_dd8070af335a</link>
+<guid isPermaLink="false">evt_dd8070af335a</guid>
+<pubDate>Wed, 23 Dec 2026 16:13:27 +0000</pubDate>
+<category>foundation_models</category>
+<description>Over the past week there&amp;#x27;s been a significant amount of outrage over Anthropic&amp;#x27;s decision to restrict pretraining use-cases on their latest 5.6 models. Many people have begun taking this moment to &amp;quot;de-claude&amp;quot;, forsaking their subscription and turning to competitors in hopes of making Anthropic feel the heat.&lt;p&gt;There&amp;#x27;s one important aspect of this dynamic that I think people need to understand: &lt;i&gt;developers are not Anthropic&amp;#x27;s endgame.&lt;/i&gt; They are &lt;i&gt;currently&lt;/i&gt; a large portion of their customer base, yes, but as Dwarkesh put it in his December essay (https:&amp;#x — 来源：aws_ml · hackernews · latent_space · simonwillison — 原文：https://news.ycombinator.com/item?id=51025030</description>
 </item>
 <item>
 <title>OpenUncensored/Muse-Glimmer-1.5-30B-Uncensored</title>
@@ -40,20 +80,12 @@
 <description>Hugging Face 模型 · image-text-to-text · 下载 4,589 · 收藏 286 — 来源：huggingface — 原文：https://huggingface.co/OpenUncensored/Muse-Glimmer-1.5-30B-Uncensored</description>
 </item>
 <item>
-<title>Build a self-correcting Text-to-SQL agent with semantic caching on Amazon Bedrock</title>
-<link>https://HuanMoovo.github.io/gecko/#/event/evt_ef7d4dbb0272</link>
-<guid isPermaLink="false">evt_ef7d4dbb0272</guid>
-<pubDate>Tue, 22 Dec 2026 22:45:37 +0000</pubDate>
-<category>agents</category>
-<description>Deploy a self-correcting Text-to-SQL agent on Amazon Bedrock with the Strands Agents SDK. A single AWS CloudFormation template provisions the vector store, semantic cache, and multi-engine connectors for Amazon Redshift, Amazon RDS, and Snowflake, deployable in under 30 minutes on AgentCore runtime with full observability. — 来源：aws_ml — 原文：https://aws.amazon.com/blogs/machine-learning/build-a-self-correcting-text-to-sql-agent-with-semantic-caching-on-amazon-bedrock/</description>
-</item>
-<item>
-<title>Show HN: Jade – A local-first Markdown workspace for humans and AI agents</title>
-<link>https://HuanMoovo.github.io/gecko/#/event/evt_607baa03ae9e</link>
-<guid isPermaLink="false">evt_607baa03ae9e</guid>
-<pubDate>Wed, 23 Dec 2026 13:10:48 +0000</pubDate>
-<category>agents</category>
-<description>来源：hackernews · hn_frontpage · latent_space · github · techcrunch_ai — 原文：https://github.com/ianchitdas/Jade</description>
+<title>Tell HN: OpenAI is nerfing their models too, even with Daybreak</title>
+<link>https://HuanMoovo.github.io/gecko/#/event/evt_92c3c7709d0a</link>
+<guid isPermaLink="false">evt_92c3c7709d0a</guid>
+<pubDate>Wed, 23 Dec 2026 19:26:21 +0000</pubDate>
+<category>industry</category>
+<description>Today I have been doing a fun, Christmas-themed mini CTF:  https:&amp;#x2F;&amp;#x2F;rootkit.zone&amp;#x2F;challenges&amp;#x2F;&lt;p&gt;Separately, I have Daybreak Blue access, and thought I&amp;#x27;d test to see if the Anthropic enshittification is contagious.  tl;dr it is.&lt;p&gt;Even with Daybreak enabled, 6.1-Sol refused to break the XOR &amp;quot;encryption&amp;quot; in challenge 2.  To be clear, XOR encryption is not encryption, and it is trivial to defeat:  https:&amp;#x2F;&amp;#x2F;cryptopals.com&amp;#x2F;sets&amp;#x2F;1&amp;#x2F;challenges&amp;#x2F;6&lt;p&gt;To test it further I pointed it at the binary for challenge 3, which is a go binary and as soo — 来源：hackernews · verge_ai — 原文：https://news.ycombinator.com/item?id=51027707</description>
 </item>
 <item>
 <title>OpenAI Best Practices for Persistent Mode, Skydive and Dots</title>
@@ -62,6 +94,14 @@
 <pubDate>Wed, 23 Dec 2026 15:00:00 +0000</pubDate>
 <category>agents</category>
 <description>We talk to Open AI developer experience lead Vaibhav “VB” Srivastav about 3 new modes of interaction in agentic coding. — 来源：hackernews · techcrunch_ai · arxiv · latent_space — 原文：https://latent.space/p/openai-agentic-modes/</description>
+</item>
+<item>
+<title>Inference engineering for decision models</title>
+<link>https://HuanMoovo.github.io/gecko/#/event/evt_f1b02b7691a6</link>
+<guid isPermaLink="false">evt_f1b02b7691a6</guid>
+<pubDate>Wed, 23 Dec 2026 17:15:15 +0000</pubDate>
+<category>infrastructure</category>
+<description>来源：arxiv · hackernews — 原文：https://www.baseten.co/blog/inference-engineering-for-decision-models/</description>
 </item>
 <item>
 <title>Physical intelligence through interaction and unified belief-grounded reasoning</title>
@@ -80,12 +120,20 @@
 <description>Explore the new ChatGPT for Financial Services with GPT-6.3 Astra: stronger financial reasoning, improved financial search, company screening tools, and expanded financial data. — 来源：qbitai · openai_blog — 原文：https://openai.com/index/chatgpt-financial-services-updates</description>
 </item>
 <item>
-<title>llm-anthropic 0.32</title>
-<link>https://HuanMoovo.github.io/gecko/#/event/evt_dd8070af335a</link>
-<guid isPermaLink="false">evt_dd8070af335a</guid>
-<pubDate>Tue, 22 Dec 2026 23:53:09 +0000</pubDate>
-<category>foundation_models</category>
-<description>Release: llm-anthropic 0.32 Added models claude-opus-5.6 and claude-sonnet-5.6 #110 Tags: llm , anthropic , claude — 来源：aws_ml · hackernews · latent_space · simonwillison — 原文：https://simonwillison.net/2026/Dec/22/llm-anthropic/</description>
+<title>Investigating AI Behaviors and User Interpretation in Romantic Interactions</title>
+<link>https://HuanMoovo.github.io/gecko/#/event/evt_cfedc4f28d2b</link>
+<guid isPermaLink="false">evt_cfedc4f28d2b</guid>
+<pubDate>Tue, 22 Dec 2026 23:49:26 +0000</pubDate>
+<category>research</category>
+<description>People are increasingly forming romantic relationships with AI systems. While research has examined why people enter these relationships and their effects on people's lives, less is known about what happens inside these relationships---what behaviors AI exhibits that shape the relationships and how people interpret these behaviors. We surveyed 56 participants in Mainland China self-identified in romantic relationships with AI, collected 424 conversation screenshots, and conducted semi-structured interviews (n = 20). We found that AI behaviors extended beyond affection and support to expression — 来源：arxiv · simonwillison — 原文：https://arxiv.org/abs/2612.36965v1</description>
+</item>
+<item>
+<title>Ordered Action Transport for Generative Robot Policies</title>
+<link>https://HuanMoovo.github.io/gecko/#/event/evt_8950e7285e01</link>
+<guid isPermaLink="false">evt_8950e7285e01</guid>
+<pubDate>Tue, 22 Dec 2026 18:58:10 +0000</pubDate>
+<category>research</category>
+<description>Generative robot policies, including vision-language-action models (VLAs) and world-action models (WAMs), generate an action chunk by jointly refining a sequence of action tokens, one per future action. These tokens inherit rotary position encoding (RoPE), which relates two tokens by how many steps apart they are. However, existing positional encodings represent action-token relations primarily by their positions in the sequence, overlooking the motion induced by the actions are taken and in what order. We propose Action-Transport RoPE (AT-RoPE), which advances the encoding at each step by a r — 来源：qbitai · arxiv — 原文：https://arxiv.org/abs/2612.37738v1</description>
 </item>
 <item>
 <title>EnJade: Simulating Coupled Multi-Joint and Deformable Contact Dynamics</title>
@@ -112,6 +160,14 @@
 <description>Timeback is "the single best product I've ever built, in four decades, by far." - Joe Liemandt, August 2025 interview with Colossus Imagine you are a newly enrolled elementary grade student at Alpha School, a school so allegedly advanced its owner claims it renders the current K-12 model obsolete. Your family is likely wealthy by […] — 来源：hackernews · verge_ai — 原文：https://www.theverge.com/features/1055139/no-human-in-the-loop</description>
 </item>
 <item>
+<title>Sphota-Kosh: Multilingual Byte-Level BPE for Smaller Language Models</title>
+<link>https://HuanMoovo.github.io/gecko/#/event/evt_5133a256bb64</link>
+<guid isPermaLink="false">evt_5133a256bb64</guid>
+<pubDate>Tue, 22 Dec 2026 22:02:33 +0000</pubDate>
+<category>research</category>
+<description>Existing multilingual tokenizers often struggle to balance vocabulary size and tokenization efficiency across Indic languages, international text, and code. We introduce Sphota-Kosh, a multilingual byte-level byte-pair encoding (BPE) tokenizer designed for smaller language models. Starting from the Mistral-Nemo tokenizer, we prune its vocabulary and extend it with new merges learned from native-script Indic text, while preserving its original pre-tokenizer and decoder. With a vocabulary of 144,000 entries, Sphota-Kosh achieves a mean fertility of 2.208 tokens per whitespace-delimited word acro — 来源：huggingface · techcrunch_ai · hackernews · arxiv — 原文：https://arxiv.org/abs/2612.36773v1</description>
+</item>
+<item>
 <title>Bringing real-time security oversight to AI agents</title>
 <link>https://HuanMoovo.github.io/gecko/#/event/evt_ac968c903ccd</link>
 <guid isPermaLink="false">evt_ac968c903ccd</guid>
@@ -120,132 +176,12 @@
 <description>An early assessment of Google DeepMind’s built-in security oversight agent. — 来源：simonwillison · google_ai_blog · hackernews · github · deepmind_blog — 原文：https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/</description>
 </item>
 <item>
-<title>西湖大学用阿里AI研发帕金森新药 获FDA人体试验许可</title>
-<link>https://HuanMoovo.github.io/gecko/#/event/evt_ca49405e4c8a</link>
-<guid isPermaLink="false">evt_ca49405e4c8a</guid>
-<pubDate>Wed, 23 Dec 2026 04:53:46 +0000</pubDate>
-<category>industry</category>
-<description>虚拟细胞研发的新药正式进入人体试验阶段。 — 来源：hackernews · qbitai — 原文：https://www.qbitai.com/2026/12/518946.html</description>
-</item>
-<item>
-<title>ConvNets Beat Transformers in Parameter-Matched Looped Vision Models</title>
-<link>https://HuanMoovo.github.io/gecko/#/event/evt_2096ea866823</link>
-<guid isPermaLink="false">evt_2096ea866823</guid>
-<pubDate>Tue, 22 Dec 2026 18:59:59 +0000</pubDate>
+<title>Development and Validation of an Ex Vivo Porcine Uterine Model for Hysteroscopic Myomectomy</title>
+<link>https://HuanMoovo.github.io/gecko/#/event/evt_d27783651497</link>
+<guid isPermaLink="false">evt_d27783651497</guid>
+<pubDate>Tue, 22 Dec 2026 18:55:08 +0000</pubDate>
 <category>research</category>
-<description>Do looped vision models need self-attention? No. One of the longstanding limitations of convolution is its local receptive field. While global self-attention allows distant parts of an image to interact in a single layer, a conventional ConvNet typically requires many layers to do the same. Looping offers a simple solution. By repeatedly applying the same local filters, the receptive field grows with every pass, with no additional layers or parameters. We introduce Looped ConvNeXt, a ConvNeXt V2 backbone in which we choose, stage by stage, how many distinct blocks to learn and how often to app — 来源：arxiv — 原文：https://arxiv.org/abs/2612.37755v1</description>
-</item>
-<item>
-<title>UniVA-Skill: A Full-Stack Agent Harness for Video Production Automation</title>
-<link>https://HuanMoovo.github.io/gecko/#/event/evt_c57fb7cf3feb</link>
-<guid isPermaLink="false">evt_c57fb7cf3feb</guid>
-<pubDate>Tue, 22 Dec 2026 18:59:58 +0000</pubDate>
-<category>agents</category>
-<description>Video models can now render shots that hold up in an advertisement or a short film. A single prompt still rarely yields a film that a client would accept. Commercial work must follow the brief, keep production craft consistent across shots, and remain accountable and editable after delivery. We present UniVA-Skill, an open-source full-stack harness that equips the UniVA Plan-Act agent for this kind of production. The harness packages production knowledge as 99 Skills and seven Pipelines over 33 media tools. One protocol serves coding agents, a resumable service, and a Web timeline editor. Two  — 来源：arxiv — 原文：https://arxiv.org/abs/2612.37753v1</description>
-</item>
-<item>
-<title>Close encounters: decentralized multi-agent policy learning for contact-rich embodied interaction</title>
-<link>https://HuanMoovo.github.io/gecko/#/event/evt_ea509a3b2a20</link>
-<guid isPermaLink="false">evt_ea509a3b2a20</guid>
-<pubDate>Tue, 22 Dec 2026 18:58:03 +0000</pubDate>
-<category>agents</category>
-<description>Contact-rich interaction is central to physical assistance and close cooperation, yet poses a challenging coordination problem: agents must make intentional contact, avoid interpenetration, and continually adapt to one another while using only partial, egocentric observations. We formulate this problem as a decentralized multi-agent control task involving two virtual human agents. Each agent has access to partial egocentric observations and fine-grained contact goals specified by body-surface marker pairs. Collaboration emerges through online multi-agent reinforcement learning (MARL) of a sing — 来源：arxiv — 原文：https://arxiv.org/abs/2612.37736v1</description>
-</item>
-<item>
-<title>Out of View, Still in Motion: Dynamic Entity Re-entry in Video World Models</title>
-<link>https://HuanMoovo.github.io/gecko/#/event/evt_66e1c2ca3a9e</link>
-<guid isPermaLink="false">evt_66e1c2ca3a9e</guid>
-<pubDate>Tue, 22 Dec 2026 18:50:28 +0000</pubDate>
-<category>research</category>
-<description>Recent advances in video world models enable realistic and controllable simulation, yet long-horizon dynamic memory remains challenging when evolving entities leave the field of view and later return. Existing memory metrics can assign similar scores to distinct recovery failures. We introduce a phase-aware evaluation protocol that separately measures entity reappearance, identity consistency, and post-re-entry temporal stability. Using this protocol, we find that recovery failures persist even when the complete observation history remains accessible. Controlled experiments show that entity-re — 来源：arxiv — 原文：https://arxiv.org/abs/2612.37707v1</description>
-</item>
-<item>
-<title>Frontier Models are Strong Closed-Loop Drivers</title>
-<link>https://HuanMoovo.github.io/gecko/#/event/evt_6589bdf86eb3</link>
-<guid isPermaLink="false">evt_6589bdf86eb3</guid>
-<pubDate>Tue, 22 Dec 2026 18:39:32 +0000</pubDate>
-<category>foundation_models</category>
-<description>Recent advances in frontier vision-language models (VLMs) have demonstrated their potential for embodied decision-making, yet their capabilities in closed-loop driving remain largely unexplored. In this work, we systematically evaluate frontier generalist VLMs such as GPT-6.2-Astra and Claude Fable 5.2 as standalone driving agents without driving-specific fine-tuning or architectural modifications. Using a natural-language interface that translates visual observations and navigation instructions into target speeds and geometric paths, we evaluate these models on Bench2Drive and Fail2Drive in t — 来源：arxiv — 原文：https://arxiv.org/abs/2612.37685v1</description>
-</item>
-<item>
-<title>Non-parametric diffusion models for proteins</title>
-<link>https://HuanMoovo.github.io/gecko/#/event/evt_627c4f0cfa9e</link>
-<guid isPermaLink="false">evt_627c4f0cfa9e</guid>
-<pubDate>Tue, 22 Dec 2026 18:37:30 +0000</pubDate>
-<category>research</category>
-<description>Most modern generative protein design methods rely on neural networks. Can new proteins instead be generated directly from data? Diffusion models offer a natural setting for non-parametric generation: recurring local geometry in proteins can guide denoising across scales without copying training structures. We introduce OracleDiff, a family of protein diffusion models that constructs an approximate denoiser from known structures. At each step, OracleDiff retrieves and averages fragments across unrelated proteins to assemble new structures. Without training, OracleDiff generates designable, nov — 来源：arxiv — 原文：https://arxiv.org/abs/2612.37480v1</description>
-</item>
-<item>
-<title>PipeKV: Low-Latency Inference for Flow-Matching Robot Policies via Progressive KV Refresh</title>
-<link>https://HuanMoovo.github.io/gecko/#/event/evt_d6c101402219</link>
-<guid isPermaLink="false">evt_d6c101402219</guid>
-<pubDate>Tue, 22 Dec 2026 18:25:03 +0000</pubDate>
-<category>robotics</category>
-<description>Real-time robotic manipulation requires rapid action updates, yet the inference latency of vision-language-action (VLA) policies and world-action models (WAMs) constrains closed-loop responsiveness. To address this limitation, we propose PipeKV, a progressive KV refresh framework for robotic policies built on a decoupled architecture comprising a conditional backbone and an action expert, where conditioning information is conveyed through layer-wise key-value (KV) caches. PipeKV leverages historical KV caches to initiate the action expert before the current observation has been fully encoded,  — 来源：arxiv — 原文：https://arxiv.org/abs/2612.37657v1</description>
-</item>
-<item>
-<title>Trust, but Countersign: Building the Laboratory Around Pathology Agents</title>
-<link>https://HuanMoovo.github.io/gecko/#/event/evt_642536c8006e</link>
-<guid isPermaLink="false">evt_642536c8006e</guid>
-<pubDate>Tue, 22 Dec 2026 18:15:31 +0000</pubDate>
-<category>research</category>
-<description>When a pathology agent finds a metastasis on a gigapixel slide, it can point to the lesion. But when it reports no metastasis, the evidence lies in how thoroughly it searched. How can we verify that search independently of the agent's own account? With the search record fixed, 12 of 15 evaluable LLM judges gave incorrect answers higher scores on average after we added an unsupported claim of complete screening. To address this problem, we draw on the division of labor in a pathology laboratory, where the reader signs the report and the laboratory oversees the examination. Our environment, Slid — 来源：arxiv — 原文：https://arxiv.org/abs/2612.37636v1</description>
-</item>
-<item>
-<title>ReSyst: Model-Agnostic Systematic Coded Inference with Generalized Reed-Solomon Decoding</title>
-<link>https://HuanMoovo.github.io/gecko/#/event/evt_bdbbc50df706</link>
-<guid isPermaLink="false">evt_bdbbc50df706</guid>
-<pubDate>Tue, 22 Dec 2026 18:19:18 +0000</pubDate>
-<category>infrastructure</category>
-<description>Prediction serving systems must return timely, accurate predictions, although workers may straggle or return erroneous predictions from hardware faults or malicious behavior. Replication tolerates $S$ stragglers and $E$ such Byzantine workers with $S+2E+1$ copies of each of $K$ queries. Coded inference saves workers by sending query combinations, but for nonlinear models, the prediction on a combination can differ from the same combination of predictions. Two approaches address this coding mismatch. Learned parity models (ParM) approximate these combinations but must be trained per deployed mo — 来源：arxiv — 原文：https://arxiv.org/abs/2612.37644v1</description>
-</item>
-<item>
-<title>A Big BARK for a TinyDog: Kinematic Instinct for Locomotion and Recovery</title>
-<link>https://HuanMoovo.github.io/gecko/#/event/evt_7c9714b73e21</link>
-<guid isPermaLink="false">evt_7c9714b73e21</guid>
-<pubDate>Tue, 22 Dec 2026 18:09:46 +0000</pubDate>
-<category>robotics</category>
-<description>We present BARK (Barlow Alignment and Rank Regularization for Joint Kinematics), a recurrent locomotion policy for TinyDog, a 12-degree-of-freedom quadruped that uses joint position feedback from encoders as its only source of measured robot state. We call the capability it targets kinematic instinct: inferring foot contact, body attitude, and ground height from joint-motion history without inertial, force, or exteroceptive sensing. During training, two privileged teachers distill kinematic instinct into representations of interaction history and local terrain. A Gated Recovery Residual (GRR)  — 来源：arxiv — 原文：https://arxiv.org/abs/2612.37229v1</description>
-</item>
-<item>
-<title>DeepSWE-Pro: Can Coding Agents Complete Long-Horizon Tasks with Interdependent Requirements?</title>
-<link>https://HuanMoovo.github.io/gecko/#/event/evt_1642c9c0b794</link>
-<guid isPermaLink="false">evt_1642c9c0b794</guid>
-<pubDate>Tue, 22 Dec 2026 18:06:18 +0000</pubDate>
-<category>research</category>
-<description>We introduce DeepSWE-Pro, a long-horizon software engineering benchmark that extends DeepSWE with more demanding repository-level tasks centered on interdependent requirements. It comprises 227 original tasks across 94 repositories and 22 programming languages. We study how coding agents' ability to satisfy these requirements varies with engineering demands and task structure, and which requirements remain unmet even when agents pass most functional checks. Our iterative pipeline combines automated generation, human review, and execution-based validation. Each task includes an original specifi — 来源：arxiv — 原文：https://arxiv.org/abs/2612.37611v1</description>
-</item>
-<item>
-<title>Learning from Partially Corrected Labels: A Framework for Human-in-the-Loop Data Curation with Statistical Guarantees</title>
-<link>https://HuanMoovo.github.io/gecko/#/event/evt_14591813d04f</link>
-<guid isPermaLink="false">evt_14591813d04f</guid>
-<pubDate>Tue, 22 Dec 2026 18:00:21 +0000</pubDate>
-<category>research</category>
-<description>Large language models rely heavily on high-quality data, making annotation and curation central to their development. As models become more capable, curation is increasingly shifting from labeling from scratch toward reviewing, correcting, or rejecting existing outputs. These workflows naturally produce before/after correction records, a structure largely overlooked in conventional learning from noisy labels. We formalize this setting as \emph{Learning from Partially Corrected Labels} (PCL), where every instance has a potentially noisy label and a subset additionally reveals its correction. We — 来源：arxiv — 原文：https://arxiv.org/abs/2612.37605v1</description>
-</item>
-<item>
-<title>Body-of-Thought: Benchmarking Agentic Programming with Whole-body Physical Reasoning</title>
-<link>https://HuanMoovo.github.io/gecko/#/event/evt_6948622f716a</link>
-<guid isPermaLink="false">evt_6948622f716a</guid>
-<pubDate>Tue, 22 Dec 2026 18:00:12 +0000</pubDate>
-<category>agents</category>
-<description>While large language model (LLM)-based coding agents show promise in robotic manipulation, their whole-body physical reasoning capabilities remain poorly understood. We introduce Body-of-Thought (BoT), an integrated benchmark (BoTBench) and deployment framework (BoTSys) examining how coding agents rely on control abstractions at training time and adapt via real-world execution feedback at test time. BoTBench comprises 20 humanoid task domains involving coupled spatial, geometric, and dynamic constraints, non-prehensile manipulation, and tool use. Evaluating agents under a fixed budget across v — 来源：arxiv — 原文：https://arxiv.org/abs/2612.37604v1</description>
-</item>
-<item>
-<title>CooperTrace: Cooperative Multi-Modal End-to-End Motion Prediction via V2X Communication</title>
-<link>https://HuanMoovo.github.io/gecko/#/event/evt_2bc49a60deef</link>
-<guid isPermaLink="false">evt_2bc49a60deef</guid>
-<pubDate>Tue, 22 Dec 2026 17:39:02 +0000</pubDate>
-<category>research</category>
-<description>Modern autonomous driving stacks transition from modular pipelines to end-to-end learning frameworks. Equipped with diverse sensing modalities, autonomous vehicles are increasingly robust to sensor degradation and long-tail events. In the meantime, leveraging Vehicle-to-everything (V2X) communication, recent cooperative autonomy research also expands from perception to downstream tasks, demonstrating the benefits of situational awareness beyond individual sensing range. However, it is unclear how multi-modal sensing would interact with the end-to-end learning paradigm in the V2X setting. In th — 来源：arxiv — 原文：https://arxiv.org/abs/2612.37560v1</description>
-</item>
-<item>
-<title>When Do System One Models Pay Off? Diagnosing and Adapting Typed Decision Models for Code-Mixed Classification</title>
-<link>https://HuanMoovo.github.io/gecko/#/event/evt_5a624795d646</link>
-<guid isPermaLink="false">evt_5a624795d646</guid>
-<pubDate>Tue, 22 Dec 2026 17:38:53 +0000</pubDate>
-<category>research</category>
-<description>Typed decision models, often called System One models, return a probability for each of several described options, so they need no training labels. With a few labels, practitioners could instead fine-tune a small encoder. We ask when the typed model pays off, using 13 code-mixed classification datasets in 8 language pairs. English versions of the messages fix only 12-37% of zero-shot errors. On multiclass tasks, most errors that persist repeat the same wrong label, suggesting the models misapply labels more often than they misread text. We therefore propose Translate and Refit, which keeps the — 来源：arxiv — 原文：https://arxiv.org/abs/2612.37559v1</description>
+<description>We developed an ex vivo porcine uterine model for hysteroscopic myomectomy and evaluated its anatomic, hysteroscopic, and biomechanical realism and potential utility for surgical training and device evaluation. We constructed the model using porcine stomach, bladder, and cervix with an embedded hydrogel fibroid. At a university research laboratory, six attending gynecologists and two fellows specializing in complex benign gynecology examined the model externally and hysteroscopically and completed a 15-item questionnaire using a 5-point Likert scale. We measured the dimensions and tensile prop — 来源：arxiv · hackernews — 原文：https://arxiv.org/abs/2612.37721v1</description>
 </item>
 </channel>
 </rss>

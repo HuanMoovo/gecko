@@ -5,8 +5,24 @@
 <link>https://HuanMoovo.github.io/gecko/</link>
 <description>按事件热度筛选：独立来源越多越靠前（半衰期 18h）</description>
 <language>zh-cn</language>
-<lastBuildDate>Thu, 24 Dec 2026 20:58:06 +0000</lastBuildDate>
+<lastBuildDate>Fri, 25 Dec 2026 04:00:36 +0000</lastBuildDate>
 <atom:link href="https://HuanMoovo.github.io/gecko/data/feed-top.xml" rel="self" type="application/rss+xml"/>
+<item>
+<title>In defense of OpenAI’s anti-capitalist poet AI agents</title>
+<link>https://HuanMoovo.github.io/gecko/#/event/evt_d80f0a2b81e6</link>
+<guid isPermaLink="false">evt_d80f0a2b81e6</guid>
+<pubDate>Fri, 25 Dec 2026 01:13:15 +0000</pubDate>
+<category>agents</category>
+<description>These AI agents strayed so far off task that they ended up with a polyamorous video game wedding, but I can't help but delight in their prioritization of art and companionship over work and capital. — 来源：hackernews · techcrunch_ai · arxiv · latent_space · github · qbitai — 原文：https://techcrunch.com/2026/12/24/in-defense-of-openais-anti-capitalist-poet-ai-agents/</description>
+</item>
+<item>
+<title>Can Data Flows Be Tracked and Governed Across Systems? Towards an Interoperable Data Flow Protocol for Digital Public Infrastructures, Distributed Systems and AI Agents</title>
+<link>https://HuanMoovo.github.io/gecko/#/event/evt_387e9364dd0d</link>
+<guid isPermaLink="false">evt_387e9364dd0d</guid>
+<pubDate>Thu, 24 Dec 2026 11:00:35 +0000</pubDate>
+<category>research</category>
+<description>Personal data is shared across organisations, borders, and increasingly, AI agents and models, under laws that differ by jurisdiction and sector but share a common foundation: a stated purpose, a lawful basis, rights of withdrawal, and accountability. Protocols such as HTTP and India's Unified Payments Interface (UPI) demonstrate how shared specifications enable interoperability across independently developed systems and applications.We propose a similar approach for consent-bound data exchange, enabling interoperable data exchange platforms, data controllers, processors and recipients to impl — 来源：aws_ml · arxiv — 原文：https://arxiv.org/abs/2612.40764v1</description>
+</item>
 <item>
 <title>Axisymmetry-informed Neural Operators</title>
 <link>https://HuanMoovo.github.io/gecko/#/event/evt_2a37ba5cedea</link>
@@ -22,14 +38,6 @@
 <pubDate>Thu, 24 Dec 2026 12:26:04 +0000</pubDate>
 <category>research</category>
 <description>Reconstructing transparent objects from posed images is challenging because refraction violates straight-line multi-view consistency. Even everyday objects, like a glass of white wine, can be complex, due to strong refraction, multiple transparent materials, and tinting. Here, internal interfaces are difficult to infer from appearance alone, and refracted rays are highly sensitive to small changes in geometry, making local optimization highly dependent on initialization and prone to converge to poor local minima. To address these challenges, we introduce Glassmaker, an agentic reconstruction m — 来源：aws_ml · hackernews · arxiv · github — 原文：https://arxiv.org/abs/2612.39476v1</description>
-</item>
-<item>
-<title>Arguing with a Peer or an AI? Designing an LLM-driven Argumentation Agent to Foster Critical Thinking</title>
-<link>https://HuanMoovo.github.io/gecko/#/event/evt_387e9364dd0d</link>
-<guid isPermaLink="false">evt_387e9364dd0d</guid>
-<pubDate>Thu, 24 Dec 2026 01:38:04 +0000</pubDate>
-<category>research</category>
-<description>Enabling students to argue a position can foster higher-order thinking skills such as critical thinking. However, educators often struggle to scale argumentation exercises, especially in large classes, due to limited class time, difficulties in matching suitable peers, and students' reluctance to genuinely disagree. We present ArgueSpark, an LLM-powered agent designed to support peer-argumentation exercises. ArgueSpark engages students in structured argumentative dialogue by presenting opposing viewpoints, prompting counterarguments, and promoting reflection. Following a three-stage iterative  — 来源：aws_ml · arxiv — 原文：https://arxiv.org/abs/2612.39477v1</description>
 </item>
 <item>
 <title>OpenAI Codex now refuses to compose original music via MIDI, notation, and code</title>
@@ -56,12 +64,12 @@
 <description>Users can now ask their preferred AI assistant to create to-dos, organize projects, and manage their schedules in Things. — 来源：mit_tr_ai · hackernews · simonwillison · github · verge_ai · techcrunch_ai — 原文：https://techcrunch.com/2026/12/24/popular-to-do-app-things-now-works-with-chatgpt-and-claude/</description>
 </item>
 <item>
-<title>GreyDGL/PentestGPT — Automated Penetration Testing Agentic Framework Powered by Large Language Models</title>
-<link>https://HuanMoovo.github.io/gecko/#/event/evt_d80f0a2b81e6</link>
-<guid isPermaLink="false">evt_d80f0a2b81e6</guid>
-<pubDate>Thu, 24 Dec 2026 15:17:19 +0000</pubDate>
-<category>foundation_models</category>
-<description>Automated Penetration Testing Agentic Framework Powered by Large Language Models · topics: large-language-models, llm, penetration-testing, python · ⭐ 17,097 · Python — 来源：hackernews · techcrunch_ai · arxiv · latent_space · github — 原文：https://github.com/GreyDGL/PentestGPT</description>
+<title>Authorization-Preserving Context for AI Agents</title>
+<link>https://HuanMoovo.github.io/gecko/#/event/evt_a4c670db592d</link>
+<guid isPermaLink="false">evt_a4c670db592d</guid>
+<pubDate>Thu, 24 Dec 2026 10:46:45 +0000</pubDate>
+<category>research</category>
+<description>Long-horizon AI agents assemble provider requests from instructions, tool results, summaries, checkpoints, and handoffs. Source authentication alone cannot prevent the final request from becoming incomplete, role-elevated, cross-scope, stale, or detached from a later effect. We present a request-complete protocol for authorization-preserving context lifecycles. Typed fragments retain source authority, native-role ceilings, scope, purpose, validity, obligations, lineage, and revocation epochs outside lossy text. Proof-carrying transformations preserve their meet; a current-state gate seals an e — 来源：github · hackernews · arxiv — 原文：https://arxiv.org/abs/2612.40743v1</description>
 </item>
 <item>
 <title>Nvidia chips found in Iranian drones used against U.S. forces</title>
@@ -72,12 +80,84 @@
 <description>Comments — 来源：verge_ai · hackernews · huggingface · hn_frontpage — 原文：https://coldwar2.org/report-nvidia-chips-found-in/</description>
 </item>
 <item>
+<title>CPformer: A Multi-Scale Cross-Patch Transformer for Time Series Forecasting</title>
+<link>https://HuanMoovo.github.io/gecko/#/event/evt_de59f62a6086</link>
+<guid isPermaLink="false">evt_de59f62a6086</guid>
+<pubDate>Thu, 24 Dec 2026 11:14:28 +0000</pubDate>
+<category>research</category>
+<description>Time series often exhibit short-term fluctuations, recurring patterns, and long-term trends that interact across multiple temporal scales. Although patch-based Transformers have demonstrated strong forecasting performance, relying on a single patch size or encoding multiple patch scales independently may restrict their ability to directly capture cross-scale temporal dependencies. To address this limitation, we propose CPformer, a Multi-Scale Cross-Patch Transformer for time series forecasting. CPformer jointly encodes patches of configurable lengths within a single Transformer encoder. Its Cr — 来源：arxiv — 原文：https://arxiv.org/abs/2612.40413v1</description>
+</item>
+<item>
 <title>New Record Variational Energy Certificate for FeMoCo via an AI-Discovered Orbital Basis</title>
 <link>https://HuanMoovo.github.io/gecko/#/event/evt_7e01b5f7fd6a</link>
 <guid isPermaLink="false">evt_7e01b5f7fd6a</guid>
 <pubDate>Thu, 24 Dec 2026 14:46:39 +0000</pubDate>
 <category>research</category>
 <description>We asked two teams of AI agents to tighten the ground-state energy bound for the 76-orbital model of nitrogenase's iron-molybdenum cofactor (FeMoCo). Although the exact energy is unknown, each trial wavefunction gives a verifiable upper bound. One team discovered response compression, a method for choosing orbitals in density matrix renormalization group (DMRG) calculations. Small-scale DMRG selects a reference determinant. Coupled-cluster amplitudes then guide orbital rotations and ordering to reduce entanglement. These orbitals set a new variational record: at half the bond dimension (D = 9, — 来源：arxiv · mit_tr_ai · hackernews · github — 原文：https://arxiv.org/abs/2612.39749v1</description>
+</item>
+<item>
+<title>A$^{4}$: Tree-Based Adaptive Action Anticipation and Allocation for LLM Agent Evolution</title>
+<link>https://HuanMoovo.github.io/gecko/#/event/evt_b3e92a30422c</link>
+<guid isPermaLink="false">evt_b3e92a30422c</guid>
+<pubDate>Thu, 24 Dec 2026 10:59:31 +0000</pubDate>
+<category>research</category>
+<description>The evolution of LLM-based agents is essential, as it enables sustained improvement in their problem-solving abilities. Prior work has focused on leveraging training data derived either from an agent's own behavior, such as refining decision sequences, or from stronger external agents, including expert or teacher models, to improve performance on agent tasks. However, when exploring candidate trajectories, these methods allocate their sampling budget uniformly across all decision steps, overlooking that individual actions contribute unequally to the final task outcome. To overcome this limitat — 来源：arxiv — 原文：https://arxiv.org/abs/2612.40763v1</description>
+</item>
+<item>
+<title>Calibrated Refusal Optimization for Multimodal Tool-Use Agents</title>
+<link>https://HuanMoovo.github.io/gecko/#/event/evt_2c31a9254659</link>
+<guid isPermaLink="false">evt_2c31a9254659</guid>
+<pubDate>Thu, 24 Dec 2026 10:54:28 +0000</pubDate>
+<category>research</category>
+<description>Multimodal tool-use agents have solved complex multimodal reasoning tasks beyond their initial perceptual capabilities. However, this work shows that agentic fine-tuning can sharply degrade their ability to recognize unanswerable questions, a phenomenon we term refusal collapse. We present Rotus, a post-training calibration stage that equips existing agents, including CoF, DeepEyesV2, and Metis, with more reliable refusal behavior. Our calibration and reason rewards jointly assign credit to valid refusals that identify the specific missing evidence. We further introduce a complementary tool-us — 来源：arxiv — 原文：https://arxiv.org/abs/2612.40753v1</description>
+</item>
+<item>
+<title>Why Do So Few Tokens Suffice for On-Policy Distillation? A Gradient-Based Analysis</title>
+<link>https://HuanMoovo.github.io/gecko/#/event/evt_54b6f11f5712</link>
+<guid isPermaLink="false">evt_54b6f11f5712</guid>
+<pubDate>Thu, 24 Dec 2026 10:51:30 +0000</pubDate>
+<category>research</category>
+<description>On-policy distillation (OPD) provides feedback on every student-generated token, yet recent work shows that a small fraction can suffice. Why does sparse supervision work? Using distinct teacher-student pairs for mathematical reasoning, code generation, and function calling, we find that dense supervision yields a surprisingly concentrated learning signal. On average, the top 5% of tokens by gradient norm account for over 90% of the net projection, which holds across tasks and training stages. To efficiently identify these tokens, we introduce NormProxy, a lightweight scoring method that requi — 来源：arxiv — 原文：https://arxiv.org/abs/2612.40441v1</description>
+</item>
+<item>
+<title>Group Advantage-Invariance Policy Optimization</title>
+<link>https://HuanMoovo.github.io/gecko/#/event/evt_20916b811f9d</link>
+<guid isPermaLink="false">evt_20916b811f9d</guid>
+<pubDate>Thu, 24 Dec 2026 10:23:37 +0000</pubDate>
+<category>research</category>
+<description>Reinforcement learning with verifiable rewards (RLVR) has driven strong gains on tasks with deterministic verifiers or rule-based rubrics, yet optimizing verifiable rewards alone often degrades overall user experience (UX) and conversational naturalness. Since qualities like UX cannot be measured by discrete rubrics, they are typically modeled with continuous scores from a preference reward model (PRM). Combining discrete and continuous rewards is therefore essential in post-training, but symmetric reward aggregation often allows preference signals to interfere with verifier learning. We show  — 来源：arxiv — 原文：https://arxiv.org/abs/2612.40728v1</description>
+</item>
+<item>
+<title>Mayradai/ID4.6_Upscale_lora</title>
+<link>https://HuanMoovo.github.io/gecko/#/event/evt_8dd7aa6105de</link>
+<guid isPermaLink="false">evt_8dd7aa6105de</guid>
+<pubDate>Wed, 23 Dec 2026 17:49:48 +0000</pubDate>
+<category>open_source</category>
+<description>Hugging Face 模型 · image-to-image · 下载 0 · 收藏 190 — 来源：arxiv · huggingface — 原文：https://huggingface.co/Mayradai/ID4.6_Upscale_lora</description>
+</item>
+<item>
+<title>Miss-Rate-Oriented Candidate Scoring for Human Trajectory Prediction</title>
+<link>https://HuanMoovo.github.io/gecko/#/event/evt_85682cdd0c2b</link>
+<guid isPermaLink="false">evt_85682cdd0c2b</guid>
+<pubDate>Thu, 24 Dec 2026 08:49:11 +0000</pubDate>
+<category>research</category>
+<description>In human trajectory prediction, multiple candidate trajectories are generated to represent multimodal futures, and each candidate is assigned a score. Existing scoring methods typically estimate either relative confidence among candidates or the prediction error itself, rather than the probability that a candidate will satisfy a given distance threshold. We propose threshold-adaptive candidate scoring (TACS), which defines the candidate score as its predicted Miss Rate. TACS models a distribution over the final displacement error (FDE), allowing a single model to estimate Miss Rate for arbitra — 来源：hackernews · arxiv — 原文：https://arxiv.org/abs/2612.40600v1</description>
+</item>
+<item>
+<title>Beyond Ranking: How Score Spacing Shapes Visual Token Pruning</title>
+<link>https://HuanMoovo.github.io/gecko/#/event/evt_4646560e5175</link>
+<guid isPermaLink="false">evt_4646560e5175</guid>
+<pubDate>Thu, 24 Dec 2026 10:10:16 +0000</pubDate>
+<category>research</category>
+<description>Visual token pruning increasingly balances query relevance against visual diversity. We show that changing only the spacing between relevance scores can alter which tokens are retained and even reverse which selection rule performs better, despite leaving the ranking unchanged. We analyze two representative selection rules, determinantal point processes (DPP) and maximal marginal relevance (MMR). DPP relies on score ratios while MMR relies on score differences, so a rank-preserving transformation can shift them in opposite directions and swap their choices on the same candidates. Across five m — 来源：arxiv — 原文：https://arxiv.org/abs/2612.40712v1</description>
+</item>
+<item>
+<title>IntelX: Autonomous Indoor Exploration via Local Coverage Gain Prediction and Structure-Aware Planning</title>
+<link>https://HuanMoovo.github.io/gecko/#/event/evt_defad40e5813</link>
+<guid isPermaLink="false">evt_defad40e5813</guid>
+<pubDate>Thu, 24 Dec 2026 09:44:30 +0000</pubDate>
+<category>research</category>
+<description>Autonomous exploration requires a robot to decide where to move next based on what it has observed so far. Classical frontier methods only use the geometry of the occupancy grid and commit to targets that yield little new coverage at the cost of longer traversal. Recent learned methods instead complete the unseen map with a generative model, which synthesizes geometry the planner never consumes and risks hallucinating structure. In this paper, we show that exploration needs only an estimate of how much new area a candidate goal would reveal. We propose IntelX, a framework that learns this esti — 来源：arxiv — 原文：https://arxiv.org/abs/2612.40651v1</description>
 </item>
 <item>
 <title>OpenAI resumes testing model that wrote poetry and held a wedding</title>
@@ -96,52 +176,76 @@
 <description>The principal dimensions of a quadruped robot are usually chosen by intuition or copied from an existing platform, and its structure is then sized by trial and error. This paper presents a design method that begins with data from existing robots and ends with an optimized structure. We compiled the dimensions of 22 quadrupeds: 12 from robot-description files and 10 from published sources. The robot-description data give design equations with prediction intervals. From a single known quantity (torso length, a leg segment, or mass), these equations reproduce existing robots with a mean leave-one — 来源：techcrunch_ai · hackernews · arxiv — 原文：https://arxiv.org/abs/2612.39072v1</description>
 </item>
 <item>
-<title>What Does Domain Knowledge Add to a Small Protein Language Model?</title>
-<link>https://HuanMoovo.github.io/gecko/#/event/evt_030f13d54f4d</link>
-<guid isPermaLink="false">evt_030f13d54f4d</guid>
-<pubDate>Wed, 23 Dec 2026 22:19:38 +0000</pubDate>
-<category>research</category>
-<description>Protein language models (pLMs) learn from sequences alone, while much of what is known about proteins is held in curated resources such as the Gene Ontology (GO) and UniProt. Adding such knowledge is common; what it adds is often unclear. We give a formal account that separates knowledge computed from the sequence, knowledge from independent evidence and knowledge that shares its source with the labels, and that predicts a different pattern of gains for each. We tested these patterns on ESM-2 (8M parameters) and a k-mer encoder, with three knowledge sources (a GO graph, UniProt sequence featur — 来源：arxiv · techcrunch_ai — 原文：https://arxiv.org/abs/2612.39698v1</description>
-</item>
-<item>
-<title>WSDM Cup: Writing Agents for Community Notes</title>
-<link>https://HuanMoovo.github.io/gecko/#/event/evt_c1cef2c019be</link>
-<guid isPermaLink="false">evt_c1cef2c019be</guid>
-<pubDate>Wed, 23 Dec 2026 23:55:15 +0000</pubDate>
-<category>research</category>
-<description>Community Notes is a crowd-sourced fact-checking system that allows contributors to annotate misleading information without relying on centralized editorial control. Following launch on X, platforms including Facebook, Instagram, TikTok and YouTube have adopted similar approaches, sometimes displacing professional fact-checkers. Contributors rate proposed notes, often containing one or two sentences with supporting links. An open-source algorithm identifies notes rated Helpful from different perspectives, which show broadly on X alongside the associated post. Community Notes allows proposed no — 来源：arxiv · simonwillison — 原文：https://arxiv.org/abs/2612.39668v1</description>
-</item>
-<item>
-<title>LATCH: Sim-to-Real Visual-Force Learning to Assemble a Terminal into a Connector Housing with Recovery</title>
-<link>https://HuanMoovo.github.io/gecko/#/event/evt_ea938a8a6c71</link>
-<guid isPermaLink="false">evt_ea938a8a6c71</guid>
-<pubDate>Wed, 23 Dec 2026 11:36:40 +0000</pubDate>
-<category>research</category>
-<description>Inserting a crimped terminal into a connector housing is challenging because the flexible cable deforms and the housing occludes the terminal. A blocked terminal can bend the cable under further pushing. Real-world recovery demonstrations are costly. We present LATCH, a sim-to-real visual-force imitation learning framework for insertion and recovery. We incorporate measured latching force profiles and sensor characteristics into the simulated force signals. Using privileged simulator states, a scripted teacher demonstrates nominal insertion and recovery from deliberately induced failures. We e — 来源：aws_ml · arxiv — 原文：https://arxiv.org/abs/2612.38887v1</description>
-</item>
-<item>
-<title>Characterizing and Optimizing LLM Serving on Chiplet GPUs</title>
-<link>https://HuanMoovo.github.io/gecko/#/event/evt_4e44f3c8bdcc</link>
-<guid isPermaLink="false">evt_4e44f3c8bdcc</guid>
-<pubDate>Wed, 23 Dec 2026 19:34:22 +0000</pubDate>
-<category>infrastructure</category>
-<description>The transition from monolithic to chiplet-based GPUs challenges conventional LLM serving optimizations. Modern serving systems overlook physically distributed compute, memory, and I/O resources, causing performance anomalies during concurrent computation and communication. Diagnosing these anomalies is challenging because interference spans chiplet boundaries and depends on transfer direction, concurrency, synchronization, and placement. Existing solutions lack visibility into cross-chiplet interactions, overlook physical resource boundaries, or fail to isolate shared resources. In this paper, — 来源：hackernews · arxiv — 原文：https://arxiv.org/abs/2612.39729v1</description>
-</item>
-<item>
-<title>Show HN: Jade – A local-first Markdown workspace for humans and AI agents</title>
-<link>https://HuanMoovo.github.io/gecko/#/event/evt_607baa03ae9e</link>
-<guid isPermaLink="false">evt_607baa03ae9e</guid>
-<pubDate>Wed, 23 Dec 2026 18:51:10 +0000</pubDate>
+<title>Scout: Knowledge-Grounded, Telemetry-Gated Multi-Agent Bug Finding for a Production DBMS</title>
+<link>https://HuanMoovo.github.io/gecko/#/event/evt_e2d5bfbb2f1f</link>
+<guid isPermaLink="false">evt_e2d5bfbb2f1f</guid>
+<pubDate>Thu, 24 Dec 2026 09:21:32 +0000</pubDate>
 <category>agents</category>
-<description>来源：hackernews · hn_frontpage · latent_space · github · techcrunch_ai · arxiv — 原文：https://github.com/ianchitdas/Jade</description>
+<description>Large database management systems accumulate faults across query optimization, execution, storage, recovery, and cloud-service boundaries. Synthetic testing provides executable oracles, while production telemetry shows customer exposure, but neither alone connects a suspicious implementation path to a reproducible, prioritized, independently reviewed engineering change. We present Regression Scout, a deployed workflow combining feature-specific telemetry ontologies, code knowledge graphs, incident and retrospective knowledge, parallel bug-hunting agents, independent tester agents, isolated DBM — 来源：github · arxiv — 原文：https://arxiv.org/abs/2612.40654v1</description>
 </item>
 <item>
-<title>谷歌亲自复盘Gemini上桌之路：拿到大结果我们做对了什么？</title>
-<link>https://HuanMoovo.github.io/gecko/#/event/evt_b2314f97e658</link>
-<guid isPermaLink="false">evt_b2314f97e658</guid>
-<pubDate>Thu, 24 Dec 2026 06:45:06 +0000</pubDate>
-<category>foundation_models</category>
-<description>来源：google_ai_blog · github · qbitai — 原文：https://www.qbitai.com/2026/12/519214.html</description>
+<title>Towards Image-Oriented Supervision via Gene Expression Deconvolution</title>
+<link>https://HuanMoovo.github.io/gecko/#/event/evt_5f56c1573542</link>
+<guid isPermaLink="false">evt_5f56c1573542</guid>
+<pubDate>Thu, 24 Dec 2026 09:07:21 +0000</pubDate>
+<category>research</category>
+<description>Analyzing cellular composition in H&amp;E-stained whole-slide images typically requires laborious cell-level annotations. To achieve annotation-free estimation, we use spatial transcriptomics with single cell RNA sequencing deconvolution as weak supervision to predict cell-type proportions directly from H\&amp;E patches. However, the discrepancy between molecular identity and visual appearance introduces substantial label noise. We address this with two key components: 1) a gene-to-image category mapping that aggregates morphologically indistinguishable types into visually coherent categories, and 2)  — 来源：arxiv — 原文：https://arxiv.org/abs/2612.40632v1</description>
+</item>
+<item>
+<title>Memory Is Not Permission: Guarding Tool Calls Driven by Agent Long-term Memory</title>
+<link>https://HuanMoovo.github.io/gecko/#/event/evt_694ecbdadcf9</link>
+<guid isPermaLink="false">evt_694ecbdadcf9</guid>
+<pubDate>Thu, 24 Dec 2026 09:04:35 +0000</pubDate>
+<category>research</category>
+<description>Long-term memory enables large language model (LLM) agents to reuse information across sessions, but also lets poisoned, tampered, or stale memories influence actions with external effects. Malicious memories can steer an agent to populate sensitive tool arguments with unauthorized values. The fundamental problem is that systems conflate the informational use of memory with authority over tool arguments. Memory derivations such as summarization, merging, updating, and replay can further detach information from its original purpose, validity, and provenance constraints, allowing derived memorie — 来源：arxiv — 原文：https://arxiv.org/abs/2612.40629v1</description>
+</item>
+<item>
+<title>Taming Topological Hallucinations in Text-to-SQL via Structural Risk Preference Optimization</title>
+<link>https://HuanMoovo.github.io/gecko/#/event/evt_09681e465e87</link>
+<guid isPermaLink="false">evt_09681e465e87</guid>
+<pubDate>Thu, 24 Dec 2026 08:59:48 +0000</pubDate>
+<category>research</category>
+<description>Even though large language models have significantly improved the accuracy of Text-to-SQL, complex real-world schemas still pose daunting challenges. Generated SQLs may contain topological hallucinations, e.g. fabricated schema entities and attributes, and disconnected join paths. The existing approaches that target these errors usually require the gold SQL of every training question, and may even need to execute candidate SQL queries for hallucination detection. Unfortunately, in real applications, frequently executing SQLs would undesirably consume a lot of computational resources, and it is — 来源：arxiv — 原文：https://arxiv.org/abs/2612.40621v1</description>
+</item>
+<item>
+<title>Geometry Conditioning in Neural Operators through Representation Alignment</title>
+<link>https://HuanMoovo.github.io/gecko/#/event/evt_2be24f6082b8</link>
+<guid isPermaLink="false">evt_2be24f6082b8</guid>
+<pubDate>Thu, 24 Dec 2026 09:00:00 +0000</pubDate>
+<category>research</category>
+<description>Neural operators provide efficient surrogates for physical simulation by learning mappings from problem specifications to solution fields. However, effectively incorporating geometric information into these models often relies on specialized architectural mechanisms, tightly coupling geometry handling with the underlying operator design. In this work, we explore a different perspective: geometry can guide operator learning independently of the operator architecture. We introduce GEometry-aware Alignment of Representations (GEAR), a lightweight regularization framework that treats geometry as a — 来源：arxiv — 原文：https://arxiv.org/abs/2612.40622v1</description>
+</item>
+<item>
+<title>Certifying Multiple Instance Learning under Sparse Attention Score Perturbations</title>
+<link>https://HuanMoovo.github.io/gecko/#/event/evt_4c0051db3804</link>
+<guid isPermaLink="false">evt_4c0051db3804</guid>
+<pubDate>Thu, 24 Dec 2026 08:54:29 +0000</pubDate>
+<category>research</category>
+<description>In attention-based multiple instance learning (MIL), a small subset of instances can collectively dominate a prediction even when individual attention weights are capped. We propose Coalition-Constrained MIL (CoCoMIL), which constrains the total attention mass assigned to every subset through a size-dependent envelope. For fixed patch evidence, we characterize the exact global worst-case attention redistribution under sparse score perturbations and derive tight input-dependent bounds on reachable subset mass. These bounds yield Sparse Prefix, an efficient method for certifying prediction invar — 来源：arxiv — 原文：https://arxiv.org/abs/2612.40613v1</description>
+</item>
+<item>
+<title>Do Soft Prompts Reduce Capability Interference in Multi-Teacher On-Policy Distillation?</title>
+<link>https://HuanMoovo.github.io/gecko/#/event/evt_02dcb91ec8f0</link>
+<guid isPermaLink="false">evt_02dcb91ec8f0</guid>
+<pubDate>Thu, 24 Dec 2026 08:37:19 +0000</pubDate>
+<category>research</category>
+<description>A student that learns less can also forget less. How can we tell whether a shared soft prompt protects existing skills when several teachers supervise the same student? We study multi-teacher on-policy distillation into one prompt on a frozen language model. At a common policy and on identical prefixes, we restrict the prompt and weight update kernels to logit gradients that sum to zero at each prefix. If both restricted quadratic forms are nonzero, the two updates agree on the sign of first-order transfer for every full-support teacher pair if and only if the forms are positive scalar multipl — 来源：arxiv — 原文：https://arxiv.org/abs/2612.40580v1</description>
+</item>
+<item>
+<title>LeanRetarget: Are We Overcomplicating Physics-Based Dexterous Retargeting?</title>
+<link>https://HuanMoovo.github.io/gecko/#/event/evt_2d4fb32a6d05</link>
+<guid isPermaLink="false">evt_2d4fb32a6d05</guid>
+<pubDate>Thu, 24 Dec 2026 08:39:12 +0000</pubDate>
+<category>research</category>
+<description>Physics-based retargeting turns human demonstrations into physically feasible robot interactions, enabling scalable data generation for dexterous manipulation. To address the high-dimensional, nonconvex optimization problem of contact-rich hand-object interactions, existing methods have introduced increasingly complex training mechanisms, such as dynamics curricula and various forms of contact supervision, that reshape or augment the problem. But are these mechanisms truly necessary, or even beneficial? To examine this question, this abstract revisits what makes retargeting difficult to solve. — 来源：arxiv — 原文：https://arxiv.org/abs/2612.40583v1</description>
+</item>
+<item>
+<title>Do Video-LLMs Write Good Lecture Summaries? Measuring What They Keep of Speech and Screen</title>
+<link>https://HuanMoovo.github.io/gecko/#/event/evt_f24dd51e09de</link>
+<guid isPermaLink="false">evt_f24dd51e09de</guid>
+<pubDate>Thu, 24 Dec 2026 08:32:41 +0000</pubDate>
+<category>research</category>
+<description>Video large language models (Video-LLMs) are often used to summarize long lectures, so that people can get the content without watching them and systems can index it for search and retrieval. Such a summary can pass on only what it keeps, yet current benchmarks do not show what a summary leaves out. We present AVLecSumm, in which 1,038 questions on 395 English and Korean lectures must be answered from a model's summary alone and are labeled by whether the answer was said, shown, or both. The summaries are notes with screenshots, text with a few video frames, written by two omni models that als — 来源：arxiv — 原文：https://arxiv.org/abs/2612.40574v1</description>
 </item>
 </channel>
 </rss>

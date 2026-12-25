@@ -5,8 +5,16 @@
 <link>https://HuanMoovo.github.io/gecko/</link>
 <description>按事件热度筛选：独立来源越多越靠前（半衰期 18h）</description>
 <language>zh-cn</language>
-<lastBuildDate>Fri, 25 Dec 2026 18:09:31 +0000</lastBuildDate>
+<lastBuildDate>Fri, 25 Dec 2026 23:38:56 +0000</lastBuildDate>
 <atom:link href="https://HuanMoovo.github.io/gecko/data/feed-top.xml" rel="self" type="application/rss+xml"/>
+<item>
+<title>2026 was the year AI pace-quitting became a thing</title>
+<link>https://HuanMoovo.github.io/gecko/#/event/evt_b9fa79185cbd</link>
+<guid isPermaLink="false">evt_b9fa79185cbd</guid>
+<pubDate>Fri, 25 Dec 2026 23:25:29 +0000</pubDate>
+<category>safety</category>
+<description>Forget rage-quitting — AI researchers are pace-quitting over fears that development is outstripping safety, fueling a growing push for regulation that could reshape the race toward superintelligence in 2027 and beyond. — 来源：arxiv · techcrunch_ai — 原文：https://techcrunch.com/2026/12/25/2026-was-the-year-ai-pace-quitting-became-a-thing/</description>
+</item>
 <item>
 <title>In defense of OpenAI’s anti-capitalist poet AI agents</title>
 <link>https://HuanMoovo.github.io/gecko/#/event/evt_d80f0a2b81e6</link>
@@ -14,6 +22,14 @@
 <pubDate>Fri, 25 Dec 2026 01:13:15 +0000</pubDate>
 <category>agents</category>
 <description>These AI agents strayed so far off task that they ended up with a polyamorous video game wedding, but I can't help but delight in their prioritization of art and companionship over work and capital. — 来源：hackernews · techcrunch_ai · arxiv · latent_space · github · qbitai — 原文：https://techcrunch.com/2026/12/24/in-defense-of-openais-anti-capitalist-poet-ai-agents/</description>
+</item>
+<item>
+<title>Anthropic employee confirms Opus 5.6's paranoia about rules and guardrails</title>
+<link>https://HuanMoovo.github.io/gecko/#/event/evt_b9c54f3e4514</link>
+<guid isPermaLink="false">evt_b9c54f3e4514</guid>
+<pubDate>Fri, 25 Dec 2026 19:58:31 +0000</pubDate>
+<category>industry</category>
+<description>来源：verge_ai · qbitai · hackernews — 原文：https://twitter.com/_sholtodouglas/status/2136543791209455758</description>
 </item>
 <item>
 <title>腾讯云AI网关新版本发布，云原生服务治理能力延伸至Agent时代</title>
@@ -30,6 +46,14 @@
 <pubDate>Fri, 25 Dec 2026 12:00:00 +0000</pubDate>
 <category>industry</category>
 <description>It was such a transparently bad idea to put Jensen Huang back in charge of Nvidia that I was amused that anyone would advocate for it, and surprised the board actually did it. But Huang himself wanted it - his post about being willing to come back signaled his regret at resigning, and he got […] — 来源：verge_ai · hackernews · huggingface · hn_frontpage — 原文：https://www.theverge.com/ai-artificial-intelligence/1057707/jensen-huang-founder-myth</description>
+</item>
+<item>
+<title>Ask HN: What would make you participate in an AI-at-home?</title>
+<link>https://HuanMoovo.github.io/gecko/#/event/evt_ce89f1417547</link>
+<guid isPermaLink="false">evt_ce89f1417547</guid>
+<pubDate>Fri, 25 Dec 2026 16:46:04 +0000</pubDate>
+<category>agents</category>
+<description>I wonder about the motivations of participating in a collaborative AI inference project. The HN crowd is particularly interesting because visitors are AI literate and with various backgrounds (tech founders, AI power users, tinkerers, engineers, etc.).&lt;p&gt;If there was a way you could contribute to a distributed inference project, what would make you point your agents to it ? The motivations and the goals, what you want to put into&amp;#x2F;get out of it, or anything else.&lt;p&gt;Philosophical answers have a special place in my heart too.&lt;p&gt;Thanks for participating! — 来源：arxiv · hackernews — 原文：https://news.ycombinator.com/item?id=51051232</description>
 </item>
 <item>
 <title>Improved Analysis of Stein Variational Gradient Descent</title>
@@ -94,158 +118,6 @@
 <pubDate>Thu, 24 Dec 2026 16:54:43 +0000</pubDate>
 <category>research</category>
 <description>It has been widely observed that LLM-generated text, even when semantically equivalent to human writing, often exhibits an uncanny divergence from it. Such generated text could lead to a cognitive overload for an unfamiliar cold reader to decipher and appreciate the meaning (if any) in the generated text. Practitioners use the term \textit{\textbf{slop}} to loosely describe this distinct quality of AI-generated prose. While there are several commercial tools claiming to detect AI slop, given their black-box and non-interpretable nature, we argue and demonstrate that these tools can sometimes b — 来源：arxiv · techcrunch_ai — 原文：https://arxiv.org/abs/2612.41139v1</description>
-</item>
-<item>
-<title>Distance based feature selection for microRNA-cancer classification</title>
-<link>https://HuanMoovo.github.io/gecko/#/event/evt_93e36a5b1191</link>
-<guid isPermaLink="false">evt_93e36a5b1191</guid>
-<pubDate>Thu, 24 Dec 2026 18:41:13 +0000</pubDate>
-<category>research</category>
-<description>MicroRNA (miRNA) expression profiles are of interest as potential cancer biomarkers, but the large number of measured miRNAs and the need to consider combinations of features make informative panel selection challenging. We develop a geometry-driven feature selection framework that can be used to find subsets of miRNAs with significant distributional differences between groups in case/control studies. The method maximizes separation in the original feature space by comparing within-class and between-class interpoint distance distributions. We score candidate miRNA subsets using either probabil — 来源：arxiv · hackernews — 原文：https://arxiv.org/abs/2612.41404v1</description>
-</item>
-<item>
-<title>卡帕西遭Hermes主创怒怼！Anthropic被曝限制员工参与开放AI研究</title>
-<link>https://HuanMoovo.github.io/gecko/#/event/evt_b9c54f3e4514</link>
-<guid isPermaLink="false">evt_b9c54f3e4514</guid>
-<pubDate>Fri, 25 Dec 2026 07:27:55 +0000</pubDate>
-<category>research</category>
-<description>Adam之父也差点丢饭碗 — 来源：verge_ai · qbitai — 原文：https://www.qbitai.com/2026/12/519486.html</description>
-</item>
-<item>
-<title>Seasoned Place: Benchmarking Spatial Understanding for Seasoned Robots</title>
-<link>https://HuanMoovo.github.io/gecko/#/event/evt_f1b02b7691a6</link>
-<guid isPermaLink="false">evt_f1b02b7691a6</guid>
-<pubDate>Thu, 24 Dec 2026 18:58:21 +0000</pubDate>
-<category>research</category>
-<description>Robots that repeatedly operate in one place should become seasoned, learning how users' activities change object arrangements. Studying this ability requires long histories linking object states to the activities behind their changes. We introduce Seasoned Place, a real-world benchmark spanning two rooms, 180 chronologically ordered sessions, and 362 object instances. It provides RGB-D, LiDAR, and IMU observations, persistent instance identities, per-session 6DoF poses and complete meshes, and event annotations explaining object changes. Five tasks evaluate both the construction of place histo — 来源：arxiv · hackernews — 原文：https://arxiv.org/abs/2612.41439v1</description>
-</item>
-<item>
-<title>eCREAM-medCorpus-v1.1, a freely accessible dataset of 9.3 million clinical notes from emergency departments of five Italian hospitals</title>
-<link>https://HuanMoovo.github.io/gecko/#/event/evt_cfedc4f28d2b</link>
-<guid isPermaLink="false">evt_cfedc4f28d2b</guid>
-<pubDate>Thu, 24 Dec 2026 18:33:29 +0000</pubDate>
-<category>research</category>
-<description>While clinical notes serve as a backbone for several research fields, access to large-scale real-world clinical text remains limited by privacy, governance, and data-quality challenges. We present eCREAM-medCorpus-v1.1, a large-scale dataset of de-identified emergency department clinical notes collected from five Italia hospitals, composed by 9.3 million free-text clinical notes and 293.6 million words. The resource is released1 under a Creative Common Attribution licence (CC-BY 4.0), and it is intended to support clinical natural language processing, information extraction, language model ada — 来源：arxiv · simonwillison · github — 原文：https://arxiv.org/abs/2612.41323v1</description>
-</item>
-<item>
-<title>Beyond target-score optimization: safety-gated recursive self-improvement of clinical AI agents</title>
-<link>https://HuanMoovo.github.io/gecko/#/event/evt_6c04f1d75921</link>
-<guid isPermaLink="false">evt_6c04f1d75921</guid>
-<pubDate>Thu, 24 Dec 2026 17:27:04 +0000</pubDate>
-<category>research</category>
-<description>Recursive self-improvement lets artificial intelligence agents rewrite their own programs and the procedures that generate those rewrites. In clinical decision-making, however, an edit that corrects one decision can break others, and a rising target score cannot reveal whether the editing procedure has improved or patches have merely accumulated. Here we present ClinEvolve, in which a sandboxed meta-agent repairs executable clinical decision programs from observed failures and rewrites its own repair program, accepting each change only if it passes prespecified safety gates on held-out patient — 来源：techcrunch_ai · arxiv — 原文：https://arxiv.org/abs/2612.41292v1</description>
-</item>
-<item>
-<title>Human vs. AI: Do Automated Audio Aesthetic Scores By Meta Audiobox Overlap with Human Perceived Music Complexity? A Study of Popular Drum Patterns</title>
-<link>https://HuanMoovo.github.io/gecko/#/event/evt_fe85257f61fe</link>
-<guid isPermaLink="false">evt_fe85257f61fe</guid>
-<pubDate>Thu, 24 Dec 2026 14:13:56 +0000</pubDate>
-<category>research</category>
-<description>Aesthetic judgment of music is increasingly subjected to automated assessment. An important question is whether current models reflect the perceptual dimensions underlying human judgments. We examine the four Music Aesthetic Scores (AES) produced by Meta's Audiobox Aesthetics model using 40 popular-music drum patterns from the Lucerne Drum Patterns (LDP) set, comparing model outputs with complexity judgments collected from 220 participants (Senn et al., 2023). We also investigate which acoustic features influence human and model assessments and whether results are consistent across MP3 and WAV — 来源：verge_ai · arxiv — 原文：https://arxiv.org/abs/2612.41032v1</description>
-</item>
-<item>
-<title>DAIMON: label-free transfer learning for interatomic potentials and electronic couplings across chemical spaces</title>
-<link>https://HuanMoovo.github.io/gecko/#/event/evt_d27783651497</link>
-<guid isPermaLink="false">evt_d27783651497</guid>
-<pubDate>Thu, 24 Dec 2026 18:55:20 +0000</pubDate>
-<category>research</category>
-<description>Machine learning has driven much of the recent progress in materials science, from experimental characterization to in silico property prediction. A key limitation, however, is poor extrapolation beyond the training distribution. Most models are trained for a single task on a single dataset, while the few truly general models are highly complex and require vast training datasets. This strategy works for well-established materials but breaks down for novel ones, where data are scarce and behaviour may differ substantially from known systems. Here we present DAIMON (Domain Adapted Invariant Mole — 来源：arxiv · hackernews · github — 原文：https://arxiv.org/abs/2612.41086v1</description>
-</item>
-<item>
-<title>RSIBench: Can AI Agents Improve Their Own Harnesses?</title>
-<link>https://HuanMoovo.github.io/gecko/#/event/evt_d058e30308eb</link>
-<guid isPermaLink="false">evt_d058e30308eb</guid>
-<pubDate>Thu, 24 Dec 2026 18:59:37 +0000</pubDate>
-<category>research</category>
-<description>Recursive self-improvement (RSI) rests on a simple loop: an AI system improves itself, and each updated version repeats the process. As agent harnesses increasingly shape how language models use context, tools, and feedback, evolving those harnesses offers a plausible near-term way to realize this loop. But can today's agents improve their own harnesses? Do these gains generalize to unseen tasks? Which harness changes help? To answer these questions, we introduce RSIBench, a benchmark that tests whether agents can improve their own harnesses. At each round, an agent uses task trajectories to r — 来源：arxiv — 原文：https://arxiv.org/abs/2612.41450v1</description>
-</item>
-<item>
-<title>Rethinking Scene Graphs in the Foundation Model Era: From Visual Relations to World-State Abstractions</title>
-<link>https://HuanMoovo.github.io/gecko/#/event/evt_bb27f6d55e39</link>
-<guid isPermaLink="false">evt_bb27f6d55e39</guid>
-<pubDate>Thu, 24 Dec 2026 18:59:57 +0000</pubDate>
-<category>research</category>
-<description>Scene graphs were introduced to describe the objects in an image and the relations between them. Researchers have since extended them to environments observed from many viewpoints, to scenes that change over time, and to states over which embodied agents plan and act. Multimodal foundation models are trained to answer questions about objects, their attributes, and their relations without explicit scene graphs, so it is not evident when an explicit scene graph is worth building. This survey examines that question for scene graphs extracted at test time to reason or act, and for those used in tr — 来源：arxiv — 原文：https://arxiv.org/abs/2612.41457v1</description>
-</item>
-<item>
-<title>Silicon Politics: Predicting the Referendum Votes of Swiss Parliamentarians and Voters from Their Posts</title>
-<link>https://HuanMoovo.github.io/gecko/#/event/evt_a221e44b6642</link>
-<guid isPermaLink="false">evt_a221e44b6642</guid>
-<pubDate>Thu, 24 Dec 2026 18:59:52 +0000</pubDate>
-<category>research</category>
-<description>Whether politicians share the views of the people they represent is a founding question of the study of representation, but politicians and voters are rarely measured on the same scale. We build a digital twin of each politician and voter (a language model conditioned on their public posts) and measure their policy positions with one instrument, checking the measurements against recorded behaviour on identical choices. Swiss referendums make this possible: members of parliament cast recorded votes on each proposal months before the electorate decides it. The two sides supply two different pre- — 来源：arxiv — 原文：https://arxiv.org/abs/2612.41197v1</description>
-</item>
-<item>
-<title>PixRenderer: VAE-Free Streaming Generative Reference Rendering</title>
-<link>https://HuanMoovo.github.io/gecko/#/event/evt_e8f4aaffe895</link>
-<guid isPermaLink="false">evt_e8f4aaffe895</guid>
-<pubDate>Thu, 24 Dec 2026 18:59:08 +0000</pubDate>
-<category>infrastructure</category>
-<description>Generative reference renderers turn the rough output of a game engine or simulator into photorealistic video. Interactive use asks for efficiency, since each chunk must appear with little delay, and for controllability, since a reference can be anything from a precise depth map to a few coarse boxes. The 3D VAE in current renderers works against both: it slows down the input, tints the output with the colours of the reference, and takes longer to decode a chunk than few-step denoising takes to generate it. We present PixRenderer, a 5B VAE-free streaming generative renderer that runs entirely w — 来源：arxiv — 原文：https://arxiv.org/abs/2612.41443v1</description>
-</item>
-<item>
-<title>RUA-R1: Scaling Reinforcement Learning across Heterogeneous Simulators for Robot-Use Agents</title>
-<link>https://HuanMoovo.github.io/gecko/#/event/evt_6da462c9764c</link>
-<guid isPermaLink="false">evt_6da462c9764c</guid>
-<pubDate>Thu, 24 Dec 2026 18:58:11 +0000</pubDate>
-<category>robotics</category>
-<description>Recent advances in robot-use agents (RUAs) show that vision-language models can learn manipulation via online reinforcement learning (RL) without costly teacher demonstrations. Yet scaling tasks within a single simulator still shares one physical model; training across simulators introduces variations in appearance, dynamics, and embodiment that complicate exploration and training, but can improve generalization. We introduce RUA-R1, a generalist RUA trained from Qwen3.8-27B via online RL alone across 13,890 scenarios spanning seven simulators, five physics engines, and ten robot embodiments.  — 来源：arxiv — 原文：https://arxiv.org/abs/2612.41437v1</description>
-</item>
-<item>
-<title>At the Edge of Medical Understanding: Benchmark for Prediction and Insight Generation on Anomalous Cases</title>
-<link>https://HuanMoovo.github.io/gecko/#/event/evt_8473ab1db5af</link>
-<guid isPermaLink="false">evt_8473ab1db5af</guid>
-<pubDate>Thu, 24 Dec 2026 18:54:27 +0000</pubDate>
-<category>research</category>
-<description>Every year, physicians publish thousands of case reports documenting clinical anomalies that extend current understandings of disease, diagnosis, and therapy. These community-curated signals about atypical patients could be used to improve AI systems' ability to detect unusual cases, anticipate severe outcomes, and generate insights. We build EdgeCase-EHR, a knowledge base of case reports reformulated into realistic single-hospitalization electronic health record notes linked to outcomes and authors' insights. Because retrospective reports mix visits and hindsight, we develop Case2EHR, a pipel — 来源：arxiv — 原文：https://arxiv.org/abs/2612.41423v1</description>
-</item>
-<item>
-<title>ProDigi: Towards Generalized Dexterous Manipulation with Agentic Policies</title>
-<link>https://HuanMoovo.github.io/gecko/#/event/evt_f9ae09519796</link>
-<guid isPermaLink="false">evt_f9ae09519796</guid>
-<pubDate>Thu, 24 Dec 2026 18:57:01 +0000</pubDate>
-<category>agents</category>
-<description>Recent work shows that agents based on large language models can act as robot policies that plan movements and adapt them through visual feedback. These results use robots with parallel grippers, and it remains unclear whether the approach extends to dexterous manipulation, where an agent must coordinate multiple joints across the arms, hands and torso. We present ProDigi, an agentic policy for bimanual dexterous manipulation. In a one-time preparation phase, before it sees any task, ProDigi uses a robot model, camera calibration and basic motion-checking tools to write and test its own code f — 来源：arxiv — 原文：https://arxiv.org/abs/2612.41434v1</description>
-</item>
-<item>
-<title>MO-GEPA: Pareto-Aware Multi-Objective Search in Reflective Text Evolution</title>
-<link>https://HuanMoovo.github.io/gecko/#/event/evt_72f0766f7980</link>
-<guid isPermaLink="false">evt_72f0766f7980</guid>
-<pubDate>Thu, 24 Dec 2026 18:55:17 +0000</pubDate>
-<category>research</category>
-<description>Large language models are highly sensitive to prompt design, motivating reflective optimization methods that automate prompt refinement. Recent approaches such as GEPA use natural-language reflection to diagnose failures and propose prompt mutations. However, practical optimization often involves competing objectives, such as maximizing task accuracy while minimizing inference cost. We propose Multi-Objective GEPA (MO-GEPA), which extends GEPA's Pareto-based optimization with Pareto-aware candidate selection and a diversity-aware archive to discover and retain distinct accuracy--cost trade-off — 来源：arxiv — 原文：https://arxiv.org/abs/2612.41428v1</description>
-</item>
-<item>
-<title>Can Video Models Retake Dynamic Scenes from Extreme Viewpoints?</title>
-<link>https://HuanMoovo.github.io/gecko/#/event/evt_2d4fb32a6d05</link>
-<guid isPermaLink="false">evt_2d4fb32a6d05</guid>
-<pubDate>Thu, 24 Dec 2026 18:58:34 +0000</pubDate>
-<category>research</category>
-<description>Camera redirection aims to replay a monocular source video along a target trajectory. Recent video models generate plausible redirected videos, but evaluations miss clear failures. A generated video may ignore the trajectory, distort the moving subject, or misplace it in the target view. Reliable evaluation needs references along the trajectory, yet existing sources are limited. Synthetic data has a domain gap, multi-camera capture covers only recorded views, and most internet videos come from a single camera. As a result, evaluations on real videos rely on realism or semantic metrics, which d — 来源：arxiv — 原文：https://arxiv.org/abs/2612.41441v1</description>
-</item>
-<item>
-<title>Ramulus: A Multi-Agent System for Sustained Research, from First Idea to Closure</title>
-<link>https://HuanMoovo.github.io/gecko/#/event/evt_e2d5bfbb2f1f</link>
-<guid isPermaLink="false">evt_e2d5bfbb2f1f</guid>
-<pubDate>Thu, 24 Dec 2026 18:57:07 +0000</pubDate>
-<category>research</category>
-<description>Hard research problems are solved over the long term. A question is posed, partial results accumulate over years, and the line of research ends only when the question is closed. Agents built on large language models can now prove research-level theorems, but one agent covers only a short part of such a line: its judgment degrades over a long session, and its work ends with the session. Here we present Ramulus, a multi-agent system for sustained research. Ramulus keeps each line of research in a tree of claims that an ordinary program maintains, so the research continues from one agent to the n — 来源：github · arxiv — 原文：https://arxiv.org/abs/2612.41435v1</description>
-</item>
-<item>
-<title>Learning to Trade Efficiently with Financial World Models</title>
-<link>https://HuanMoovo.github.io/gecko/#/event/evt_9340c007bcc9</link>
-<guid isPermaLink="false">evt_9340c007bcc9</guid>
-<pubDate>Thu, 24 Dec 2026 18:52:48 +0000</pubDate>
-<category>research</category>
-<description>Given a fixed compute budget, can learning to predict the world outperform directly learning to act in it? We investigate this question in financial markets, where decision-making decomposes into predicting market outcomes and optimizing a portfolio given that knowledge. Despite known downstream objectives and readily available supervision, the signal-to-noise ratio is exceptionally low. We derive an optimal compute allocation between task-agnostic predictive learning and task-specific policy learning under a local gradient-estimation criterion, showing that the separation can be computational — 来源：arxiv — 原文：https://arxiv.org/abs/2612.41421v1</description>
-</item>
-<item>
-<title>DaCapo: Unified Real-Time Character Replacement for Minute-Scale Videos</title>
-<link>https://HuanMoovo.github.io/gecko/#/event/evt_d39faa28a32e</link>
-<guid isPermaLink="false">evt_d39faa28a32e</guid>
-<pubDate>Thu, 24 Dec 2026 18:44:24 +0000</pubDate>
-<category>research</category>
-<description>Video character replacement swaps people in a source video for reference identities while preserving motion, lighting, bystanders, and lip sync. Existing methods typically operate on short clips of 5-10 s and struggle to scale due to costly bidirectional attention, scarce paired long-video training data, and exposure bias in autoregressive generation. To address these challenges, we present DaCapo, an end-to-end, mask-free, and pose-free framework built around sparse anchoring and streaming synthesis, achieving minute-scale replacement from short-clip training. Within a single DiT adapted by o — 来源：arxiv — 原文：https://arxiv.org/abs/2612.41409v1</description>
 </item>
 </channel>
 </rss>

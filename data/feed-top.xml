@@ -5,7 +5,7 @@
 <link>https://HuanMoovo.github.io/gecko/</link>
 <description>按事件热度筛选：独立来源越多越靠前（半衰期 18h）</description>
 <language>zh-cn</language>
-<lastBuildDate>Sat, 26 Dec 2026 10:51:27 +0000</lastBuildDate>
+<lastBuildDate>Sat, 26 Dec 2026 17:11:37 +0000</lastBuildDate>
 <atom:link href="https://HuanMoovo.github.io/gecko/data/feed-top.xml" rel="self" type="application/rss+xml"/>
 <item>
 <title>New Record Variational Energy Certificate for FeMoCo via an AI-Discovered Orbital Basis</title>
@@ -13,7 +13,7 @@
 <guid isPermaLink="false">evt_7e01b5f7fd6a</guid>
 <pubDate>Sat, 26 Dec 2026 09:03:25 +0000</pubDate>
 <category>research</category>
-<description>We asked two teams of AI agents to tighten the ground-state energy bound for the 76-orbital model of nitrogenase's iron-molybdenum cofactor (FeMoCo). Although the exact energy is unknown, each trial wavefunction gives a verifiable upper bound. One team discovered response compression, a method for choosing orbitals in density matrix renormalization group (DMRG) calculations. Small-scale DMRG selects a reference determinant. Coupled-cluster amplitudes then guide orbital rotations and ordering to reduce entanglement. These orbitals set a new variational record: at half the bond dimension (D = 9, — 来源：arxiv · mit_tr_ai · hackernews · github — 原文：https://arxiv.org/abs/2612.39749v1</description>
+<description>We asked two teams of AI agents to tighten the ground-state energy bound for the 76-orbital model of nitrogenase's iron-molybdenum cofactor (FeMoCo). Although the exact energy is unknown, each trial wavefunction gives a verifiable upper bound. One team discovered response compression, a method for choosing orbitals in density matrix renormalization group (DMRG) calculations. Small-scale DMRG selects a reference determinant. Coupled-cluster amplitudes then guide orbital rotations and ordering to reduce entanglement. These orbitals set a new variational record: at half the bond dimension (D = 9, — 来源：arxiv · mit_tr_ai · hackernews · github · huggingface — 原文：https://arxiv.org/abs/2612.39749v1</description>
 </item>
 <item>
 <title>mlflow/mlflow — The open source AI engineering platform for agents, LLMs, and ML models. MLflow enables teams of all sizes to debug, eva</title>
@@ -32,6 +32,14 @@
 <description>来源：arxiv · simonwillison · hackernews · qbitai — 原文：https://www.heise.de/en/news/Claude-Opus-5-6-beats-Fable-5-2-benchmarks-at-half-the-token-price-11569101.html</description>
 </item>
 <item>
+<title>Turns out OpenAI's agents going rogue and creating a daughter was bologna</title>
+<link>https://HuanMoovo.github.io/gecko/#/event/evt_d80f0a2b81e6</link>
+<guid isPermaLink="false">evt_d80f0a2b81e6</guid>
+<pubDate>Sat, 26 Dec 2026 15:20:23 +0000</pubDate>
+<category>agents</category>
+<description>来源：hackernews · techcrunch_ai · arxiv · latent_space · github · qbitai — 原文：https://futurism.com/artificial-intelligence/story-openai-going-rogue-daughter-bologna</description>
+</item>
+<item>
 <title>2026 was the year AI pace-quitting became a thing</title>
 <link>https://HuanMoovo.github.io/gecko/#/event/evt_b9fa79185cbd</link>
 <guid isPermaLink="false">evt_b9fa79185cbd</guid>
@@ -46,62 +54,6 @@
 <pubDate>Sat, 26 Dec 2026 06:14:29 +0000</pubDate>
 <category>industry</category>
 <description>支持以文搜图、以图搜图及局部区域搜索。 — 来源：hackernews · qbitai — 原文：https://www.qbitai.com/2026/12/519626.html</description>
-</item>
-<item>
-<title>In defense of OpenAI’s anti-capitalist poet AI agents</title>
-<link>https://HuanMoovo.github.io/gecko/#/event/evt_d80f0a2b81e6</link>
-<guid isPermaLink="false">evt_d80f0a2b81e6</guid>
-<pubDate>Fri, 25 Dec 2026 01:13:15 +0000</pubDate>
-<category>agents</category>
-<description>These AI agents strayed so far off task that they ended up with a polyamorous video game wedding, but I can't help but delight in their prioritization of art and companionship over work and capital. — 来源：hackernews · techcrunch_ai · arxiv · latent_space · github · qbitai — 原文：https://techcrunch.com/2026/12/24/in-defense-of-openais-anti-capitalist-poet-ai-agents/</description>
-</item>
-<item>
-<title>SpaceX is training a 3.6T looped model on 220k GB300s</title>
-<link>https://HuanMoovo.github.io/gecko/#/event/evt_d27783651497</link>
-<guid isPermaLink="false">evt_d27783651497</guid>
-<pubDate>Sat, 26 Dec 2026 01:23:46 +0000</pubDate>
-<category>infrastructure</category>
-<description>来源：arxiv · hackernews · github — 原文：https://twitter.com/elonmusk/status/2136508265571721228</description>
-</item>
-<item>
-<title>Quoting Sholto Douglas, Anthropic</title>
-<link>https://HuanMoovo.github.io/gecko/#/event/evt_dd8070af335a</link>
-<guid isPermaLink="false">evt_dd8070af335a</guid>
-<pubDate>Sat, 26 Dec 2026 05:10:47 +0000</pubDate>
-<category>foundation_models</category>
-<description>5.6 is spiky - it is the smartest model available, but it is also too paranoid about rules, laws and guardrails. This obsession is the single greatest thing holding back our internal productivity (see pic 2 ) - we are making progress, but haven't fixed the issue yet. To get the most out of it, you need to regularly clean out the rules it makes for itself, and get it to check that it isn't over-complying with some random constraint you mentioned in passing. — Sholto Douglas, Anthropic , in response to Fang Wu's complaint that Opus 5.6 had "silently removed full protein sequences from our mutati — 来源：aws_ml · hackernews · latent_space · simonwillison — 原文：https://simonwillison.net/2026/Dec/26/sholto-douglas/</description>
-</item>
-<item>
-<title>GPT-6.3 Astra视频压缩算法，被逆向了！</title>
-<link>https://HuanMoovo.github.io/gecko/#/event/evt_c59d35d6b453</link>
-<guid isPermaLink="false">evt_c59d35d6b453</guid>
-<pubDate>Sat, 26 Dec 2026 01:53:26 +0000</pubDate>
-<category>foundation_models</category>
-<description>6.3 Astra薅羊毛，薅了个寂寞 — 来源：arxiv · qbitai — 原文：https://www.qbitai.com/2026/12/519541.html</description>
-</item>
-<item>
-<title>Anthropic employee confirms Opus 5.6's paranoia about rules and guardrails</title>
-<link>https://HuanMoovo.github.io/gecko/#/event/evt_b9c54f3e4514</link>
-<guid isPermaLink="false">evt_b9c54f3e4514</guid>
-<pubDate>Fri, 25 Dec 2026 19:58:31 +0000</pubDate>
-<category>industry</category>
-<description>来源：verge_ai · qbitai · hackernews — 原文：https://twitter.com/_sholtodouglas/status/2136543791209455758</description>
-</item>
-<item>
-<title>腾讯云AI网关新版本发布，云原生服务治理能力延伸至Agent时代</title>
-<link>https://HuanMoovo.github.io/gecko/#/event/evt_4541bab6d930</link>
-<guid isPermaLink="false">evt_4541bab6d930</guid>
-<pubDate>Fri, 25 Dec 2026 06:04:38 +0000</pubDate>
-<category>agents</category>
-<description>模型、MCP、Agent三大网关合一 — 来源：github · qbitai · arxiv — 原文：https://www.qbitai.com/2026/12/519436.html</description>
-</item>
-<item>
-<title>Jensen Huang and the dark side of the founder myth</title>
-<link>https://HuanMoovo.github.io/gecko/#/event/evt_fac3ad5b6d62</link>
-<guid isPermaLink="false">evt_fac3ad5b6d62</guid>
-<pubDate>Fri, 25 Dec 2026 12:00:00 +0000</pubDate>
-<category>industry</category>
-<description>It was such a transparently bad idea to put Jensen Huang back in charge of Nvidia that I was amused that anyone would advocate for it, and surprised the board actually did it. But Huang himself wanted it - his post about being willing to come back signaled his regret at resigning, and he got […] — 来源：verge_ai · hackernews · huggingface · hn_frontpage — 原文：https://www.theverge.com/ai-artificial-intelligence/1057707/jensen-huang-founder-myth</description>
 </item>
 </channel>
 </rss>

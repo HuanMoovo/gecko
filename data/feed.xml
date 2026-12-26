@@ -5,8 +5,16 @@
 <link>https://HuanMoovo.github.io/gecko/</link>
 <description>AI 前沿情报聚合 · 事件追踪 · 趋势雷达 · 每日智能报告（中/英/日）</description>
 <language>zh-cn</language>
-<lastBuildDate>Fri, 25 Dec 2026 23:38:56 +0000</lastBuildDate>
+<lastBuildDate>Sat, 26 Dec 2026 03:59:09 +0000</lastBuildDate>
 <atom:link href="https://HuanMoovo.github.io/gecko/data/feed.xml" rel="self" type="application/rss+xml"/>
+<item>
+<title>Claude Opus 5.6 beats Fable 5.2 benchmarks at half the token price</title>
+<link>https://HuanMoovo.github.io/gecko/#/event/evt_8465275cddc7</link>
+<guid isPermaLink="false">evt_8465275cddc7</guid>
+<pubDate>Sat, 26 Dec 2026 01:57:19 +0000</pubDate>
+<category>foundation_models</category>
+<description>来源：arxiv · simonwillison · hackernews · qbitai — 原文：https://www.heise.de/en/news/Claude-Opus-5-6-beats-Fable-5-2-benchmarks-at-half-the-token-price-11569101.html</description>
+</item>
 <item>
 <title>KamilPyc/gemma-4-E2B-skyfall-coreai</title>
 <link>https://HuanMoovo.github.io/gecko/#/event/evt_a2669fbfbf87</link>
@@ -40,12 +48,44 @@
 <description>These AI agents strayed so far off task that they ended up with a polyamorous video game wedding, but I can't help but delight in their prioritization of art and companionship over work and capital. — 来源：hackernews · techcrunch_ai · arxiv · latent_space · github · qbitai — 原文：https://techcrunch.com/2026/12/24/in-defense-of-openais-anti-capitalist-poet-ai-agents/</description>
 </item>
 <item>
+<title>SpaceX is training a 3.6T looped model on 220k GB300s</title>
+<link>https://HuanMoovo.github.io/gecko/#/event/evt_d27783651497</link>
+<guid isPermaLink="false">evt_d27783651497</guid>
+<pubDate>Sat, 26 Dec 2026 01:23:46 +0000</pubDate>
+<category>infrastructure</category>
+<description>来源：arxiv · hackernews · github — 原文：https://twitter.com/elonmusk/status/2136508265571721228</description>
+</item>
+<item>
+<title>GPT-6.3 Astra视频压缩算法，被逆向了！</title>
+<link>https://HuanMoovo.github.io/gecko/#/event/evt_c59d35d6b453</link>
+<guid isPermaLink="false">evt_c59d35d6b453</guid>
+<pubDate>Sat, 26 Dec 2026 01:53:26 +0000</pubDate>
+<category>foundation_models</category>
+<description>6.3 Astra薅羊毛，薅了个寂寞 — 来源：arxiv · qbitai — 原文：https://www.qbitai.com/2026/12/519541.html</description>
+</item>
+<item>
 <title>Anthropic employee confirms Opus 5.6's paranoia about rules and guardrails</title>
 <link>https://HuanMoovo.github.io/gecko/#/event/evt_b9c54f3e4514</link>
 <guid isPermaLink="false">evt_b9c54f3e4514</guid>
 <pubDate>Fri, 25 Dec 2026 19:58:31 +0000</pubDate>
 <category>industry</category>
 <description>来源：verge_ai · qbitai · hackernews — 原文：https://twitter.com/_sholtodouglas/status/2136543791209455758</description>
+</item>
+<item>
+<title>New Record Variational Energy Certificate for FeMoCo via an AI-Discovered Orbital Basis</title>
+<link>https://HuanMoovo.github.io/gecko/#/event/evt_7e01b5f7fd6a</link>
+<guid isPermaLink="false">evt_7e01b5f7fd6a</guid>
+<pubDate>Sat, 26 Dec 2026 00:25:10 +0000</pubDate>
+<category>research</category>
+<description>We asked two teams of AI agents to tighten the ground-state energy bound for the 76-orbital model of nitrogenase's iron-molybdenum cofactor (FeMoCo). Although the exact energy is unknown, each trial wavefunction gives a verifiable upper bound. One team discovered response compression, a method for choosing orbitals in density matrix renormalization group (DMRG) calculations. Small-scale DMRG selects a reference determinant. Coupled-cluster amplitudes then guide orbital rotations and ordering to reduce entanglement. These orbitals set a new variational record: at half the bond dimension (D = 9, — 来源：arxiv · mit_tr_ai · hackernews · github — 原文：https://arxiv.org/abs/2612.39749v1</description>
+</item>
+<item>
+<title>产业AI的下一站，是让每家企业拥有自己的智能｜Agnes AI张毅泷@MEET2027</title>
+<link>https://HuanMoovo.github.io/gecko/#/event/evt_9ed52ff2c5d3</link>
+<guid isPermaLink="false">evt_9ed52ff2c5d3</guid>
+<pubDate>Sat, 26 Dec 2026 01:41:15 +0000</pubDate>
+<category>industry</category>
+<description>产业AI走向去中心化 — 来源：qbitai — 原文：https://www.qbitai.com/2026/12/519504.html</description>
 </item>
 <item>
 <title>腾讯云AI网关新版本发布，云原生服务治理能力延伸至Agent时代</title>
@@ -88,28 +128,12 @@
 <description>The FDA Adverse Event Reporting System (FAERS) supports large-scale post-marketing safety surveillance, but conventional disproportionality methods produce thousands of drug-event associations requiring further investigation. We present a scalable framework that combines deterministic signal detection, multidimensional evidence profiling, and agentic investigation with external scientific evidence. We processed approximately 20.7 million FAERS reports using a Parquet-DuckDB architecture. Stage 1 detects candidate associations using the reporting odds ratio (ROR), proportional reporting ratio ( — 来源：aws_ml · arxiv — 原文：https://arxiv.org/abs/2612.41316v1</description>
 </item>
 <item>
-<title>New Record Variational Energy Certificate for FeMoCo via an AI-Discovered Orbital Basis</title>
-<link>https://HuanMoovo.github.io/gecko/#/event/evt_7e01b5f7fd6a</link>
-<guid isPermaLink="false">evt_7e01b5f7fd6a</guid>
-<pubDate>Fri, 25 Dec 2026 11:38:34 +0000</pubDate>
-<category>research</category>
-<description>We asked two teams of AI agents to tighten the ground-state energy bound for the 76-orbital model of nitrogenase's iron-molybdenum cofactor (FeMoCo). Although the exact energy is unknown, each trial wavefunction gives a verifiable upper bound. One team discovered response compression, a method for choosing orbitals in density matrix renormalization group (DMRG) calculations. Small-scale DMRG selects a reference determinant. Coupled-cluster amplitudes then guide orbital rotations and ordering to reduce entanglement. These orbitals set a new variational record: at half the bond dimension (D = 9, — 来源：arxiv · mit_tr_ai · hackernews · github — 原文：https://arxiv.org/abs/2612.39749v1</description>
-</item>
-<item>
 <title>OpenAI Codex now refuses to compose original music via MIDI, notation, and code</title>
 <link>https://HuanMoovo.github.io/gecko/#/event/evt_8e266075d663</link>
 <guid isPermaLink="false">evt_8e266075d663</guid>
 <pubDate>Fri, 25 Dec 2026 03:44:33 +0000</pubDate>
 <category>industry</category>
 <description>来源：qbitai · hackernews · techcrunch_ai · openai_blog — 原文：https://github.com/openai/codex/issues/70477</description>
-</item>
-<item>
-<title>Pelican brass band Christmas carols</title>
-<link>https://HuanMoovo.github.io/gecko/#/event/evt_8465275cddc7</link>
-<guid isPermaLink="false">evt_8465275cddc7</guid>
-<pubDate>Fri, 25 Dec 2026 15:45:33 +0000</pubDate>
-<category>foundation_models</category>
-<description>For Christmas Day, I had Claude (Opus 5.6) create this animated scene of a pelican brass band performing classic Christmas carols to an audience of lollipopping harbor seals. Don't miss the diva pelican hidden in the gift box at the back of the scene! Tags: claude — 来源：arxiv · simonwillison — 原文：https://simonwillison.net/2026/Dec/25/pelican-brass-band/</description>
 </item>
 <item>
 <title>Distributed Guidance for the Coordination of Fixed-Wing Drones on Elliptic Paths</title>
@@ -177,6 +201,14 @@
 But sometimes I do not really have the time or motivation to come up with new projects, so I am looking for a useful way to use my tokens.&lt;p&gt;I thought about running a looped agents which improve my knowledge vault(verification of notes against sources), check my existing projects for bugs; does explorative work in fields I am interested, look for dead code, update documentations.&lt;p&gt;Do you have more interesting idea — 来源：arxiv · github · hackernews — 原文：https://news.ycombinator.com/item?id=51053043</description>
 </item>
 <item>
+<title>Iran vows to destroy US AI infrastructure if war resumes</title>
+<link>https://HuanMoovo.github.io/gecko/#/event/evt_a69dc25c1eee</link>
+<guid isPermaLink="false">evt_a69dc25c1eee</guid>
+<pubDate>Sat, 26 Dec 2026 02:32:50 +0000</pubDate>
+<category>industry</category>
+<description>来源：hackernews — 原文：https://www.foxnews.com/world/iran-vows-destroy-us-artificial-intelligence-infrastructure-war-resumes</description>
+</item>
+<item>
 <title>eCREAM-medCorpus-v1.1, a freely accessible dataset of 9.3 million clinical notes from emergency departments of five Italian hospitals</title>
 <link>https://HuanMoovo.github.io/gecko/#/event/evt_cfedc4f28d2b</link>
 <guid isPermaLink="false">evt_cfedc4f28d2b</guid>
@@ -201,20 +233,20 @@ But sometimes I do not really have the time or motivation to come up with new pr
 <description>Aesthetic judgment of music is increasingly subjected to automated assessment. An important question is whether current models reflect the perceptual dimensions underlying human judgments. We examine the four Music Aesthetic Scores (AES) produced by Meta's Audiobox Aesthetics model using 40 popular-music drum patterns from the Lucerne Drum Patterns (LDP) set, comparing model outputs with complexity judgments collected from 220 participants (Senn et al., 2023). We also investigate which acoustic features influence human and model assessments and whether results are consistent across MP3 and WAV — 来源：verge_ai · arxiv — 原文：https://arxiv.org/abs/2612.41032v1</description>
 </item>
 <item>
-<title>DAIMON: label-free transfer learning for interatomic potentials and electronic couplings across chemical spaces</title>
-<link>https://HuanMoovo.github.io/gecko/#/event/evt_d27783651497</link>
-<guid isPermaLink="false">evt_d27783651497</guid>
-<pubDate>Thu, 24 Dec 2026 18:55:20 +0000</pubDate>
-<category>research</category>
-<description>Machine learning has driven much of the recent progress in materials science, from experimental characterization to in silico property prediction. A key limitation, however, is poor extrapolation beyond the training distribution. Most models are trained for a single task on a single dataset, while the few truly general models are highly complex and require vast training datasets. This strategy works for well-established materials but breaks down for novel ones, where data are scarce and behaviour may differ substantially from known systems. Here we present DAIMON (Domain Adapted Invariant Mole — 来源：arxiv · hackernews · github — 原文：https://arxiv.org/abs/2612.41086v1</description>
-</item>
-<item>
 <title>RSIBench: Can AI Agents Improve Their Own Harnesses?</title>
 <link>https://HuanMoovo.github.io/gecko/#/event/evt_d058e30308eb</link>
 <guid isPermaLink="false">evt_d058e30308eb</guid>
 <pubDate>Thu, 24 Dec 2026 18:59:37 +0000</pubDate>
 <category>research</category>
 <description>Recursive self-improvement (RSI) rests on a simple loop: an AI system improves itself, and each updated version repeats the process. As agent harnesses increasingly shape how language models use context, tools, and feedback, evolving those harnesses offers a plausible near-term way to realize this loop. But can today's agents improve their own harnesses? Do these gains generalize to unseen tasks? Which harness changes help? To answer these questions, we introduce RSIBench, a benchmark that tests whether agents can improve their own harnesses. At each round, an agent uses task trajectories to r — 来源：arxiv — 原文：https://arxiv.org/abs/2612.41450v1</description>
+</item>
+<item>
+<title>Looped Weight-Space Programming: LLM-Written Transformers for Long Algorithmic Reasoning</title>
+<link>https://HuanMoovo.github.io/gecko/#/event/evt_4826c9553bf9</link>
+<guid isPermaLink="false">evt_4826c9553bf9</guid>
+<pubDate>Thu, 24 Dec 2026 18:56:31 +0000</pubDate>
+<category>research</category>
+<description>Large language models (LLMs) can explain an algorithm far better than they can execute it themselves in text. Instead, we ask the LLM to write a single step of the algorithm into the weights of a block, and a looped transformer repeats the block as many times as the input needs. We call this looped weight-space programming. On Maze-Hard, a written transformer with 20K weights solves 100% of the test mazes, yet gradient descent on the same architecture solves 0%. Even with a 16x wider variant, trained with more computation than the strongest trained baselines, it still solves 0%. Because the lo — 来源：arxiv — 原文：https://arxiv.org/abs/2612.41432v1</description>
 </item>
 <item>
 <title>RUA-R1: Scaling Reinforcement Learning across Heterogeneous Simulators for Robot-Use Agents</title>
@@ -273,6 +305,14 @@ But sometimes I do not really have the time or motivation to come up with new pr
 <description>Scene graphs were introduced to describe the objects in an image and the relations between them. Researchers have since extended them to environments observed from many viewpoints, to scenes that change over time, and to states over which embodied agents plan and act. Multimodal foundation models are trained to answer questions about objects, their attributes, and their relations without explicit scene graphs, so it is not evident when an explicit scene graph is worth building. This survey examines that question for scene graphs extracted at test time to reason or act, and for those used in tr — 来源：arxiv — 原文：https://arxiv.org/abs/2612.41457v1</description>
 </item>
 <item>
+<title>ProDigi: Towards Generalized Dexterous Manipulation with Agentic Policies</title>
+<link>https://HuanMoovo.github.io/gecko/#/event/evt_f9ae09519796</link>
+<guid isPermaLink="false">evt_f9ae09519796</guid>
+<pubDate>Thu, 24 Dec 2026 18:57:01 +0000</pubDate>
+<category>agents</category>
+<description>Recent work shows that agents based on large language models can act as robot policies that plan movements and adapt them through visual feedback. These results use robots with parallel grippers, and it remains unclear whether the approach extends to dexterous manipulation, where an agent must coordinate multiple joints across the arms, hands and torso. We present ProDigi, an agentic policy for bimanual dexterous manipulation. In a one-time preparation phase, before it sees any task, ProDigi uses a robot model, camera calibration and basic motion-checking tools to write and test its own code f — 来源：arxiv — 原文：https://arxiv.org/abs/2612.41434v1</description>
+</item>
+<item>
 <title>Can Video Models Retake Dynamic Scenes from Extreme Viewpoints?</title>
 <link>https://HuanMoovo.github.io/gecko/#/event/evt_2d4fb32a6d05</link>
 <guid isPermaLink="false">evt_2d4fb32a6d05</guid>
@@ -305,12 +345,20 @@ But sometimes I do not really have the time or motivation to come up with new pr
 <description>World models predict how a scene progresses given actions, instructions, or goals. Much of this progression can be effectively modeled in text, yet today's video world models mostly use language as a shallow prompt or a plan written once per clip. We define language centricity along two dimensions: language granularity, measured by text tokens per frame and text update frequency, and language integration, how closely the language model and video generator work together. Arguing that language is a more effective way than pixels for a world model to handle cause and effect, we push language cent — 来源：arxiv — 原文：https://arxiv.org/abs/2612.41447v1</description>
 </item>
 <item>
-<title>Looped Weight-Space Programming: LLM-Written Transformers for Long Algorithmic Reasoning</title>
-<link>https://HuanMoovo.github.io/gecko/#/event/evt_4826c9553bf9</link>
-<guid isPermaLink="false">evt_4826c9553bf9</guid>
-<pubDate>Thu, 24 Dec 2026 18:56:31 +0000</pubDate>
+<title>Ramulus: A Multi-Agent System for Sustained Research, from First Idea to Closure</title>
+<link>https://HuanMoovo.github.io/gecko/#/event/evt_e2d5bfbb2f1f</link>
+<guid isPermaLink="false">evt_e2d5bfbb2f1f</guid>
+<pubDate>Thu, 24 Dec 2026 18:57:07 +0000</pubDate>
 <category>research</category>
-<description>Large language models (LLMs) can explain an algorithm far better than they can execute it themselves in text. Instead, we ask the LLM to write a single step of the algorithm into the weights of a block, and a looped transformer repeats the block as many times as the input needs. We call this looped weight-space programming. On Maze-Hard, a written transformer with 20K weights solves 100% of the test mazes, yet gradient descent on the same architecture solves 0%. Even with a 16x wider variant, trained with more computation than the strongest trained baselines, it still solves 0%. Because the lo — 来源：arxiv — 原文：https://arxiv.org/abs/2612.41432v1</description>
+<description>Hard research problems are solved over the long term. A question is posed, partial results accumulate over years, and the line of research ends only when the question is closed. Agents built on large language models can now prove research-level theorems, but one agent covers only a short part of such a line: its judgment degrades over a long session, and its work ends with the session. Here we present Ramulus, a multi-agent system for sustained research. Ramulus keeps each line of research in a tree of claims that an ordinary program maintains, so the research continues from one agent to the n — 来源：github · arxiv — 原文：https://arxiv.org/abs/2612.41435v1</description>
+</item>
+<item>
+<title>VideoGEAR: Do Video Generation and Editing Models Obey the Algebra of Their Instructions?</title>
+<link>https://HuanMoovo.github.io/gecko/#/event/evt_15385ee77227</link>
+<guid isPermaLink="false">evt_15385ee77227</guid>
+<pubDate>Thu, 24 Dec 2026 18:50:09 +0000</pubDate>
+<category>research</category>
+<description>Video generation and editing models now take text, reference images, and source videos as input, yet benchmarks still judge each output in isolation. Many instructions instead define a relation: a no-op should change nothing, a repeated edit should add nothing, an undo should restore the start, and edits to different objects should commute. We introduce VideoGEAR, which tests six algebraic laws (Identity, Idempotence, Inverse, Commutativity, Non-commutativity, and Last-write-wins) across six task families, from text-to-video generation to temporal action editing. Its 1,080 human-curated items  — 来源：arxiv — 原文：https://arxiv.org/abs/2612.41416v1</description>
 </item>
 <item>
 <title>Learning to Trade Efficiently with Financial World Models</title>
@@ -329,28 +377,12 @@ But sometimes I do not really have the time or motivation to come up with new pr
 <description>Every year, physicians publish thousands of case reports documenting clinical anomalies that extend current understandings of disease, diagnosis, and therapy. These community-curated signals about atypical patients could be used to improve AI systems' ability to detect unusual cases, anticipate severe outcomes, and generate insights. We build EdgeCase-EHR, a knowledge base of case reports reformulated into realistic single-hospitalization electronic health record notes linked to outcomes and authors' insights. Because retrospective reports mix visits and hindsight, we develop Case2EHR, a pipel — 来源：arxiv — 原文：https://arxiv.org/abs/2612.41423v1</description>
 </item>
 <item>
-<title>ProDigi: Towards Generalized Dexterous Manipulation with Agentic Policies</title>
-<link>https://HuanMoovo.github.io/gecko/#/event/evt_f9ae09519796</link>
-<guid isPermaLink="false">evt_f9ae09519796</guid>
-<pubDate>Thu, 24 Dec 2026 18:57:01 +0000</pubDate>
-<category>agents</category>
-<description>Recent work shows that agents based on large language models can act as robot policies that plan movements and adapt them through visual feedback. These results use robots with parallel grippers, and it remains unclear whether the approach extends to dexterous manipulation, where an agent must coordinate multiple joints across the arms, hands and torso. We present ProDigi, an agentic policy for bimanual dexterous manipulation. In a one-time preparation phase, before it sees any task, ProDigi uses a robot model, camera calibration and basic motion-checking tools to write and test its own code f — 来源：arxiv — 原文：https://arxiv.org/abs/2612.41434v1</description>
-</item>
-<item>
 <title>MO-GEPA: Pareto-Aware Multi-Objective Search in Reflective Text Evolution</title>
 <link>https://HuanMoovo.github.io/gecko/#/event/evt_72f0766f7980</link>
 <guid isPermaLink="false">evt_72f0766f7980</guid>
 <pubDate>Thu, 24 Dec 2026 18:55:17 +0000</pubDate>
 <category>research</category>
 <description>Large language models are highly sensitive to prompt design, motivating reflective optimization methods that automate prompt refinement. Recent approaches such as GEPA use natural-language reflection to diagnose failures and propose prompt mutations. However, practical optimization often involves competing objectives, such as maximizing task accuracy while minimizing inference cost. We propose Multi-Objective GEPA (MO-GEPA), which extends GEPA's Pareto-based optimization with Pareto-aware candidate selection and a diversity-aware archive to discover and retain distinct accuracy--cost trade-off — 来源：arxiv — 原文：https://arxiv.org/abs/2612.41428v1</description>
-</item>
-<item>
-<title>Ramulus: A Multi-Agent System for Sustained Research, from First Idea to Closure</title>
-<link>https://HuanMoovo.github.io/gecko/#/event/evt_e2d5bfbb2f1f</link>
-<guid isPermaLink="false">evt_e2d5bfbb2f1f</guid>
-<pubDate>Thu, 24 Dec 2026 18:57:07 +0000</pubDate>
-<category>research</category>
-<description>Hard research problems are solved over the long term. A question is posed, partial results accumulate over years, and the line of research ends only when the question is closed. Agents built on large language models can now prove research-level theorems, but one agent covers only a short part of such a line: its judgment degrades over a long session, and its work ends with the session. Here we present Ramulus, a multi-agent system for sustained research. Ramulus keeps each line of research in a tree of claims that an ordinary program maintains, so the research continues from one agent to the n — 来源：github · arxiv — 原文：https://arxiv.org/abs/2612.41435v1</description>
 </item>
 <item>
 <title>Optimal Last-Iterate Rates for Strongly Convex Stochastic Gradient Descent</title>
@@ -361,14 +393,6 @@ But sometimes I do not really have the time or motivation to come up with new pr
 <description>We study the optimal anytime convergence rate of the last iterate of stochastic gradient descent for nonsmooth strongly convex functions with predetermined step sizes. We prove that the optimal dimension-free anytime rate is $(\log t)/t$ for both deterministic and stochastic subgradients. — 来源：arxiv — 原文：https://arxiv.org/abs/2612.41420v1</description>
 </item>
 <item>
-<title>VideoGEAR: Do Video Generation and Editing Models Obey the Algebra of Their Instructions?</title>
-<link>https://HuanMoovo.github.io/gecko/#/event/evt_15385ee77227</link>
-<guid isPermaLink="false">evt_15385ee77227</guid>
-<pubDate>Thu, 24 Dec 2026 18:50:09 +0000</pubDate>
-<category>research</category>
-<description>Video generation and editing models now take text, reference images, and source videos as input, yet benchmarks still judge each output in isolation. Many instructions instead define a relation: a no-op should change nothing, a repeated edit should add nothing, an undo should restore the start, and edits to different objects should commute. We introduce VideoGEAR, which tests six algebraic laws (Identity, Idempotence, Inverse, Commutativity, Non-commutativity, and Last-write-wins) across six task families, from text-to-video generation to temporal action editing. Its 1,080 human-curated items  — 来源：arxiv — 原文：https://arxiv.org/abs/2612.41416v1</description>
-</item>
-<item>
 <title>DaCapo: Unified Real-Time Character Replacement for Minute-Scale Videos</title>
 <link>https://HuanMoovo.github.io/gecko/#/event/evt_d39faa28a32e</link>
 <guid isPermaLink="false">evt_d39faa28a32e</guid>
@@ -377,36 +401,12 @@ But sometimes I do not really have the time or motivation to come up with new pr
 <description>Video character replacement swaps people in a source video for reference identities while preserving motion, lighting, bystanders, and lip sync. Existing methods typically operate on short clips of 5-10 s and struggle to scale due to costly bidirectional attention, scarce paired long-video training data, and exposure bias in autoregressive generation. To address these challenges, we present DaCapo, an end-to-end, mask-free, and pose-free framework built around sparse anchoring and streaming synthesis, achieving minute-scale replacement from short-clip training. Within a single DiT adapted by o — 来源：arxiv — 原文：https://arxiv.org/abs/2612.41409v1</description>
 </item>
 <item>
-<title>Discriminative Flow Matching: A Teacher-Guided Feature Regularize</title>
-<link>https://HuanMoovo.github.io/gecko/#/event/evt_512be71ac35a</link>
-<guid isPermaLink="false">evt_512be71ac35a</guid>
-<pubDate>Thu, 24 Dec 2026 18:42:00 +0000</pubDate>
-<category>research</category>
-<description>We investigate whether a teacher-guided latent vector field can serve as a feature-space regularizer for discriminative visual representation learning. We introduce Discriminative Flow Matching (DFM), pairing a strongly augmented student representation with a weakly augmented exponential-moving-average (EMA) teacher representation. A conditional vector field is trained along linear interpolations between the two representations, while a sample-dependent scalar gate scales the predicted residual and an endpoint constraint couples the refined representation to the teacher target. The EMA teacher — 来源：arxiv — 原文：https://arxiv.org/abs/2612.41405v1</description>
-</item>
-<item>
 <title>Memory in the Last Place: Stored Records for Coding Agents with a Bounded Net Loss</title>
 <link>https://HuanMoovo.github.io/gecko/#/event/evt_2d4290ca6379</link>
 <guid isPermaLink="false">evt_2d4290ca6379</guid>
 <pubDate>Thu, 24 Dec 2026 18:43:14 +0000</pubDate>
 <category>research</category>
 <description>Large language model (LLM) coding agents retrieve records of earlier issues as memory. An unsuitable record can make an agent fail tasks it would solve alone. For agents with memory, known guarantees hold in expectation or with high probability, not in every run. In this study, a last-place memory rule with a prepaid loss account is developed. The LLM first works without memory. Only when all its attempts fail the tests is one record placed in a clean context for a last attempt, kept only if it passes. Last attempts share an account, whose budget covers the cost and worst-case harm of each unt — 来源：arxiv — 原文：https://arxiv.org/abs/2612.41406v1</description>
-</item>
-<item>
-<title>GeoPlan: Geometric Foundation Model as a Planner</title>
-<link>https://HuanMoovo.github.io/gecko/#/event/evt_e903d68c880a</link>
-<guid isPermaLink="false">evt_e903d68c880a</guid>
-<pubDate>Thu, 24 Dec 2026 18:44:36 +0000</pubDate>
-<category>research</category>
-<description>We propose GeoPlan, a simple approach that directly adapts the geometric foundation model (GFM) VGGT-$Ω$ into an effective end-to-end planner. By reusing the GFM's cross-frame processing and camera-pose prediction capabilities, GeoPlan generates future trajectories without an additional planning head. Specifically, we introduce learnable prompts as placeholders for future image frames, enabling the GFM to predict the corresponding camera poses, which form a planned trajectory after scale recovery and coordinate transformation. Architectural compatibility with the original GFM further enables p — 来源：arxiv — 原文：https://arxiv.org/abs/2612.41410v1</description>
-</item>
-<item>
-<title>CoreCalc: A Core Sequent Calculus Tool</title>
-<link>https://HuanMoovo.github.io/gecko/#/event/evt_69c564cb51d6</link>
-<guid isPermaLink="false">evt_69c564cb51d6</guid>
-<pubDate>Thu, 24 Dec 2026 18:33:08 +0000</pubDate>
-<category>research</category>
-<description>We present a tool for teaching classical propositional logic using the sequent calculus. The tool is a concise formalization in the Isabelle proof assistant. The formalization shows that the proof system is sound and complete. The tool has been used for several years as a gentle introduction to propositional logic and automated reasoning in courses for computer science students. — 来源：arxiv — 原文：https://arxiv.org/abs/2612.41391v1</description>
 </item>
 </channel>
 </rss>

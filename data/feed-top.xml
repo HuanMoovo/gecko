@@ -5,8 +5,16 @@
 <link>https://HuanMoovo.github.io/gecko/</link>
 <description>按事件热度筛选：独立来源越多越靠前（半衰期 18h）</description>
 <language>zh-cn</language>
-<lastBuildDate>Fri, 25 Dec 2026 23:38:56 +0000</lastBuildDate>
+<lastBuildDate>Sat, 26 Dec 2026 03:59:09 +0000</lastBuildDate>
 <atom:link href="https://HuanMoovo.github.io/gecko/data/feed-top.xml" rel="self" type="application/rss+xml"/>
+<item>
+<title>Claude Opus 5.6 beats Fable 5.2 benchmarks at half the token price</title>
+<link>https://HuanMoovo.github.io/gecko/#/event/evt_8465275cddc7</link>
+<guid isPermaLink="false">evt_8465275cddc7</guid>
+<pubDate>Sat, 26 Dec 2026 01:57:19 +0000</pubDate>
+<category>foundation_models</category>
+<description>来源：arxiv · simonwillison · hackernews · qbitai — 原文：https://www.heise.de/en/news/Claude-Opus-5-6-beats-Fable-5-2-benchmarks-at-half-the-token-price-11569101.html</description>
+</item>
 <item>
 <title>2026 was the year AI pace-quitting became a thing</title>
 <link>https://HuanMoovo.github.io/gecko/#/event/evt_b9fa79185cbd</link>
@@ -24,12 +32,36 @@
 <description>These AI agents strayed so far off task that they ended up with a polyamorous video game wedding, but I can't help but delight in their prioritization of art and companionship over work and capital. — 来源：hackernews · techcrunch_ai · arxiv · latent_space · github · qbitai — 原文：https://techcrunch.com/2026/12/24/in-defense-of-openais-anti-capitalist-poet-ai-agents/</description>
 </item>
 <item>
+<title>SpaceX is training a 3.6T looped model on 220k GB300s</title>
+<link>https://HuanMoovo.github.io/gecko/#/event/evt_d27783651497</link>
+<guid isPermaLink="false">evt_d27783651497</guid>
+<pubDate>Sat, 26 Dec 2026 01:23:46 +0000</pubDate>
+<category>infrastructure</category>
+<description>来源：arxiv · hackernews · github — 原文：https://twitter.com/elonmusk/status/2136508265571721228</description>
+</item>
+<item>
+<title>GPT-6.3 Astra视频压缩算法，被逆向了！</title>
+<link>https://HuanMoovo.github.io/gecko/#/event/evt_c59d35d6b453</link>
+<guid isPermaLink="false">evt_c59d35d6b453</guid>
+<pubDate>Sat, 26 Dec 2026 01:53:26 +0000</pubDate>
+<category>foundation_models</category>
+<description>6.3 Astra薅羊毛，薅了个寂寞 — 来源：arxiv · qbitai — 原文：https://www.qbitai.com/2026/12/519541.html</description>
+</item>
+<item>
 <title>Anthropic employee confirms Opus 5.6's paranoia about rules and guardrails</title>
 <link>https://HuanMoovo.github.io/gecko/#/event/evt_b9c54f3e4514</link>
 <guid isPermaLink="false">evt_b9c54f3e4514</guid>
 <pubDate>Fri, 25 Dec 2026 19:58:31 +0000</pubDate>
 <category>industry</category>
 <description>来源：verge_ai · qbitai · hackernews — 原文：https://twitter.com/_sholtodouglas/status/2136543791209455758</description>
+</item>
+<item>
+<title>New Record Variational Energy Certificate for FeMoCo via an AI-Discovered Orbital Basis</title>
+<link>https://HuanMoovo.github.io/gecko/#/event/evt_7e01b5f7fd6a</link>
+<guid isPermaLink="false">evt_7e01b5f7fd6a</guid>
+<pubDate>Sat, 26 Dec 2026 00:25:10 +0000</pubDate>
+<category>research</category>
+<description>We asked two teams of AI agents to tighten the ground-state energy bound for the 76-orbital model of nitrogenase's iron-molybdenum cofactor (FeMoCo). Although the exact energy is unknown, each trial wavefunction gives a verifiable upper bound. One team discovered response compression, a method for choosing orbitals in density matrix renormalization group (DMRG) calculations. Small-scale DMRG selects a reference determinant. Coupled-cluster amplitudes then guide orbital rotations and ordering to reduce entanglement. These orbitals set a new variational record: at half the bond dimension (D = 9, — 来源：arxiv · mit_tr_ai · hackernews · github — 原文：https://arxiv.org/abs/2612.39749v1</description>
 </item>
 <item>
 <title>腾讯云AI网关新版本发布，云原生服务治理能力延伸至Agent时代</title>
@@ -72,14 +104,6 @@
 <description>The FDA Adverse Event Reporting System (FAERS) supports large-scale post-marketing safety surveillance, but conventional disproportionality methods produce thousands of drug-event associations requiring further investigation. We present a scalable framework that combines deterministic signal detection, multidimensional evidence profiling, and agentic investigation with external scientific evidence. We processed approximately 20.7 million FAERS reports using a Parquet-DuckDB architecture. Stage 1 detects candidate associations using the reporting odds ratio (ROR), proportional reporting ratio ( — 来源：aws_ml · arxiv — 原文：https://arxiv.org/abs/2612.41316v1</description>
 </item>
 <item>
-<title>New Record Variational Energy Certificate for FeMoCo via an AI-Discovered Orbital Basis</title>
-<link>https://HuanMoovo.github.io/gecko/#/event/evt_7e01b5f7fd6a</link>
-<guid isPermaLink="false">evt_7e01b5f7fd6a</guid>
-<pubDate>Fri, 25 Dec 2026 11:38:34 +0000</pubDate>
-<category>research</category>
-<description>We asked two teams of AI agents to tighten the ground-state energy bound for the 76-orbital model of nitrogenase's iron-molybdenum cofactor (FeMoCo). Although the exact energy is unknown, each trial wavefunction gives a verifiable upper bound. One team discovered response compression, a method for choosing orbitals in density matrix renormalization group (DMRG) calculations. Small-scale DMRG selects a reference determinant. Coupled-cluster amplitudes then guide orbital rotations and ordering to reduce entanglement. These orbitals set a new variational record: at half the bond dimension (D = 9, — 来源：arxiv · mit_tr_ai · hackernews · github — 原文：https://arxiv.org/abs/2612.39749v1</description>
-</item>
-<item>
 <title>OpenAI Codex now refuses to compose original music via MIDI, notation, and code</title>
 <link>https://HuanMoovo.github.io/gecko/#/event/evt_8e266075d663</link>
 <guid isPermaLink="false">evt_8e266075d663</guid>
@@ -88,36 +112,12 @@
 <description>来源：qbitai · hackernews · techcrunch_ai · openai_blog — 原文：https://github.com/openai/codex/issues/70477</description>
 </item>
 <item>
-<title>Pelican brass band Christmas carols</title>
-<link>https://HuanMoovo.github.io/gecko/#/event/evt_8465275cddc7</link>
-<guid isPermaLink="false">evt_8465275cddc7</guid>
-<pubDate>Fri, 25 Dec 2026 15:45:33 +0000</pubDate>
-<category>foundation_models</category>
-<description>For Christmas Day, I had Claude (Opus 5.6) create this animated scene of a pelican brass band performing classic Christmas carols to an audience of lollipopping harbor seals. Don't miss the diva pelican hidden in the gift box at the back of the scene! Tags: claude — 来源：arxiv · simonwillison — 原文：https://simonwillison.net/2026/Dec/25/pelican-brass-band/</description>
-</item>
-<item>
 <title>Distributed Guidance for the Coordination of Fixed-Wing Drones on Elliptic Paths</title>
 <link>https://HuanMoovo.github.io/gecko/#/event/evt_ef7d4dbb0272</link>
 <guid isPermaLink="false">evt_ef7d4dbb0272</guid>
 <pubDate>Thu, 24 Dec 2026 12:26:04 +0000</pubDate>
 <category>research</category>
 <description>This paper addresses the distributed coordination of fixed-wing drones flying at constant, and possibly heterogeneous, speeds along elliptic paths. Because such platforms cruise at a speed fixed by their aerodynamics in order to be energy efficient, the parametric velocity along the path---the quantity all agents must share for a formation to be invariant---cannot be regulated by acting on the speed itself. We regulate it instead by deforming the tracked path: an agent running ahead of its neighbors is commanded to a larger radius, or to a larger semi-axis, and therefore flies a longer lap, so — 来源：aws_ml · hackernews · arxiv · github — 原文：https://arxiv.org/abs/2612.40599v1</description>
-</item>
-<item>
-<title>Axisymmetry-informed Neural Operators</title>
-<link>https://HuanMoovo.github.io/gecko/#/event/evt_2a37ba5cedea</link>
-<guid isPermaLink="false">evt_2a37ba5cedea</guid>
-<pubDate>Wed, 23 Dec 2026 23:54:25 +0000</pubDate>
-<category>research</category>
-<description>Spherical neural operators have advanced operator learning on the sphere by exploiting group symmetries, with equivariance and invariance providing powerful inductive biases. However, such transformation laws are limited in characterizing the diverse physical responses. In this work, we explore a complementary principle: directly constructing neural operators from known physical response structures. We instantiate this principle through axisymmetry, a common physical structure in which system responses are organized around a distinguished axis. Starting from an axisymmetric Green's function, w — 来源：verge_ai · aws_ml · techcrunch_ai · arxiv — 原文：https://arxiv.org/abs/2612.39725v1</description>
-</item>
-<item>
-<title>Deslopper</title>
-<link>https://HuanMoovo.github.io/gecko/#/event/evt_030f13d54f4d</link>
-<guid isPermaLink="false">evt_030f13d54f4d</guid>
-<pubDate>Thu, 24 Dec 2026 16:54:43 +0000</pubDate>
-<category>research</category>
-<description>It has been widely observed that LLM-generated text, even when semantically equivalent to human writing, often exhibits an uncanny divergence from it. Such generated text could lead to a cognitive overload for an unfamiliar cold reader to decipher and appreciate the meaning (if any) in the generated text. Practitioners use the term \textit{\textbf{slop}} to loosely describe this distinct quality of AI-generated prose. While there are several commercial tools claiming to detect AI slop, given their black-box and non-interpretable nature, we argue and demonstrate that these tools can sometimes b — 来源：arxiv · techcrunch_ai — 原文：https://arxiv.org/abs/2612.41139v1</description>
 </item>
 </channel>
 </rss>

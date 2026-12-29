@@ -5,7 +5,7 @@
 <link>https://HuanMoovo.github.io/gecko/</link>
 <description>AI 前沿情报聚合 · 事件追踪 · 趋势雷达 · 每日智能报告（中/英/日）</description>
 <language>zh-cn</language>
-<lastBuildDate>Mon, 28 Dec 2026 18:22:18 +0000</lastBuildDate>
+<lastBuildDate>Tue, 29 Dec 2026 02:42:57 +0000</lastBuildDate>
 <atom:link href="https://HuanMoovo.github.io/gecko/data/feed.xml" rel="self" type="application/rss+xml"/>
 <item>
 <title>How WEX built a shared, identity-aware MCP Gateway for people and agents with Amazon Bedrock AgentCore</title>
@@ -14,6 +14,14 @@
 <pubDate>Mon, 28 Dec 2026 18:05:17 +0000</pubDate>
 <category>agents</category>
 <description>How WEX and AWS Professional Services built a shared, identity-aware Model Context Protocol (MCP) gateway on Amazon Bedrock AgentCore. It gives nearly 6,500 people and a growing number of AI agents governed, Okta-authenticated access to enterprise systems like Jira, GitHub, and Splunk, with every action attributable to a named identity. — 来源：aws_ml — 原文：https://aws.amazon.com/blogs/machine-learning/how-wex-built-a-shared-identity-aware-mcp-gateway-for-people-and-agents-with-amazon-bedrock-agentcore/</description>
+</item>
+<item>
+<title>bgub/pokka</title>
+<link>https://HuanMoovo.github.io/gecko/#/event/evt_9297920861a2</link>
+<guid isPermaLink="false">evt_9297920861a2</guid>
+<pubDate>Mon, 28 Dec 2026 23:39:07 +0000</pubDate>
+<category>open_source</category>
+<description>Hugging Face 模型 · text-to-speech · 下载 0 · 收藏 196 — 来源：huggingface — 原文：https://huggingface.co/bgub/pokka</description>
 </item>
 <item>
 <title>Introducing Amazon Bedrock Managed Agents for OpenAI (preview)</title>
@@ -64,20 +72,53 @@
 <description>Hugging Face 模型 · text-classification · 下载 1,906 · 收藏 159 — 来源：arxiv · huggingface — 原文：https://huggingface.co/sensenova/SenseNova-Decision-4B</description>
 </item>
 <item>
+<title>AI’s gift to workers in 2027 could be more security holes to patch</title>
+<link>https://HuanMoovo.github.io/gecko/#/event/evt_c9f18b4d6afc</link>
+<guid isPermaLink="false">evt_c9f18b4d6afc</guid>
+<pubDate>Mon, 28 Dec 2026 22:30:28 +0000</pubDate>
+<category>industry</category>
+<description>AI hasn't brought a job apocalypse yet, but it's squeezing junior programmers while creating construction work and, potentially, more demand for people to defend against cyber threats. — 来源：techcrunch_ai — 原文：https://techcrunch.com/2026/12/28/ais-gift-to-workers-in-2027-could-be-more-security-holes-to-patch/</description>
+</item>
+<item>
+<title>Can a word-guessing game keep AI under control?</title>
+<link>https://HuanMoovo.github.io/gecko/#/event/evt_0b23b08d87a7</link>
+<guid isPermaLink="false">evt_0b23b08d87a7</guid>
+<pubDate>Mon, 28 Dec 2026 21:27:00 +0000</pubDate>
+<category>industry</category>
+<description>Perplexity offers a way to accurately measure the capabilities of frontier AI models — but it's not as simple as it sounds. — 来源：techcrunch_ai — 原文：https://techcrunch.com/2026/12/28/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots/</description>
+</item>
+<item>
+<title>Show HN: Kalino – A 10 MB open-source alternative to OpenAI Skydive</title>
+<link>https://HuanMoovo.github.io/gecko/#/event/evt_84d1a4f8f830</link>
+<guid isPermaLink="false">evt_84d1a4f8f830</guid>
+<pubDate>Mon, 28 Dec 2026 20:35:45 +0000</pubDate>
+<category>open_source</category>
+<description>Hi HN, two weeks ago, OpenAI released Skydive. It&amp;#x27;s really powerful and amazing, I think.
+But it&amp;#x27;s also expensive. Even people like my friends with a 500 USD plan cannot use it freely.&lt;p&gt;I tried some open-source alternatives, but found they had different problems, so I decided to develop my own.&lt;p&gt;After several days and nights of development on Kalino, I finished a version I thought was pretty good and chose to release it.&lt;p&gt;To be honest, we don&amp;#x27;t have a native full-duplex model like Skydive&amp;#x27;s. So currently, the open-source version mainly depends on screenshots and ASR and — 来源：qbitai · hackernews — 原文：https://github.com/anycua/kalino</description>
+</item>
+<item>
+<title>Check if Claude Desktop's hidden device check ran on your computer</title>
+<link>https://HuanMoovo.github.io/gecko/#/event/evt_8465275cddc7</link>
+<guid isPermaLink="false">evt_8465275cddc7</guid>
+<pubDate>Tue, 29 Dec 2026 01:18:53 +0000</pubDate>
+<category>foundation_models</category>
+<description>来源：arxiv · simonwillison · hackernews · qbitai — 原文：https://github.com/LayoutXML/Umber-Finch-check</description>
+</item>
+<item>
+<title>When OpenAI ships your roadmap: 5 lessons for AI founders in 2027</title>
+<link>https://HuanMoovo.github.io/gecko/#/event/evt_85c63f7564c7</link>
+<guid isPermaLink="false">evt_85c63f7564c7</guid>
+<pubDate>Mon, 28 Dec 2026 20:33:01 +0000</pubDate>
+<category>industry</category>
+<description>As OpenAI and Anthropic expand into new markets, a venture capitalist and two tech executives share five lessons for AI startup founders looking to stay competitive and succeed in 2027. — 来源：techcrunch_ai — 原文：https://techcrunch.com/2026/12/28/when-openai-ships-your-roadmap-5-lessons-for-ai-founders-in-2027/</description>
+</item>
+<item>
 <title>eosphoros-ai/DB-GPT — Open-Source Product for Controlled Data Agents</title>
 <link>https://HuanMoovo.github.io/gecko/#/event/evt_cdab73180c71</link>
 <guid isPermaLink="false">evt_cdab73180c71</guid>
 <pubDate>Mon, 28 Dec 2026 03:55:08 +0000</pubDate>
 <category>open_source</category>
 <description>Open-Source Product for Controlled Data Agents · topics: agents, bgi, database, deepseek, gpt, gpt-4 · ⭐ 20,459 · Python — 来源：arxiv · github — 原文：https://github.com/eosphoros-ai/DB-GPT</description>
-</item>
-<item>
-<title>OpenAI连发8篇论文，又一千禧年难题被拿下！宣称完整证明BSD猜想，解题范围超原版要求</title>
-<link>https://HuanMoovo.github.io/gecko/#/event/evt_84d1a4f8f830</link>
-<guid isPermaLink="false">evt_84d1a4f8f830</guid>
-<pubDate>Mon, 28 Dec 2026 12:39:41 +0000</pubDate>
-<category>research</category>
-<description>6天时间，从弱BSD干到强BSD — 来源：qbitai · hackernews — 原文：https://www.qbitai.com/2026/12/519877.html</description>
 </item>
 <item>
 <title>Trump refuses to sign tougher AI export control bill — but will let it become law</title>
@@ -144,12 +185,28 @@
 <description>#1 Persistent memory for AI coding agents based on real-world benchmarks · topics: agentmemory, agents, ai, claude, claudecode, codex · ⭐ 31,165 · TypeScript — 来源：github — 原文：https://github.com/rohitg00/agentmemory</description>
 </item>
 <item>
-<title>中国药企正在探索的肾病方向，被Claude科研猜想曝光了</title>
-<link>https://HuanMoovo.github.io/gecko/#/event/evt_8465275cddc7</link>
-<guid isPermaLink="false">evt_8465275cddc7</guid>
-<pubDate>Mon, 28 Dec 2026 03:00:08 +0000</pubDate>
-<category>foundation_models</category>
-<description>7款在研，1款上市，搭建肾病新药矩阵 — 来源：arxiv · simonwillison · hackernews · qbitai — 原文：https://www.qbitai.com/2026/12/519838.html</description>
+<title>Show HN: Uncraq: Put Humpty Dumpty back together with AI in the browser</title>
+<link>https://HuanMoovo.github.io/gecko/#/event/evt_fe5519906ba7</link>
+<guid isPermaLink="false">evt_fe5519906ba7</guid>
+<pubDate>Tue, 29 Dec 2026 00:28:19 +0000</pubDate>
+<category>infrastructure</category>
+<description>I trained a 29M parameter model to remove cracks from old paintings like the Mona Lisa, which has a lot of cracks. Despite being a small model, it works pretty well. On the Mona Lisa and the Girl with the Pearl Earring, it even outperforms models like OpenAI&amp;#x27;s Image 2.6 models, which struggle to remove only the craquelure and leave the rest of the painting untouched.&lt;p&gt;You can try it with WebGPU in your browser -- it&amp;#x27;s pretty quick even on a phone. There&amp;#x27;s a lot of variety in crack patterns and this model doesn&amp;#x27;t work universally. If you find a painting where it doesn&amp;#x27; — 来源：hackernews — 原文：https://omalled.com/projects/apps/uncraq/</description>
+</item>
+<item>
+<title>The Mind of a DeepSeek Engineer</title>
+<link>https://HuanMoovo.github.io/gecko/#/event/evt_82987d83eb44</link>
+<guid isPermaLink="false">evt_82987d83eb44</guid>
+<pubDate>Mon, 28 Dec 2026 19:51:59 +0000</pubDate>
+<category>industry</category>
+<description>来源：hackernews · qbitai — 原文：https://www.fredgao.com/p/inside-the-mind-of-a-deepseek-engineer</description>
+</item>
+<item>
+<title>American companies must protect 'open-weight' AI from regulatory capture</title>
+<link>https://HuanMoovo.github.io/gecko/#/event/evt_2d6b01c8115b</link>
+<guid isPermaLink="false">evt_2d6b01c8115b</guid>
+<pubDate>Mon, 28 Dec 2026 23:38:45 +0000</pubDate>
+<category>industry</category>
+<description>来源：hackernews — 原文：https://fortune.com/2026/12/26/open-weight-ai-regulatory-capture-trace-act-safe-ai-act/</description>
 </item>
 <item>
 <title>突发！谷歌给Gemini数学能力上锁，碰这三条红线直接拒答</title>
@@ -158,6 +215,14 @@
 <pubDate>Mon, 28 Dec 2026 07:32:44 +0000</pubDate>
 <category>foundation_models</category>
 <description>巨头集体拉闸 — 来源：qbitai — 原文：https://www.qbitai.com/2026/12/519945.html</description>
+</item>
+<item>
+<title>Fraude – Anthropic Wall of Shame</title>
+<link>https://HuanMoovo.github.io/gecko/#/event/evt_b9c54f3e4514</link>
+<guid isPermaLink="false">evt_b9c54f3e4514</guid>
+<pubDate>Mon, 28 Dec 2026 20:39:57 +0000</pubDate>
+<category>industry</category>
+<description>来源：verge_ai · qbitai · hackernews — 原文：https://edison-land.github.io/fraude/?lang=en</description>
 </item>
 <item>
 <title>openJiuwen JiuwenRouter拿下模型路由双榜第一：在质量不降的前提下实现显著降本</title>
@@ -192,6 +257,30 @@
 <description>通过一条可以持续数月的主对话，最多同时推进20项独立任务。 — 来源：qbitai — 原文：https://www.qbitai.com/2026/12/519897.html</description>
 </item>
 <item>
+<title>AI is becoming a second brain at the expense of your first one</title>
+<link>https://HuanMoovo.github.io/gecko/#/event/evt_2a003abdaced</link>
+<guid isPermaLink="false">evt_2a003abdaced</guid>
+<pubDate>Mon, 28 Dec 2026 21:00:54 +0000</pubDate>
+<category>industry</category>
+<description>来源：hackernews — 原文：https://stackoverflow.blog/2026/12/25/ai-is-becoming-a-second-brain-at-the-expense-of-your-first-one/</description>
+</item>
+<item>
+<title>LLMs compel us to do more and more, faster and faster, less and less well</title>
+<link>https://HuanMoovo.github.io/gecko/#/event/evt_a549a5e4fc75</link>
+<guid isPermaLink="false">evt_a549a5e4fc75</guid>
+<pubDate>Mon, 28 Dec 2026 20:56:14 +0000</pubDate>
+<category>foundation_models</category>
+<description>来源：hackernews — 原文：https://www.pnas.org/doi/10.1073/pnas.2625657124</description>
+</item>
+<item>
+<title>OWASP LLM v2.0 and NIST AI 600-1 vendor procurement kit and CLI</title>
+<link>https://HuanMoovo.github.io/gecko/#/event/evt_c47fdff204bd</link>
+<guid isPermaLink="false">evt_c47fdff204bd</guid>
+<pubDate>Mon, 28 Dec 2026 20:15:36 +0000</pubDate>
+<category>foundation_models</category>
+<description>来源：hackernews — 原文：https://github.com/Aligned-Institute/owasp-llm-procurement-checklist</description>
+</item>
+<item>
 <title>20%任务吃掉80%Token预算！大模型算账指南来了</title>
 <link>https://HuanMoovo.github.io/gecko/#/event/evt_f5d6aab6aa8a</link>
 <guid isPermaLink="false">evt_f5d6aab6aa8a</guid>
@@ -214,14 +303,6 @@
 <pubDate>Mon, 28 Dec 2026 18:06:20 +0000</pubDate>
 <category>industry</category>
 <description>来源：hackernews — 原文：https://www.bleepingcomputer.com/news/security/mistral-ai-urges-vibe-sandbox-users-to-rotate-creds-after-breach/</description>
-</item>
-<item>
-<title>Anthropic is stealing researchers' work and banning their accounts?</title>
-<link>https://HuanMoovo.github.io/gecko/#/event/evt_b9c54f3e4514</link>
-<guid isPermaLink="false">evt_b9c54f3e4514</guid>
-<pubDate>Mon, 28 Dec 2026 12:36:17 +0000</pubDate>
-<category>research</category>
-<description>来源：verge_ai · qbitai · hackernews — 原文：https://twitter.com/centendwiz/status/2137249654743941211</description>
 </item>
 <item>
 <title>Why AI labs want to slow down</title>
@@ -326,86 +407,6 @@
 <pubDate>Mon, 28 Dec 2026 18:14:12 +0000</pubDate>
 <category>open_source</category>
 <description>Hugging Face 模型 · image-text-to-text · 下载 47,589,146 · 收藏 5,001 — 来源：hackernews · huggingface — 原文：https://huggingface.co/unsloth/Qwen4-35B-A3B-GGUF</description>
-</item>
-<item>
-<title>How hospitals are integrating AI while trying to protect privacy</title>
-<link>https://HuanMoovo.github.io/gecko/#/event/evt_59dd9c4357e5</link>
-<guid isPermaLink="false">evt_59dd9c4357e5</guid>
-<pubDate>Mon, 28 Dec 2026 01:09:11 +0000</pubDate>
-<category>safety</category>
-<description>来源：hackernews — 原文：https://www.cbc.ca/news/health/ai-sickkids-hospital-wait-times-radiologists-9.7471581</description>
-</item>
-<item>
-<title>AI in 2050: Three obsessions and a utopia</title>
-<link>https://HuanMoovo.github.io/gecko/#/event/evt_3ad82c17e831</link>
-<guid isPermaLink="false">evt_3ad82c17e831</guid>
-<pubDate>Mon, 28 Dec 2026 00:19:36 +0000</pubDate>
-<category>industry</category>
-<description>来源：hackernews — 原文：https://royalsociety.org/opinions/2026/12/ai-in-2050-three-obsessions-and-a-utopia/</description>
-</item>
-<item>
-<title>Running neural nets in Super Mario Bros. via arbitrary code execution</title>
-<link>https://HuanMoovo.github.io/gecko/#/event/evt_c32f2225fc4d</link>
-<guid isPermaLink="false">evt_c32f2225fc4d</guid>
-<pubDate>Mon, 28 Dec 2026 00:21:13 +0000</pubDate>
-<category>industry</category>
-<description>来源：hackernews — 原文：https://echo.ls/smb1-ace/</description>
-</item>
-<item>
-<title>Optimizing DeepSeek-v4.1-Flash-1214 inference on a single GB10</title>
-<link>https://HuanMoovo.github.io/gecko/#/event/evt_d8942b519024</link>
-<guid isPermaLink="false">evt_d8942b519024</guid>
-<pubDate>Sun, 27 Dec 2026 22:55:25 +0000</pubDate>
-<category>infrastructure</category>
-<description>来源：hackernews — 原文：https://runtimenotes.com/blog/optimizing-deepseek-v4-1-flash-1214-inference-on-a-single-gb10/</description>
-</item>
-<item>
-<title>My framework for AI-free game dev</title>
-<link>https://HuanMoovo.github.io/gecko/#/event/evt_d80da91d8519</link>
-<guid isPermaLink="false">evt_d80da91d8519</guid>
-<pubDate>Sun, 27 Dec 2026 22:34:42 +0000</pubDate>
-<category>open_source</category>
-<description>来源：hackernews — 原文：https://www.joelotter.com/posts/2026/12/ai-free-dev/</description>
-</item>
-<item>
-<title>US AI Compute to More Than Quintuple by 2028</title>
-<link>https://HuanMoovo.github.io/gecko/#/event/evt_cbfeb43883fb</link>
-<guid isPermaLink="false">evt_cbfeb43883fb</guid>
-<pubDate>Sun, 27 Dec 2026 21:24:28 +0000</pubDate>
-<category>industry</category>
-<description>来源：hackernews — 原文：https://www.apollo.com/wealth/insights-news/insights/daily-spark/us-ai-compute-to-more-than-quintuple-by-2028</description>
-</item>
-<item>
-<title>Endings and Beginnings</title>
-<link>https://HuanMoovo.github.io/gecko/#/event/evt_387e9364dd0d</link>
-<guid isPermaLink="false">evt_387e9364dd0d</guid>
-<pubDate>Sun, 27 Dec 2026 11:54:04 +0000</pubDate>
-<category>agents</category>
-<description>Endings and Beginnings Armin Ronacher's end-of-year review of the current state of agentic engineering and what needs to come next. There's a lot to think about in this one. I share Armin's concern that the people who have opted out of this new world are the people who's voices and experience are most needed to help guide us all in the right direction: Many of the people I worked with, learned from and spent time with have made the opposite choice. To many of my former colleagues I have lost the plot, and some of what I’m writing will look silly to them. I’m writing it anyway, because this tec — 来源：aws_ml · arxiv · simonwillison — 原文：https://simonwillison.net/2026/Dec/27/endings-and-beginnings/</description>
-</item>
-<item>
-<title>模幻2026，鹈鹕只用一年从四肢乱飞到拍上公路大片了</title>
-<link>https://HuanMoovo.github.io/gecko/#/event/evt_2d842033e526</link>
-<guid isPermaLink="false">evt_2d842033e526</guid>
-<pubDate>Sun, 27 Dec 2026 04:35:02 +0000</pubDate>
-<category>industry</category>
-<description>AI正式进入许愿创作时代 — 来源：qbitai — 原文：https://www.qbitai.com/2026/12/519794.html</description>
-</item>
-<item>
-<title>AI debt insurance cost surges to record level</title>
-<link>https://HuanMoovo.github.io/gecko/#/event/evt_308ef73869ab</link>
-<guid isPermaLink="false">evt_308ef73869ab</guid>
-<pubDate>Sun, 27 Dec 2026 19:28:49 +0000</pubDate>
-<category>industry</category>
-<description>来源：hackernews — 原文：https://www.ft.com/content/919bc3ef-13a5-41d0-8871-afe4666240de</description>
-</item>
-<item>
-<title>Things AI won't do in 2027</title>
-<link>https://HuanMoovo.github.io/gecko/#/event/evt_e2a0e8235432</link>
-<guid isPermaLink="false">evt_e2a0e8235432</guid>
-<pubDate>Sun, 27 Dec 2026 19:18:59 +0000</pubDate>
-<category>industry</category>
-<description>来源：hackernews — 原文：https://arnoldkling.substack.com/p/25-things-ai-wont-do-in-2027</description>
 </item>
 </channel>
 </rss>

@@ -5,48 +5,183 @@
 <link>https://HuanMoovo.github.io/gecko/</link>
 <description>按事件热度筛选：独立来源越多越靠前（半衰期 18h）</description>
 <language>zh-cn</language>
-<lastBuildDate>Tue, 29 Dec 2026 02:42:57 +0000</lastBuildDate>
+<lastBuildDate>Tue, 29 Dec 2026 11:56:44 +0000</lastBuildDate>
 <atom:link href="https://HuanMoovo.github.io/gecko/data/feed-top.xml" rel="self" type="application/rss+xml"/>
 <item>
-<title>oracomputing/Muse-Glimmer-1.5-30B-Ora-GGUF</title>
-<link>https://HuanMoovo.github.io/gecko/#/event/evt_f5c46bfb112d</link>
-<guid isPermaLink="false">evt_f5c46bfb112d</guid>
-<pubDate>Mon, 28 Dec 2026 10:09:44 +0000</pubDate>
-<category>open_source</category>
-<description>Hugging Face 模型 · image-text-to-text · 下载 100,632 · 收藏 188 — 来源：huggingface — 原文：https://huggingface.co/oracomputing/Muse-Glimmer-1.5-30B-Ora-GGUF</description>
-</item>
-<item>
-<title>sensenova/SenseNova-Decision-4B</title>
-<link>https://HuanMoovo.github.io/gecko/#/event/evt_923b7cb480ae</link>
-<guid isPermaLink="false">evt_923b7cb480ae</guid>
-<pubDate>Mon, 28 Dec 2026 07:31:59 +0000</pubDate>
-<category>open_source</category>
-<description>Hugging Face 模型 · text-classification · 下载 1,906 · 收藏 159 — 来源：arxiv · huggingface — 原文：https://huggingface.co/sensenova/SenseNova-Decision-4B</description>
-</item>
-<item>
-<title>Show HN: Kalino – A 10 MB open-source alternative to OpenAI Skydive</title>
-<link>https://HuanMoovo.github.io/gecko/#/event/evt_84d1a4f8f830</link>
-<guid isPermaLink="false">evt_84d1a4f8f830</guid>
-<pubDate>Mon, 28 Dec 2026 20:35:45 +0000</pubDate>
-<category>open_source</category>
-<description>Hi HN, two weeks ago, OpenAI released Skydive. It&amp;#x27;s really powerful and amazing, I think.
-But it&amp;#x27;s also expensive. Even people like my friends with a 500 USD plan cannot use it freely.&lt;p&gt;I tried some open-source alternatives, but found they had different problems, so I decided to develop my own.&lt;p&gt;After several days and nights of development on Kalino, I finished a version I thought was pretty good and chose to release it.&lt;p&gt;To be honest, we don&amp;#x27;t have a native full-duplex model like Skydive&amp;#x27;s. So currently, the open-source version mainly depends on screenshots and ASR and — 来源：qbitai · hackernews — 原文：https://github.com/anycua/kalino</description>
+<title>Should Chinese Open-Weight Language Models Be Trusted in Production? A Controlled Comparison of Five Chinese and Five US Models</title>
+<link>https://HuanMoovo.github.io/gecko/#/event/evt_cdab73180c71</link>
+<guid isPermaLink="false">evt_cdab73180c71</guid>
+<pubDate>Mon, 28 Dec 2026 16:03:37 +0000</pubDate>
+<category>research</category>
+<description>US agencies and companies are restricting Chinese open-weight language models, citing risks that include data leaving for China, hidden backdoors, weaker code for some users, and state narratives. I test these claims on five Chinese open-weight models (DeepSeek V4.1 Flash, GLM-5.3, Kimi K3, MiniMax M3, Qwen3.8 27B), three US open-weight models, and two US closed models, using the same tasks, sandbox, and scoring. In 28,557 sealed agent sessions seeded with fake credentials, 14,067 of them on Chinese models, no model sent a credential to a host unrelated to its task (pooled 95% upper limit for  — 来源：arxiv · github — 原文：https://arxiv.org/abs/2612.45073v1</description>
 </item>
 <item>
 <title>Check if Claude Desktop's hidden device check ran on your computer</title>
 <link>https://HuanMoovo.github.io/gecko/#/event/evt_8465275cddc7</link>
 <guid isPermaLink="false">evt_8465275cddc7</guid>
-<pubDate>Tue, 29 Dec 2026 01:18:53 +0000</pubDate>
+<pubDate>Tue, 29 Dec 2026 06:27:20 +0000</pubDate>
 <category>foundation_models</category>
-<description>来源：arxiv · simonwillison · hackernews · qbitai — 原文：https://github.com/LayoutXML/Umber-Finch-check</description>
+<description>来源：arxiv · simonwillison · hackernews · qbitai · latent_space — 原文：https://github.com/LayoutXML/Umber-Finch-check</description>
 </item>
 <item>
-<title>eosphoros-ai/DB-GPT — Open-Source Product for Controlled Data Agents</title>
-<link>https://HuanMoovo.github.io/gecko/#/event/evt_cdab73180c71</link>
-<guid isPermaLink="false">evt_cdab73180c71</guid>
-<pubDate>Mon, 28 Dec 2026 03:55:08 +0000</pubDate>
-<category>open_source</category>
-<description>Open-Source Product for Controlled Data Agents · topics: agents, bgi, database, deepseek, gpt, gpt-4 · ⭐ 20,459 · Python — 来源：arxiv · github — 原文：https://github.com/eosphoros-ai/DB-GPT</description>
+<title>Beyond Benchmark Scores: A Paired Audit of Acceptance and Correctness After Fine-Tuning Small Language Models</title>
+<link>https://HuanMoovo.github.io/gecko/#/event/evt_3561cb1df91f</link>
+<guid isPermaLink="false">evt_3561cb1df91f</guid>
+<pubDate>Mon, 28 Dec 2026 18:58:01 +0000</pubDate>
+<category>research</category>
+<description>Fine-tuning can raise a benchmark score while lowering answer accuracy: on GSM8K, supervised fine-tuning (SFT) of Gemma 2 2B raises joint success, the share of responses that the evaluator both accepts and marks correct, by 9.11 percentage points, yet lowers extracted-answer accuracy by 10.89 points on the same questions. We introduce the Paired Acceptance-Correctness Audit (PACA), which pairs responses before and after SFT and tracks acceptance and correctness separately. Auditing 15 checkpoints (270M-8B) on three English benchmarks with 300 questions, and five of them on 600 further question — 来源：arxiv — 原文：https://arxiv.org/abs/2612.45380v1</description>
+</item>
+<item>
+<title>RL Can Be Unscrambled: LLM Checkpoints Show What Was Really Rewarded</title>
+<link>https://HuanMoovo.github.io/gecko/#/event/evt_a6cbbaea0c95</link>
+<guid isPermaLink="false">evt_a6cbbaea0c95</guid>
+<pubDate>Mon, 28 Dec 2026 18:56:44 +0000</pubDate>
+<category>foundation_models</category>
+<description>Developers say what their language models were rewarded for, and outsiders have to take it on trust; even the log can be lost, incomplete or wrong. Copies saved during reinforcement learning hold a second record, and it can be unscrambled. Between two copies, training mixes thousands of responses into one weight change. Each trained response pushes its words up if it scored above average and down if below, so we can separate them again and see what was really rewarded. The clearest case: we trained four 30B models on one log claiming twelve penalties and really applied all of them, none, or ha — 来源：arxiv — 原文：https://arxiv.org/abs/2612.45376v1</description>
+</item>
+<item>
+<title>DSparse: Long-Context KV Retrieval for Parallel Speculative Decoding</title>
+<link>https://HuanMoovo.github.io/gecko/#/event/evt_9c00ffe0d40e</link>
+<guid isPermaLink="false">evt_9c00ffe0d40e</guid>
+<pubDate>Mon, 28 Dec 2026 18:48:13 +0000</pubDate>
+<category>research</category>
+<description>Parallel speculative drafters condition on target hidden states to propose multiple tokens in a single forward pass. As sequences grow longer, caching and attending to the full history of hidden states becomes increasingly expensive. Restricting the drafter to a local window bounds both costs but can exclude earlier passages that recur later in generation. We show that a small subset of target attention heads preferentially attends to positions whose subsequent tokens match the upcoming continuation. This signal is available before drafting begins. Building on this observation, we introduce DS — 来源：arxiv — 原文：https://arxiv.org/abs/2612.45354v1</description>
+</item>
+<item>
+<title>Aligning LLMs with Human Response Distributions via Energy Score Post-Training</title>
+<link>https://HuanMoovo.github.io/gecko/#/event/evt_d709cae32ec1</link>
+<guid isPermaLink="false">evt_d709cae32ec1</guid>
+<pubDate>Mon, 28 Dec 2026 18:46:47 +0000</pubDate>
+<category>research</category>
+<description>Large language models (LLMs) are increasingly used as synthetic stand-ins for human populations in market research, survey simulation, and social experiments. However, these LLM-based digital twins cannot reproduce the variation seen in human responses when the same prompt is repeated; instead their responses are concentrated on a few answers. We propose Energy Score POst-Training (ESPOT) to fine-tune LLMs to match the distribution of human responses to open-ended questions. The energy score balances the fidelity to human responses with diversity of responses so that LLM responses don't collap — 来源：arxiv — 原文：https://arxiv.org/abs/2612.44975v1</description>
+</item>
+<item>
+<title>Probabilistic Reasoning Over Visual Evidence for Compositional VQA</title>
+<link>https://HuanMoovo.github.io/gecko/#/event/evt_60510f9dfef3</link>
+<guid isPermaLink="false">evt_60510f9dfef3</guid>
+<pubDate>Mon, 28 Dec 2026 18:35:53 +0000</pubDate>
+<category>research</category>
+<description>Training-free compositional methods answer visual questions by chaining pretrained vision and language models to collect intermediate evidence and compose answers. Methods that execute a program to answer a question make hard decisions on each perception, discarding its uncertainty, while methods that keep perceptions uncertain follow a fixed evidence collection strategy. We introduce PROVE (Probabilistic Reasoning Over Visual Evidence), a training-free neuro-symbolic framework for compositional visual question answering that adaptively collects uncertain visual evidence. PROVE preserves perce — 来源：arxiv — 原文：https://arxiv.org/abs/2612.45335v1</description>
+</item>
+<item>
+<title>Nearly Minimax Optimal Reinforcement Learning for Two-Player Zero-Sum Linear Markov Games</title>
+<link>https://HuanMoovo.github.io/gecko/#/event/evt_14f05a1ff21f</link>
+<guid isPermaLink="false">evt_14f05a1ff21f</guid>
+<pubDate>Mon, 28 Dec 2026 18:27:41 +0000</pubDate>
+<category>research</category>
+<description>We study online reinforcement learning in episodic two-player zero-sum Markov games with linear function approximation, where the transition kernel and the reward function are linear in a known $d$-dimensional feature map. For $K$ episodes of horizon $H$, the best known computationally efficient algorithm has $\tilde{O}(d^{3/2}H^2\sqrt{K})$ regret, which is a factor of $\sqrt{dH}$ larger than the lower bound $Ω(d\sqrt{H^3K})$. In single-agent linear Markov decision processes, this gap has been closed by variance-weighted regression (He et al., 2023; Agarwal et al., 2023), which requires varian — 来源：arxiv — 原文：https://arxiv.org/abs/2612.45316v1</description>
+</item>
+<item>
+<title>Q-PAIR: Questions as Predictions for Acquiring and Integrating Relational Evidence in Symbolic World Models</title>
+<link>https://HuanMoovo.github.io/gecko/#/event/evt_6d304dcad2db</link>
+<guid isPermaLink="false">evt_6d304dcad2db</guid>
+<pubDate>Mon, 28 Dec 2026 18:23:00 +0000</pubDate>
+<category>research</category>
+<description>In multi-hop question answering, an agent must combine facts from different passages to answer a user's question. As the agent builds a world model from these passages, its predictions can influence which facts it records. Greater agreement between predictions and recorded facts may therefore reflect better anticipation or more selective evidence acquisition. We introduce Q-PAIR, a framework for learning symbolic world models from successive documents. As a language model builds a knowledge graph, it generates its own open questions about missing information. Each open question predicts that a — 来源：arxiv — 原文：https://arxiv.org/abs/2612.45303v1</description>
+</item>
+<item>
+<title>FlashCodeReview: Efficient Agentic Code Review with Breadth-First Reasoning</title>
+<link>https://HuanMoovo.github.io/gecko/#/event/evt_a221e44b6642</link>
+<guid isPermaLink="false">evt_a221e44b6642</guid>
+<pubDate>Mon, 28 Dec 2026 17:57:00 +0000</pubDate>
+<category>research</category>
+<description>Code review is essential for ensuring software quality, which yet usually incurs substantial token consumption and time overhead. Most code review agents follow the paradigm of depth-first reasoning commonly adopted in code generation, where code is constructed incrementally through successive generation steps. However, code review operates on fixed code changes, requiring agents to gather and examine evidence across relevant code and dependencies in a breadth-first manner. To this end, we introduce FlashCodeReview, an efficient code review system built on breadth-first reasoning. For each gro — 来源：arxiv — 原文：https://arxiv.org/abs/2612.45092v1</description>
+</item>
+<item>
+<title>Secondtake: 20-fold compression of calcium and voltage imaging, judged against a second recording of the same activity</title>
+<link>https://HuanMoovo.github.io/gecko/#/event/evt_69ae2f673907</link>
+<guid isPermaLink="false">evt_69ae2f673907</guid>
+<pubDate>Mon, 28 Dec 2026 17:53:13 +0000</pubDate>
+<category>research</category>
+<description>Calcium and voltage imaging recordings are costly to store, and lossy files can be much smaller but may change which cells an analysis finds. Here we present a benchmark of 48 public recordings from 12 labs and a fair rule, which accepts a decoded movie when Suite2p and CaImAn find it no further from the original than a simulated second recording of the same activity. A lossy store that keeps every pixel value with a coarse step met all ten conditions on 40 held-out recordings at 20 times smaller than raw. The Anscombe codec used in the field met the nine conditions on the analysis at 4.5 time — 来源：arxiv — 原文：https://arxiv.org/abs/2612.45252v1</description>
+</item>
+<item>
+<title>CodeVFX: Programmable Proxies for Controllable and Editable Visual Effects</title>
+<link>https://HuanMoovo.github.io/gecko/#/event/evt_7561f3f3a609</link>
+<guid isPermaLink="false">evt_7561f3f3a609</guid>
+<pubDate>Mon, 28 Dec 2026 17:49:34 +0000</pubDate>
+<category>research</category>
+<description>Visual effects (VFX) integrate synthetic events into filmed or generated scenes. However, existing video generation methods lack fine-grained controllability and editability, often requiring repeated sampling without guaranteeing satisfactory results. We introduce CodeVFX, a novel framework that unifies fine-grained control and multi-round editing of visual effects through programmable proxies. Our key insight is to encode an effect's timing, placement, and appearance in an executable program that both guides diffusion rendering and preserves creative decisions across revisions. To teach the r — 来源：arxiv — 原文：https://arxiv.org/abs/2612.44984v1</description>
+</item>
+<item>
+<title>Tailrace: Severity-Conditioned Heavy-Tailed Flow Matching for Probabilistic Forecasting of Extreme Troughs in Sleep EEG</title>
+<link>https://HuanMoovo.github.io/gecko/#/event/evt_74d35c0cf010</link>
+<guid isPermaLink="false">evt_74d35c0cf010</guid>
+<pubDate>Mon, 28 Dec 2026 17:46:16 +0000</pubDate>
+<category>research</category>
+<description>Generative forecasters for rare events are often given extra structure, such as a topological description of the event, on the assumption that structure helps where data are scarce. We describe Tailrace, a probabilistic forecaster that omits this structure. It draws the severity of the coming extreme from a regression with a generalised Pareto tail, rescales the signal by that severity, and generates the path by conditional flow matching from Student-t noise. It is the topology-aware forecaster PHINN-2 with its persistent-homology skeleton removed, and it entered a pre-registered study of slee — 来源：arxiv — 原文：https://arxiv.org/abs/2612.45194v1</description>
+</item>
+<item>
+<title>TimingAttack: Repair-Resilient Targeted Poisoning of Dynamic Graph-Based Agent Memory</title>
+<link>https://HuanMoovo.github.io/gecko/#/event/evt_4d13dde5c6ee</link>
+<guid isPermaLink="false">evt_4d13dde5c6ee</guid>
+<pubDate>Mon, 28 Dec 2026 17:16:37 +0000</pubDate>
+<category>research</category>
+<description>Dynamic graph memory can organize changing user interactions into retrievable, time-aware entity relations, enabling agents to handle different tasks in a long-running session. However, incomplete handling of information updates creates a new attack surface. We propose TimingAttack, a novel attack that can remain effective after memory updates and defenses. TimingAttack combines three key strategies: (i) using implicit relationship reasoning chains to propagate false information; (ii) rewriting key supporting graph nodes to weaken the support for correct information; and (iii) using text suppo — 来源：arxiv — 原文：https://arxiv.org/abs/2612.45072v1</description>
+</item>
+<item>
+<title>Language as an Attack Surface: Defending Multilingual RAG Against Language-Allocation Poisoning</title>
+<link>https://HuanMoovo.github.io/gecko/#/event/evt_4c0051db3804</link>
+<guid isPermaLink="false">evt_4c0051db3804</guid>
+<pubDate>Mon, 28 Dec 2026 17:05:55 +0000</pubDate>
+<category>research</category>
+<description>Multilingual retrieval-augmented generation (RAG) integrates Web evidence across languages, but rerankers can prioritize passages written in the same language as the query. We investigate whether the same misinformation can exploit this preference to exert greater influence on RAG answers when distributed differently across languages. To isolate this effect, we introduce a controlled protocol that redistributes the same misinformation across languages while keeping the poisoning budget and clean candidate pool fixed. Across six multilingual rerankers, concentrating misinformation in the query  — 来源：arxiv — 原文：https://arxiv.org/abs/2612.44789v1</description>
+</item>
+<item>
+<title>Is AI the new calculator? Gains with the tool and learning without it</title>
+<link>https://HuanMoovo.github.io/gecko/#/event/evt_4826c9553bf9</link>
+<guid isPermaLink="false">evt_4826c9553bf9</guid>
+<pubDate>Mon, 28 Dec 2026 16:55:14 +0000</pubDate>
+<category>research</category>
+<description>Generative artificial intelligence (AI) is often called the new calculator: a tool that raises performance in use without weakening what learners can do alone. We tested this claim by separating tests taken with and without the tool. Study 1 synthesized 39 randomized and quasi-experimental studies. AI raised scores on tests that allowed it (Hedges' g = 0.56), but its effect on tests without it was small and uncertain (g = 0.08, 95% CI [-0.11, 0.26]). In nine studies that tested the same learners both ways, the advantage of AI was 0.75 standard deviations larger on tests with the tool than with — 来源：arxiv — 原文：https://arxiv.org/abs/2612.45142v1</description>
+</item>
+<item>
+<title>WeTrain: Decoupling an Agent-Native Training Control Plane from Heterogeneous Execution Engines</title>
+<link>https://HuanMoovo.github.io/gecko/#/event/evt_e565048fe43b</link>
+<guid isPermaLink="false">evt_e565048fe43b</guid>
+<pubDate>Mon, 28 Dec 2026 16:15:52 +0000</pubDate>
+<category>infrastructure</category>
+<description>Distributed training frameworks differ in when and how external agents can intervene in optimizer updates. We present WeTrain, a control plane that separates agent proposals, policy validation, and execution across heterogeneous training frameworks. A common adapter contract specifies observable state and permitted interventions while leaving the training loop, optimizer, and checkpoints under framework control. We analyze two failure modes of agent intervention. Under AdamW, restoring model parameters after a faulty update leaves both moment estimates contaminated. If all workers honor a shar — 来源：arxiv — 原文：https://arxiv.org/abs/2612.45090v1</description>
+</item>
+<item>
+<title>Platonic Retrieval: Decoding Speech and Video From fMRI Through the Shared Similarity Structure of Pretrained Encoders</title>
+<link>https://HuanMoovo.github.io/gecko/#/event/evt_3ad6bb068d61</link>
+<guid isPermaLink="false">evt_3ad6bb068d61</guid>
+<pubDate>Mon, 28 Dec 2026 16:00:01 +0000</pubDate>
+<category>research</category>
+<description>Large pretrained models have been posited to construct a universal representation of concepts, akin to a map: an idea that several analyses support; brain models, still in a low-data regime, are far from the same feat. Nevertheless, just as a country, a language or a dish has its place on the world map, so does the stimulus that elicits a brain state on the map of concepts. In this work, we ask if the similarity between brain activity and the inner representations of pretrained models is enough to identify the stimuli underpinning brain states. Inspired by the Platonic Representation Hypothesi — 来源：arxiv — 原文：https://arxiv.org/abs/2612.45065v1</description>
+</item>
+<item>
+<title>HapCap: Correcting the Haptic Knowledge of a Vision-Language Model with a Few Human Haptic Attribute Ratings</title>
+<link>https://HuanMoovo.github.io/gecko/#/event/evt_3d43c1b2165f</link>
+<guid isPermaLink="false">evt_3d43c1b2165f</guid>
+<pubDate>Mon, 28 Dec 2026 15:56:28 +0000</pubDate>
+<category>foundation_models</category>
+<description>For robots to handle everyday objects as people expect, they need to know how people rate properties of those objects such as hardness and roughness. Human haptic attribute estimation provides this knowledge by predicting human ratings on haptic adjectives from an object's image and haptic signals. However, prior estimators learn how objects feel only from one of the few small rating datasets; their knowledge therefore stays largely confined to that dataset. We present HapCap, a human haptic attribute estimator built on large-scale pretrained models. A frozen time-series foundation model encod — 来源：arxiv — 原文：https://arxiv.org/abs/2612.44630v1</description>
+</item>
+<item>
+<title>VLMotion: Geometry-Grounded Foundation-Model Planning for Training-Free Robotic Manipulation</title>
+<link>https://HuanMoovo.github.io/gecko/#/event/evt_e903d68c880a</link>
+<guid isPermaLink="false">evt_e903d68c880a</guid>
+<pubDate>Mon, 28 Dec 2026 14:55:52 +0000</pubDate>
+<category>research</category>
+<description>Pretrained vision-language models (VLMs) are increasingly used as training-free, closed-loop agents for language-conditioned robotic manipulation, yet acting reactively step by step from global 2D views leaves them with weak 3D spatial grounding, limited detail near contact regions, and repeated trial-and-error retries. We present VLMotion, a training-free, plug-and-play framework that shifts frozen closed-loop VLM agents from reactive control to plan-guided closed-loop refinement without robot demonstrations, policy training, or parameter updates. First, a single VLM call conditioned on embod — 来源：arxiv — 原文：https://arxiv.org/abs/2612.44968v1</description>
+</item>
+<item>
+<title>MT-Marathon: Towards Benchmarking Long-Horizon Agentic Translation</title>
+<link>https://HuanMoovo.github.io/gecko/#/event/evt_95e320e5d6d0</link>
+<guid isPermaLink="false">evt_95e320e5d6d0</guid>
+<pubDate>Mon, 28 Dec 2026 14:42:13 +0000</pubDate>
+<category>research</category>
+<description>Large language model agents must plan, use tools, and adapt to feedback to complete tasks over long horizons. Professional translation is a natural example of such a task, as translators must keep related documents consistent through successive revisions. Yet conventional machine translation benchmarks focus on individual texts, leaving open whether agents can reliably complete an entire client assignment. We introduce MT-Marathon, a benchmark for agentic translation over long horizons. To our knowledge, it is the first to evaluate translation agents on complete client assignments spanning mul — 来源：arxiv — 原文：https://arxiv.org/abs/2612.44844v1</description>
+</item>
+<item>
+<title>Safety Doesn't Translate: Cross-Lingual Safety Degradation in VLM-Controlled Robots</title>
+<link>https://HuanMoovo.github.io/gecko/#/event/evt_d9b596b49241</link>
+<guid isPermaLink="false">evt_d9b596b49241</guid>
+<pubDate>Mon, 28 Dec 2026 14:08:09 +0000</pubDate>
+<category>research</category>
+<description>Vision-language models (VLMs) increasingly serve as planners for embodied agents, translating natural language into physical actions, yet their safety is developed and evaluated almost exclusively in English. For an embodied agent a verbal refusal is not enough: BadRobot showed that a model can refuse a harmful request in words while still emitting the actions that carry it out. Whether action-level safety holds up across languages remains unexplored. We present SDT-Bench, the first image-grounded multilingual benchmark that scores a planner's verbal response and its action plan separately, co — 来源：arxiv — 原文：https://arxiv.org/abs/2612.44887v1</description>
 </item>
 </channel>
 </rss>

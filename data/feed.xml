@@ -5,8 +5,32 @@
 <link>https://HuanMoovo.github.io/gecko/</link>
 <description>AI 前沿情报聚合 · 事件追踪 · 趋势雷达 · 每日智能报告（中/英/日）</description>
 <language>zh-cn</language>
-<lastBuildDate>Wed, 30 Dec 2026 11:28:30 +0000</lastBuildDate>
+<lastBuildDate>Wed, 30 Dec 2026 18:55:08 +0000</lastBuildDate>
 <atom:link href="https://HuanMoovo.github.io/gecko/data/feed.xml" rel="self" type="application/rss+xml"/>
+<item>
+<title>Constraining dust composition through resolved polarized, scattering phase functions of debris disks using irregularly shaped grains: a glitterin application of HR 4796A</title>
+<link>https://HuanMoovo.github.io/gecko/#/event/evt_2011e13531eb</link>
+<guid isPermaLink="false">evt_2011e13531eb</guid>
+<pubDate>Wed, 30 Dec 2026 15:27:00 +0000</pubDate>
+<category>research</category>
+<description>The dust scattering phase function and its polarization of the debris disk around HR~4796A have been difficult to explain using spherical grains. We utilize glitterin, which is a neural network trained on scattering of irregularly shaped grains and systematically analyze the effects of the complex refractive index (n+ik) and size distribution. We model the phase functions Z11* at i'-band (lambda=762 nm) and z'-band (lambda=909 nm) observed with the Magellan extreme adaptive optics instrument (MagAO-X). We also incorporate the phase function at K1-band (2.05 um) and its linear polarization frac — 来源：qbitai · google_ai_blog · hackernews · arxiv · verge_ai · techcrunch_ai — 原文：https://arxiv.org/abs/2612.45760v1</description>
+</item>
+<item>
+<title>From first sign-in to working app: AWS Quick User Group – Bengaluru</title>
+<link>https://HuanMoovo.github.io/gecko/#/event/evt_b24021b6f9c8</link>
+<guid isPermaLink="false">evt_b24021b6f9c8</guid>
+<pubDate>Wed, 30 Dec 2026 16:30:52 +0000</pubDate>
+<category>agents</category>
+<description>Recap of the first AWS Quick User Group meetup in India and the APAC region, held in Bengaluru on October 13, 2026. Ninety-nine attendees, most seeing agentic AI for the first time, each built a working app in one afternoon. See how a consultant uses AWS Quick each week, what beginners built, and how to start with the free web version and the self-paced workshop. — 来源：aws_ml · arxiv · github — 原文：https://aws.amazon.com/blogs/machine-learning/from-first-sign-in-to-working-app-aws-quick-user-group-bengaluru/</description>
+</item>
+<item>
+<title>Dropbox transforms product launch process with AWS Quick</title>
+<link>https://HuanMoovo.github.io/gecko/#/event/evt_eaefe5acd51a</link>
+<guid isPermaLink="false">evt_eaefe5acd51a</guid>
+<pubDate>Wed, 30 Dec 2026 16:32:47 +0000</pubDate>
+<category>industry</category>
+<description>Learn how Dropbox used AWS Quick to automate product launch readiness. The Launch Readiness Content Orchestration Platform (LRCOP) replaces a 40-hour manual process of compiling release notes, FAQs, and support guides from more than 20 systems with an AI pipeline built on AWS Quick Flows and Knowledge Bases that non-technical teams own. — 来源：aws_ml — 原文：https://aws.amazon.com/blogs/machine-learning/dropbox-transforms-product-launch-process-with-aws-quick/</description>
+</item>
 <item>
 <title>Google pulls yet another Pixel AI feature that it hyped at launch</title>
 <link>https://HuanMoovo.github.io/gecko/#/event/evt_1710eb37c656</link>
@@ -16,20 +40,28 @@
 <description>After making its debut on the Pixel 10 last year, Google is now scrapping the Camera Coach feature that's designed to help you take better photos. In an email sent to Pixel users, Google says Camera Coach will be automatically removed from the Camera app on Pixel 10 and Pixel 11 devices on January 31st, […] — 来源：google_ai_blog · verge_ai · hackernews — 原文：https://www.theverge.com/tech/1063485/google-pixel-ai-removes-camera-coach-feature</description>
 </item>
 <item>
-<title>Discovering explicit mechanics formulations with agentic AI</title>
-<link>https://HuanMoovo.github.io/gecko/#/event/evt_b24021b6f9c8</link>
-<guid isPermaLink="false">evt_b24021b6f9c8</guid>
-<pubDate>Wed, 30 Dec 2026 01:55:32 +0000</pubDate>
-<category>agents</category>
-<description>Discovering explicit formulations in mechanics requires determining which physical mechanisms govern a response and how to represent their interactions mathematically. This work investigates whether artificial intelligence (AI) agents can undertake these scientific tasks across eight diverse mechanics problems through a common process of inquiry. Drawing on established domain knowledge and high-fidelity numerical evidence, the agents autonomously conduct controlled numerical experiments to diagnose omitted mechanisms, derive distinct mathematical formulations ranging from analytical relations  — 来源：aws_ml · arxiv · github — 原文：https://arxiv.org/abs/2612.46805v1</description>
-</item>
-<item>
-<title>chatrlabs/Qwen-Image-2.1-Uncensored-Omni-Quantized</title>
+<title>Qwen-Image-3.5</title>
 <link>https://HuanMoovo.github.io/gecko/#/event/evt_7e8ec09429d0</link>
 <guid isPermaLink="false">evt_7e8ec09429d0</guid>
 <pubDate>Wed, 30 Dec 2026 11:12:56 +0000</pubDate>
+<category>industry</category>
+<description>来源：huggingface · hackernews — 原文：https://qwen.ai/blog?id=qwen-image-3.5</description>
+</item>
+<item>
+<title>AtomicChat/GLM-5.4-Uncensored-GSQ-RCO-GGUF</title>
+<link>https://HuanMoovo.github.io/gecko/#/event/evt_0035c967c7f3</link>
+<guid isPermaLink="false">evt_0035c967c7f3</guid>
+<pubDate>Wed, 30 Dec 2026 15:43:18 +0000</pubDate>
 <category>open_source</category>
-<description>Hugging Face 模型 · text-to-image · 下载 2,014,293 · 收藏 2,629 — 来源：huggingface — 原文：https://huggingface.co/chatrlabs/Qwen-Image-2.1-Uncensored-Omni-Quantized</description>
+<description>Hugging Face 模型 · text-generation · 下载 92,947 · 收藏 338 — 来源：huggingface — 原文：https://huggingface.co/AtomicChat/GLM-5.4-Uncensored-GSQ-RCO-GGUF</description>
+</item>
+<item>
+<title>AfriCC: A Community-Seeded, Quality-Filtered Common Crawl Corpus for 254 African Languages</title>
+<link>https://HuanMoovo.github.io/gecko/#/event/evt_674dbfc108e9</link>
+<guid isPermaLink="false">evt_674dbfc108e9</guid>
+<pubDate>Wed, 30 Dec 2026 00:15:49 +0000</pubDate>
+<category>research</category>
+<description>Most African languages have little or no text in web corpora. Where there is text, the pages are few, spread over many small websites, and often mislabelled by the language identification (LID) models used to build general crawls. To address this, we invited speakers of African languages to provide the addresses of websites that publish in their languages. Sixty-seven contributors from 18 countries supplied 737 URLs, and Common Crawl used 686 of them as seeds, returning an index of 28.75M pages on the hosts that the seed hosts link to. After filtering on URL metadata, we labelled the fetched p — 来源：techcrunch_ai · hackernews · arxiv — 原文：https://arxiv.org/abs/2612.46969v1</description>
 </item>
 <item>
 <title>[Dataset] nvidia/simready-central-library</title>
@@ -40,12 +72,52 @@
 <description>Hugging Face 数据集 · 下载 35,576 · 收藏 637 — 来源：techcrunch_ai · huggingface — 原文：https://huggingface.co/datasets/nvidia/simready-central-library</description>
 </item>
 <item>
-<title>60 of our biggest announcements in 2026</title>
-<link>https://HuanMoovo.github.io/gecko/#/event/evt_2011e13531eb</link>
-<guid isPermaLink="false">evt_2011e13531eb</guid>
-<pubDate>Tue, 29 Dec 2026 15:00:00 +0000</pubDate>
-<category>foundation_models</category>
-<description>A month-by-month timeline of 60 of our top Google AI launches in 2026, including Gemini 4, Gemini Omni, Pixel 11, and more. — 来源：qbitai · google_ai_blog · hackernews — 原文：https://blog.google/innovation-and-ai/technology/ai/google-announcements-recap-2026/</description>
+<title>国产GPU高光时刻：这片晶圆，纯国产的！</title>
+<link>https://HuanMoovo.github.io/gecko/#/event/evt_3cd06eb94c9c</link>
+<guid isPermaLink="false">evt_3cd06eb94c9c</guid>
+<pubDate>Wed, 30 Dec 2026 11:51:56 +0000</pubDate>
+<category>infrastructure</category>
+<description>10余款新品齐发，开发者突破100万 — 来源：hackernews · qbitai — 原文：https://www.qbitai.com/2026/12/520127.html</description>
+</item>
+<item>
+<title>EverWorld/EverWorld-Omni-1.0-ComfyUI</title>
+<link>https://HuanMoovo.github.io/gecko/#/event/evt_e42863d5d7d2</link>
+<guid isPermaLink="false">evt_e42863d5d7d2</guid>
+<pubDate>Wed, 30 Dec 2026 04:50:54 +0000</pubDate>
+<category>open_source</category>
+<description>Hugging Face 模型 · image-text-to-video · 下载 145,047 · 收藏 125 — 来源：huggingface — 原文：https://huggingface.co/EverWorld/EverWorld-Omni-1.0-ComfyUI</description>
+</item>
+<item>
+<title>Stochastic Geometric-Based Modeling for Partial Offloading Task Computing in Edge-AI Systems</title>
+<link>https://HuanMoovo.github.io/gecko/#/event/evt_e3ed796d4381</link>
+<guid isPermaLink="false">evt_e3ed796d4381</guid>
+<pubDate>Tue, 29 Dec 2026 18:25:06 +0000</pubDate>
+<category>research</category>
+<description>This paper proposes a cooperative framework for resource allocation in multi-access edge computing (MEC) under a partial task offloading setting, addressing the joint challenges of learning performance and system efficiency in heterogeneous edge environments. In the proposed architecture, selected users act as edge servers (SEs) that collaboratively assist others alongside a central server (CS). A joint optimization problem is formulated to integrate model training with resource allocation while accounting for data freshness and spatial correlation among user tasks. The correlation-aware formu — 来源：arxiv · verge_ai — 原文：https://arxiv.org/abs/2612.47113v1</description>
+</item>
+<item>
+<title>When Is Branching Structure Learnable? Detection and Assignment Thresholds from Sparse Longitudinal Data</title>
+<link>https://HuanMoovo.github.io/gecko/#/event/evt_f775a3644901</link>
+<guid isPermaLink="false">evt_f775a3644901</guid>
+<pubDate>Tue, 29 Dec 2026 17:48:57 +0000</pubDate>
+<category>research</category>
+<description>Many sequential processes share an early course and then split into distinct branches. Algorithms that learn such branching structure are widely used, but it is not known how much data they need, or when a learned split could have been told apart from a single unbranched course. We answer this in the setting where each observation's position along the progression (its progression time) is known. We show that a matched-filter summary loses no information, so that the timing of observations matters only through a single per-unit exposure $R$, and the problem is governed by the signal-to-noise ra — 来源：aws_ml · arxiv — 原文：https://arxiv.org/abs/2612.47037v1</description>
+</item>
+<item>
+<title>LLMs Propose, Data Decide: Separating Language-Guided Proposal from Data-Grounded Verification in Equation Discovery</title>
+<link>https://HuanMoovo.github.io/gecko/#/event/evt_ffbca88e2857</link>
+<guid isPermaLink="false">evt_ffbca88e2857</guid>
+<pubDate>Tue, 29 Dec 2026 20:24:35 +0000</pubDate>
+<category>research</category>
+<description>Large language models (LLMs) are increasingly used in symbolic regression to propose equations from scientific text and observations. Nevertheless, proposing and fitting candidates is only half the task: a system must also decide when the data justify accepting an equation and ending the search. Existing systems rely on either global average-error thresholds, which ignore how error tolerances vary across equations and observations, or LLM self-judgment, which varies across models and can accept wrong equations. We introduce SR-Cert, a framework separating language-guided proposal from numerica — 来源：github · arxiv · simonwillison — 原文：https://arxiv.org/abs/2612.46862v1</description>
+</item>
+<item>
+<title>Region-Weighted Full-Volume 3D Regression for Medical Image Translation Across Contrast, Modality, and Sequence</title>
+<link>https://HuanMoovo.github.io/gecko/#/event/evt_4f46fbdb55c4</link>
+<guid isPermaLink="false">evt_4f46fbdb55c4</guid>
+<pubDate>Tue, 29 Dec 2026 14:33:56 +0000</pubDate>
+<category>research</category>
+<description>Despite recent advances in medical image translation, achieving consistent performance across different imaging tasks and anatomical regions remains a major challenge. While diffusion models have become a leading approach to medical image synthesis, we investigate whether a single, simpler framework can achieve better synthesis accuracy and downstream segmentation performance across diverse medical image translation tasks without task-specific modifications. We propose a region-weighted 3D framework for medical image translation, designed to accommodate diverse translation tasks, including con — 来源：github · hackernews · arxiv — 原文：https://arxiv.org/abs/2612.46702v1</description>
 </item>
 <item>
 <title>facebook/stem-fission</title>
@@ -64,6 +136,22 @@
 <description>Coding agents increasingly run unattended, with no human present to complete a browser sign-in. This post shows how to give each agent its own short-lived, revocable machine identity and governed access to models through Amazon Bedrock AgentCore gateway inference targets, using the OAuth 2.0 client credentials grant. — 来源：aws_ml — 原文：https://aws.amazon.com/blogs/machine-learning/no-human-no-browser-no-problem-governed-model-access-with-amazon-bedrock-agentcore/</description>
 </item>
 <item>
+<title>这款空间相机抢先打入硅谷供应链，数据荒有解了！</title>
+<link>https://HuanMoovo.github.io/gecko/#/event/evt_0f428416a3bb</link>
+<guid isPermaLink="false">evt_0f428416a3bb</guid>
+<pubDate>Wed, 30 Dec 2026 13:32:06 +0000</pubDate>
+<category>industry</category>
+<description>鸡蛋大小，5毫米精度，30米测距不衰减 — 来源：qbitai — 原文：https://www.qbitai.com/2026/12/520243.html</description>
+</item>
+<item>
+<title>After the First Misread: Local Error Propagation in Rewritable Associative Memory</title>
+<link>https://HuanMoovo.github.io/gecko/#/event/evt_8618b92c0e47</link>
+<guid isPermaLink="false">evt_8618b92c0e47</guid>
+<pubDate>Tue, 29 Dec 2026 18:26:11 +0000</pubDate>
+<category>research</category>
+<description>When an associative memory overwrites a value, it may have to retrieve the old value to subtract it. A wrong prediction then changes what the memory will read next. We study a single matrix storing $\lfloor d^2/(54\log d)\rfloor$ random keys with $d$ random codewords under uniform random overwrites. Although the fraction of misclassified keys stays vanishingly small over a common superpolynomial horizon with high probability, hard subtraction incurs $Θ(d)$ expected errors on the first misread key's next $d$ visits. A first error within $d^5$ edits is rare at this load. Two signed rules use ano — 来源：hackernews · arxiv — 原文：https://arxiv.org/abs/2612.46963v1</description>
+</item>
+<item>
 <title>Alissonerdx/MAGI-2-ComfyUI</title>
 <link>https://HuanMoovo.github.io/gecko/#/event/evt_f35a1a65b163</link>
 <guid isPermaLink="false">evt_f35a1a65b163</guid>
@@ -72,12 +160,44 @@
 <description>Hugging Face 模型 · text-to-video · 下载 0 · 收藏 129 — 来源：huggingface — 原文：https://huggingface.co/Alissonerdx/MAGI-2-ComfyUI</description>
 </item>
 <item>
-<title>Meta has been selling a sunny story about AI, but in private, its chief AI officer painted a different picture</title>
-<link>https://HuanMoovo.github.io/gecko/#/event/evt_674dbfc108e9</link>
-<guid isPermaLink="false">evt_674dbfc108e9</guid>
-<pubDate>Wed, 30 Dec 2026 00:15:49 +0000</pubDate>
+<title>Nvidia funded an explosion of AI companies — now it might leave them hanging</title>
+<link>https://HuanMoovo.github.io/gecko/#/event/evt_9821530a95ee</link>
+<guid isPermaLink="false">evt_9821530a95ee</guid>
+<pubDate>Wed, 30 Dec 2026 13:00:00 +0000</pubDate>
+<category>infrastructure</category>
+<description>Neoclouds, the companies that buy Nvidia chips and rent the compute to companies developing and running AI models, are poised for a tumultuous 2027. The industry was built with a great deal of support from Nvidia. The chipmaker has invested in neoclouds such as CoreWeave, Crusoe, Lambda, Nebius, Nscale, GMI Cloud, Volta, and IREN, among […] — 来源：verge_ai — 原文：https://www.theverge.com/ai-artificial-intelligence/1063028/nvidia-neocloud-coreweave-financing</description>
+</item>
+<item>
+<title>The year AI hacked it all</title>
+<link>https://HuanMoovo.github.io/gecko/#/event/evt_040b37c7df04</link>
+<guid isPermaLink="false">evt_040b37c7df04</guid>
+<pubDate>Wed, 30 Dec 2026 12:00:00 +0000</pubDate>
 <category>industry</category>
-<description>If you think anything is private anymore, ask Alexandr Wang how his day is going. — 来源：techcrunch_ai · hackernews — 原文：https://techcrunch.com/2026/12/29/meta-has-been-selling-a-sunny-story-about-ai-but-in-private-its-chief-ai-officer-painted-a-different-picture/</description>
+<description>2026 was the year of fibermaxxing, Robert Pattinson's omnipresence, and the Knicks' historic championship run. It was also, undoubtedly, the year of AI security disasters - and the people trying to stop them. Starting in April, AI cybersecurity hiccups came fast and furious, with a new headline or disclosure every month, if not every week […] — 来源：verge_ai — 原文：https://www.theverge.com/ai-artificial-intelligence/1061417/ai-security-hugging-face-openai-anthropic</description>
+</item>
+<item>
+<title>PwP: Panoramas without Panoramas: Camera-Controlled 360$^\circ$ Video from Any View via Perspective-Only Adaptation</title>
+<link>https://HuanMoovo.github.io/gecko/#/event/evt_c66888541306</link>
+<guid isPermaLink="false">evt_c66888541306</guid>
+<pubDate>Tue, 29 Dec 2026 17:28:34 +0000</pubDate>
+<category>research</category>
+<description>Though diffusion models can generate 360$^\circ$ equirectangular projection (ERP) videos, adapting them to specific target domains, such as driving scenes, remains challenging due to the scarcity of 360$^\circ$ ERP videos in such domains, whereas calibrated perspective multi-view videos are abundant. We introduce PwP, a two-stage framework for 360$^\circ$ video generation that adapts to a target domain without complete target-domain panoramas. Stage I learns a panoramic prior from curated general-domain 360$^\circ$ videos and trains the model to generate complete ERP videos from partial initia — 来源：github · hackernews · arxiv — 原文：https://arxiv.org/abs/2612.46997v1</description>
+</item>
+<item>
+<title>A Living Bibliography of Learning Classifier Systems</title>
+<link>https://HuanMoovo.github.io/gecko/#/event/evt_06270a9fe0c3</link>
+<guid isPermaLink="false">evt_06270a9fe0c3</guid>
+<pubDate>Tue, 29 Dec 2026 18:27:17 +0000</pubDate>
+<category>research</category>
+<description>The most extensive earlier bibliography of learning classifier systems (LCSs) covers publications up to 2014. Subsequent reviews have largely concentrated on particular research topics or short periods. We present a living bibliography of LCSs intended to cover the field from its origins to the present day. The 25 earlier bibliographies and reviews that we examined list 1,209 distinct LCS-related publications. Bibliographic databases were also searched, citations were followed and authors' publication lists were checked. The search strategy, eligibility criteria and record selection process ar — 来源：hackernews · arxiv — 原文：https://arxiv.org/abs/2612.45482v1</description>
+</item>
+<item>
+<title>speridlabs/mundus-dev</title>
+<link>https://HuanMoovo.github.io/gecko/#/event/evt_451bcbe78cd0</link>
+<guid isPermaLink="false">evt_451bcbe78cd0</guid>
+<pubDate>Tue, 29 Dec 2026 20:10:54 +0000</pubDate>
+<category>open_source</category>
+<description>Hugging Face 模型 · image-to-3d · 下载 0 · 收藏 87 — 来源：huggingface — 原文：https://huggingface.co/speridlabs/mundus-dev</description>
 </item>
 <item>
 <title>元点机器人达成全球首个5000台消费级人形机器人量产交付，全球首度开放消费级人形机器人量产工厂</title>
@@ -86,6 +206,22 @@
 <pubDate>Wed, 30 Dec 2026 10:13:28 +0000</pubDate>
 <category>robotics</category>
 <description>12 月 29 日，乐享科技旗下元点机器人在苏州举行M1人形机器人5000台量产下线交付仪式 — 来源：qbitai — 原文：https://www.qbitai.com/2026/12/520116.html</description>
+</item>
+<item>
+<title>PreciseGen: Enabling Precise Image Generation and Editing in Unified Multimodal Models</title>
+<link>https://HuanMoovo.github.io/gecko/#/event/evt_7d3b6aa2195a</link>
+<guid isPermaLink="false">evt_7d3b6aa2195a</guid>
+<pubDate>Tue, 29 Dec 2026 18:59:57 +0000</pubDate>
+<category>research</category>
+<description>Existing unified multimodal models (UMMs) struggle with fine-grained image generation and editing, such as multi-object composition and precise spatial manipulation. This limitation mainly stems from an internal capability disconnect: although the understanding tower exhibits strong visual grounding and planning, UMMs lack an effective mechanism to transfer these priors to the generation tower for precise synthesis. To bridge this gap, we propose PreciseGen, a Plan-and-Execute framework where the understanding tower constructs an explicit object-level plan of bounding box coordinates and capti — 来源：arxiv — 原文：https://arxiv.org/abs/2612.47191v1</description>
+</item>
+<item>
+<title>Toner: Improving Muon and AdamW with Input Geometry</title>
+<link>https://HuanMoovo.github.io/gecko/#/event/evt_7e50351c26fb</link>
+<guid isPermaLink="false">evt_7e50351c26fb</guid>
+<pubDate>Tue, 29 Dec 2026 18:55:38 +0000</pubDate>
+<category>research</category>
+<description>In transformers, layer inputs are strongly anisotropic: they have much larger components along a few directions than along the rest. Yet standard pretraining optimizers such as Muon and AdamW do not explicitly account for this input geometry. We introduce Toner, a lightweight preconditioning rule that uses each layer's running input second moment to construct updates in transformed coordinates where layer inputs are better conditioned and map them back to the original weights. Applied to Muon (MuonT), this places inverse powers of the input second moment before and after orthogonalization, pai — 来源：arxiv — 原文：https://arxiv.org/abs/2612.47176v1</description>
 </item>
 <item>
 <title>Imagine a World with an Evolving Panoramic Memory</title>
@@ -120,36 +256,28 @@
 <description>For a finite training set, the exact field of conditional flow matching, which networks approximate, memorises: its deterministic flow returns training examples almost surely. Which modifications of this field, by label noise, classifier-free guidance or compositional generation, move its endpoints off the training set? If every combined field gives all training examples positive weight, as under Gaussian label noise, then fixed positive mixtures and fixed affine combinations of two fields, guidance included, only change how often each example is returned; if a trained sampler copies less unde — 来源：arxiv — 原文：https://arxiv.org/abs/2612.47173v1</description>
 </item>
 <item>
-<title>Toner: Improving Muon and AdamW with Input Geometry</title>
-<link>https://HuanMoovo.github.io/gecko/#/event/evt_7e50351c26fb</link>
-<guid isPermaLink="false">evt_7e50351c26fb</guid>
-<pubDate>Tue, 29 Dec 2026 18:55:38 +0000</pubDate>
-<category>research</category>
-<description>In transformers, layer inputs are strongly anisotropic: they have much larger components along a few directions than along the rest. Yet standard pretraining optimizers such as Muon and AdamW do not explicitly account for this input geometry. We introduce Toner, a lightweight preconditioning rule that uses each layer's running input second moment to construct updates in transformed coordinates where layer inputs are better conditioned and map them back to the original weights. Applied to Muon (MuonT), this places inverse powers of the input second moment before and after orthogonalization, pai — 来源：arxiv — 原文：https://arxiv.org/abs/2612.47176v1</description>
-</item>
-<item>
-<title>Selection Regret: Validating Automatic Evaluators for Robot Policies</title>
-<link>https://HuanMoovo.github.io/gecko/#/event/evt_d27c3f266fc7</link>
-<guid isPermaLink="false">evt_d27c3f266fc7</guid>
-<pubDate>Tue, 29 Dec 2026 18:53:44 +0000</pubDate>
-<category>research</category>
-<description>Automatic evaluators choose which robot policy to deploy, yet they are validated by rank correlation with real-robot success over three to eight policies. A rank correlation does not say whether the evaluator's top pick is the best policy or what a wrong pick costs. We introduce a decision-level audit. It reports the pick, its selection regret (how much worse the pick is than the best policy under a human reference), and the uncertainty of both the regret and the reference. We apply it to eight open-weight evaluator configurations on two real-robot benchmarks. On ArmnetBench, two evaluators wh — 来源：arxiv — 原文：https://arxiv.org/abs/2612.47170v1</description>
-</item>
-<item>
-<title>Poisson Limits of Bernoulli Bandits</title>
-<link>https://HuanMoovo.github.io/gecko/#/event/evt_640c757301d2</link>
-<guid isPermaLink="false">evt_640c757301d2</guid>
-<pubDate>Tue, 29 Dec 2026 18:52:23 +0000</pubDate>
-<category>research</category>
-<description>We study Bernoulli bandits in the ``hard luck'' parameter regime, where the success probabilities are small across actions and contexts, and the time horizon scales inversely with the success probability level. In this regime, we show that the process-level dynamics of a broad class of randomized policies in a discrete-time Bernoulli bandit can be approximated by those of corresponding policies in a continuous-time Poisson bandit. In the limiting model, cumulative reward is driven by Poisson processes associated with possible action and context pairs, each with an unknown success rate per unit — 来源：arxiv — 原文：https://arxiv.org/abs/2612.47167v1</description>
-</item>
-<item>
 <title>WoRV-0: Native Robot Control with Memory and Reasoning from Simulated Demonstrations</title>
 <link>https://HuanMoovo.github.io/gecko/#/event/evt_639d88995af8</link>
 <guid isPermaLink="false">evt_639d88995af8</guid>
 <pubDate>Tue, 29 Dec 2026 18:51:40 +0000</pubDate>
 <category>foundation_models</category>
 <description>Frontier vision-language models (VLMs) can control robots through their native text interface even on tasks that require memory and reasoning. On RoboMME, zero-shot success reaches 92.1% for GPT-6 Astra but only 2.6-18.5% for the three open-weight robot control VLMs we evaluate. We introduce WoRV-0, a compact 9B VLM trained in simulation to remember, reason and act. It remembers evidence that is no longer visible, infers rules from the outcomes of its actions and controls the robot through Adaptive Keypose, a text-based action representation that specifies how to move and when to request feedb — 来源：arxiv — 原文：https://arxiv.org/abs/2612.47164v1</description>
+</item>
+<item>
+<title>StreamingR2V: Towards Long and Interactive Reference-to-Video Generation</title>
+<link>https://HuanMoovo.github.io/gecko/#/event/evt_d27c3f266fc7</link>
+<guid isPermaLink="false">evt_d27c3f266fc7</guid>
+<pubDate>Tue, 29 Dec 2026 18:53:44 +0000</pubDate>
+<category>research</category>
+<description>Reference-to-video (R2V) generation renders user-specified subjects faithfully, but only within a short clip whose reference set is fixed before generation begins. In practice, however, subjects often enter or leave partway through a shot, and users need interactive control over the cast as the video unfolds over a long horizon. We therefore extend R2V to Streaming Reference-to-Video (SR2V), which keeps the horizon open and lets references be added or removed as generation proceeds, and identify two challenges that both peak at the moment of interaction. First, history frames carry the identit — 来源：arxiv — 原文：https://arxiv.org/abs/2612.46912v1</description>
+</item>
+<item>
+<title>Before or After the Last Recurrent Update? Supervised Answer Interfaces on a Permutation Task</title>
+<link>https://HuanMoovo.github.io/gecko/#/event/evt_640c757301d2</link>
+<guid isPermaLink="false">evt_640c757301d2</guid>
+<pubDate>Tue, 29 Dec 2026 18:54:39 +0000</pubDate>
+<category>research</category>
+<description>We study whether an intermediate answer can support terminal prediction when an additional recurrent transition performs poorly. We freeze recurrent multilayer perceptrons trained to execute three operations on ten-bit strings and fit separate fourth-answer decoders. When both decoders receive the same final operation demonstration and have the same architecture, decoding from the third instead of fourth state improves mean accuracy by 26-39 percentage points on two held-out sequence groups in two partitions. An initial equal-access test and a fresh crossed-seed confirmation both miss their pr — 来源：arxiv — 原文：https://arxiv.org/abs/2612.46838v1</description>
 </item>
 <item>
 <title>Federated Multimodal Learning for Multilabel Thoracic Disease Classification with LLaVA-Med</title>
@@ -216,6 +344,22 @@
 <description>Large Language Models (LLMs) are widely used for distributed inference, where separate instances of the model, each serving their own users, such as LLM-powered devices across a hospital's wards or agents from a multi-agent system. Ideally, each of these instances needs safety guardrails trained centrally on labelled data. However, these data are often inaccessible across deployments due to privacy and data-sharing constraints and dedicated guard models are often too large to run alongside small, locally deployed models. Hence, this paper presents Federated Inference Guardrail (FIG), a framewo — 来源：arxiv — 原文：https://arxiv.org/abs/2612.47121v1</description>
 </item>
 <item>
+<title>Generalisation of monocular altitude estimation from nadir UAV images across flight sessions: an evaluation with laser rangefinder labels</title>
+<link>https://HuanMoovo.github.io/gecko/#/event/evt_099c36b51a1a</link>
+<guid isPermaLink="false">evt_099c36b51a1a</guid>
+<pubDate>Tue, 29 Dec 2026 18:28:28 +0000</pubDate>
+<category>research</category>
+<description>A single nadir image could give an unmanned aerial vehicle its height above the surface, but published accuracies mostly come from the flights used for training. We collected 20,640 images in 18 flight sessions over Cappadocia, Türkiye, labelled them with the on-board laser rangefinder and tested a vision transformer on sessions excluded from training. At new places in familiar sessions its mean absolute percentage error is 7.4%, against 47.8% for a constant set to the training median. On eight unseen sessions near 300 m the error is 9.5-11.1% and the constant is better (7.5-8.0%); adding thre — 来源：arxiv — 原文：https://arxiv.org/abs/2612.47123v1</description>
+</item>
+<item>
+<title>Widening Mathematics: On the Two Foci of Mathematics in the Age of AI</title>
+<link>https://HuanMoovo.github.io/gecko/#/event/evt_d78c44590781</link>
+<guid isPermaLink="false">evt_d78c44590781</guid>
+<pubDate>Tue, 29 Dec 2026 18:23:06 +0000</pubDate>
+<category>research</category>
+<description>It seems that a new pattern has been settling in mathematics: results obtained with AI models are announced together with a formal version for proof assistants, while academics and experts struggle reading the proofs and understanding them. Terence Tao describes this as a transition from scarcity to abundance of proofs. The ensuing debates - whether technical, institutional or epistemological - mostly seek new shared values and practices, while barely touching a prior unexpressed question: what mathematics is. We suggest thinking of mathematics as an ellipse with two foci. One focus, productio — 来源：arxiv — 原文：https://arxiv.org/abs/2612.47111v1</description>
+</item>
+<item>
 <title>Extraction of Adverse Drug Events Using Knowledge-enhanced Transformer-based Models</title>
 <link>https://HuanMoovo.github.io/gecko/#/event/evt_51f88d840adb</link>
 <guid isPermaLink="false">evt_51f88d840adb</guid>
@@ -230,6 +374,14 @@
 <pubDate>Tue, 29 Dec 2026 18:18:49 +0000</pubDate>
 <category>infrastructure</category>
 <description>Computer-use agents (CUAs) alternate between multimodal LLM calls and post-action waits for the graphical interface to update. Existing CUAs generate repetitive outputs during decoding and rely on fixed post-action delays, making them inefficient and leaving the GPU underutilized. To address these bottlenecks, we introduce EchoCUA, a lossless acceleration system that reuses earlier responses to accelerate decoding and repurposes post-action waits for speculative early inference. During decoding, EchoCUA merges candidate continuations retrieved from earlier responses with those from a lightweig — 来源：arxiv — 原文：https://arxiv.org/abs/2612.47105v1</description>
+</item>
+<item>
+<title>Interpretable and Efficient Equivariant State Representations for Locomotion Policies</title>
+<link>https://HuanMoovo.github.io/gecko/#/event/evt_e03e1bddb8ec</link>
+<guid isPermaLink="false">evt_e03e1bddb8ec</guid>
+<pubDate>Tue, 29 Dec 2026 18:15:40 +0000</pubDate>
+<category>research</category>
+<description>Reinforcement learning (RL) is a powerful tool for legged robot control, but suffers from a limited ability to generalize to task variations and a need for large amounts of data to achieve acceptable performance. Contemporary attempts to address these concerns often add extra complexity to the RL algorithm, which increases training time. In this work, we propose eRFFKooP, which employs fixed equivariant random Fourier features and closed-form Koopman approximation to reduce the number of samples and time required to train a successful policy. We accompany this framework with theoretical bounds — 来源：arxiv — 原文：https://arxiv.org/abs/2612.46728v1</description>
 </item>
 <item>
 <title>MixWorld: Sim-and-Real Co-Training for Robotic World Models</title>
@@ -254,158 +406,6 @@
 <pubDate>Tue, 29 Dec 2026 18:09:46 +0000</pubDate>
 <category>research</category>
 <description>A true fact about the wrong entity can steer a transformer toward a wrong answer. We study this failure in a controlled two-step reasoning task that composes two independent random functions. The first maps the queried entity to an intermediate value, and the second maps this value to the final answer. An optional suggestion in the prompt proposes the intermediate value. We call a true first-step relation about another entity that matches an incorrect suggestion a false witness. Our equal-function test changes whether this relation is present while preserving every entity's correct final answe — 来源：arxiv — 原文：https://arxiv.org/abs/2612.47085v1</description>
-</item>
-<item>
-<title>Rethinking Evaluation Awareness in LLMs: What are we Measuring?</title>
-<link>https://HuanMoovo.github.io/gecko/#/event/evt_34f550be00b7</link>
-<guid isPermaLink="false">evt_34f550be00b7</guid>
-<pubDate>Tue, 29 Dec 2026 18:08:07 +0000</pubDate>
-<category>research</category>
-<description>Large language models can often recognise when they are being evaluated and deceptively `hide' their capabilities, undermining human oversight. Recent work monitors and steers this evaluation awareness (EA) with standard interpretability tools. However, such tools are only useful if EA benchmarks capture a representation that is disentangled from input confounds such as prompt register, concentrated for easy control, shared across benchmarks to generalise to unfamiliar environments, and causally used by the model. We test this against register controls, which mimic the benchmarks' surface cont — 来源：arxiv — 原文：https://arxiv.org/abs/2612.47083v1</description>
-</item>
-<item>
-<title>Discovering Efficient Formulas from Code World Models</title>
-<link>https://HuanMoovo.github.io/gecko/#/event/evt_529a0e7f76c3</link>
-<guid isPermaLink="false">evt_529a0e7f76c3</guid>
-<pubDate>Tue, 29 Dec 2026 17:59:47 +0000</pubDate>
-<category>research</category>
-<description>Frontier coding agents increasingly build interactive three-dimensional worlds, games, and procedural videos as standalone single-file HTML programs in Three.js, WebGL2, and OpenGL Shading Language (GLSL). Without external asset files or precomputed lookup textures, these world modeling codes simulate classical, quantum, and relativistic physical laws directly at runtime. Yet when closed-form expressions are unknown or unstable in single-precision shaders, coding models fall back to coarse numerical loops such as Newton iteration, Riemann quadrature, and fixed-step trajectory integration. Thes — 来源：arxiv — 原文：https://arxiv.org/abs/2612.47064v1</description>
-</item>
-<item>
-<title>FlipBack: Self-Cued Back-and-Forth Reading for Long-Context Understanding</title>
-<link>https://HuanMoovo.github.io/gecko/#/event/evt_9c00ffe0d40e</link>
-<guid isPermaLink="false">evt_9c00ffe0d40e</guid>
-<pubDate>Tue, 29 Dec 2026 17:56:38 +0000</pubDate>
-<category>research</category>
-<description>Large language models (LLMs) lose accuracy as their input grows, largely because they fail to locate the few passages holding the evidence, which the question rarely points to. Skilled readers instead read back and forth: they work out what they still need and flip back to reread it. We show that LLMs can do the same. When a Qwen3 model states in a short line what it still needs, the attention of its retrieval heads while it writes that line finds the evidence about twice as often as its attention from the question. We propose FlipBack, a training-free method in which the model repeatedly stat — 来源：arxiv — 原文：https://arxiv.org/abs/2612.46736v1</description>
-</item>
-<item>
-<title>Unlocking Precomputation for Temporal Link Prediction</title>
-<link>https://HuanMoovo.github.io/gecko/#/event/evt_22cbc950bd36</link>
-<guid isPermaLink="false">evt_22cbc950bd36</guid>
-<pubDate>Tue, 29 Dec 2026 17:54:43 +0000</pubDate>
-<category>research</category>
-<description>A temporal graph model can retrieve a node's past interactions once and still spend most of its training time processing them repeatedly. We ask which comparisons between a query and its history can be computed once before fitting a predictor. LightTGL constructs node activity, pair history, indirect links, and attribute matches in chronological order and scores the full feature set with a boosted tree. Although expanding the feature set improves average ranking, it also reverses a fraction of correct decisions. We therefore pair the detailed tree with a second predictor operating on a compact — 来源：arxiv — 原文：https://arxiv.org/abs/2612.47049v1</description>
-</item>
-<item>
-<title>Clew: Using Predicted Flag Effects to Reduce Code Size</title>
-<link>https://HuanMoovo.github.io/gecko/#/event/evt_69ae2f673907</link>
-<guid isPermaLink="false">evt_69ae2f673907</guid>
-<pubDate>Tue, 29 Dec 2026 17:53:42 +0000</pubDate>
-<category>research</category>
-<description>Compiled code is replicated on every machine that executes it, so each byte removed reduces the storage and transfer costs of every copy. To reduce code size, GCC provides -Oz, which applies the same optimization flags to all programs. A separate selection of flags for each program can reduce code size further. Autotuning performs this selection by search, but searching typically requires tens to hundreds of builds. Learned selectors avoid these builds. Trained on other programs, they adopt the highest-ranked flag configuration, but a prediction error can determine which configuration ranks fi — 来源：arxiv — 原文：https://arxiv.org/abs/2612.47047v1</description>
-</item>
-<item>
-<title>ZeroLattice: Running a 95B Language Model at 2M Context on a Single 32 GB RTX 5090</title>
-<link>https://HuanMoovo.github.io/gecko/#/event/evt_6b7fe904c85f</link>
-<guid isPermaLink="false">evt_6b7fe904c85f</guid>
-<pubDate>Tue, 29 Dec 2026 17:50:29 +0000</pubDate>
-<category>research</category>
-<description>Mistral 5 Nano is a 95.2B-parameter language model that needs 58 GB in native 4-bit precision--nearly twice the 32 GB memory of a consumer RTX 5090. Spilling weights to system RAM collapses speed to 3.3 tok/s. Yet shrinking the routed Mixture-of-Experts weights alone misses the bigger problem: 87.7% of the bytes read per token are non-MoE, while Python overhead, KV-cache growth, and recurrent-state rollback keep the GPU waiting. We present ZeroLattice, a standalone C++20 and CUDA engine that keeps the entire 95B model inside 32 GB of VRAM with zero host weight offload under a locked 420 W powe — 来源：arxiv — 原文：https://arxiv.org/abs/2612.47041v1</description>
-</item>
-<item>
-<title>DyBenchEval: A Comprehensive Evaluation Suite for Measuring LLM-as-Dynamic-Benchmarker</title>
-<link>https://HuanMoovo.github.io/gecko/#/event/evt_d87335d1c6c8</link>
-<guid isPermaLink="false">evt_d87335d1c6c8</guid>
-<pubDate>Tue, 29 Dec 2026 17:53:27 +0000</pubDate>
-<category>research</category>
-<description>Dynamic benchmarking is an essential research direction in the evaluation of large language models (LLMs) to avoid data contamination. Although existing works have proposed LLM-based methods for dynamic benchmarking, a unified paradigm for performance comparison among different LLMs remains lacking, which hinders researchers from model selection for specific domains and tasks. To address this challenge, we propose a comprehensive evaluation suite called DyBenchEval, including a novel seed dataset across 4 domains and 7 tasks as well as multi-aspect evaluation metrics. A cross data filling meth — 来源：arxiv — 原文：https://arxiv.org/abs/2612.47046v1</description>
-</item>
-<item>
-<title>高德发布具身仿真平台ABot-Sim 0，打通具身仿真训练全链路，真机补拣货成功率超90%</title>
-<link>https://HuanMoovo.github.io/gecko/#/event/evt_2410613548e9</link>
-<guid isPermaLink="false">evt_2410613548e9</guid>
-<pubDate>Wed, 30 Dec 2026 08:09:17 +0000</pubDate>
-<category>robotics</category>
-<description>近日，阿里巴巴旗下高德正式发布具身仿真平台ABot-Sim 0 — 来源：qbitai — 原文：https://www.qbitai.com/2026/12/520106.html</description>
-</item>
-<item>
-<title>Towards Efficient Consistency Models via Variance-Reduced Distillation</title>
-<link>https://HuanMoovo.github.io/gecko/#/event/evt_603694703358</link>
-<guid isPermaLink="false">evt_603694703358</guid>
-<pubDate>Tue, 29 Dec 2026 17:45:22 +0000</pubDate>
-<category>research</category>
-<description>Diffusion models have demonstrated remarkable performance across a wide range of generative tasks; however, their high sampling cost remains a critical bottleneck. To address this, Consistency Distillation was proposed, offering a reduction in sampling cost by distilling a pretrained diffusion model. However, achieving generative quality comparable to diffusion models requires extensive training for distillation process, posing a substantial computational challenge. In this paper, we introduce Variance-Reduced Consistency Learning (vrCL), a novel distillation technique that enables stable and  — 来源：arxiv — 原文：https://arxiv.org/abs/2612.47028v1</description>
-</item>
-<item>
-<title>Joint Adversarial and Contrastive Debiasing of Clinical Diagnostic-Code Text for Gender and Ethnicity</title>
-<link>https://HuanMoovo.github.io/gecko/#/event/evt_39ec5c7c1a87</link>
-<guid isPermaLink="false">evt_39ec5c7c1a87</guid>
-<pubDate>Tue, 29 Dec 2026 17:44:33 +0000</pubDate>
-<category>research</category>
-<description>Machine-learning models trained on electronic health records can inherit and amplify demographic disparities present in the data, raising concerns when such models inform clinical decisions. We present a method that removes demographic information from a text classifier trained on patient diagnostic codes to predict length of stay, while aiming to preserve its predictive utility. Our approach combines two complementary mechanisms in a single objective: adversarial representation learning, in which auxiliary networks attempt to recover protected attributes from the encoder representation, and a — 来源：arxiv — 原文：https://arxiv.org/abs/2612.47026v1</description>
-</item>
-<item>
-<title>Safe in Words, Not in Deeds: Measuring the Stated-to-Enacted Safety Gap in Agentic Systems</title>
-<link>https://HuanMoovo.github.io/gecko/#/event/evt_1554d9d446ed</link>
-<guid isPermaLink="false">evt_1554d9d446ed</guid>
-<pubDate>Tue, 29 Dec 2026 17:45:53 +0000</pubDate>
-<category>agents</category>
-<description>As large language models (LLMs) increasingly power agentic systems, evaluating whether stated safeguards carry over to tool-mediated execution becomes important. This paper studies the stated-to-enacted Safety Gap: a discrepancy between an agent's stated safety stance and its enacted behavior. To make this discrepancy measurable, we introduce the Stated-Enacted Safety Alignment (SESA) Test. For each executable case, SESA compares an elicited safety statement with the same model's native execution in a separate context and scores both views against a shared case-specific rubric. Across 356 exec — 来源：arxiv — 原文：https://arxiv.org/abs/2612.46899v1</description>
-</item>
-<item>
-<title>Bounded Visual-Token Memory for Streaming VLMs: Structural Priors, Granularity, and Readout Dilution</title>
-<link>https://HuanMoovo.github.io/gecko/#/event/evt_62bb72bfb8ff</link>
-<guid isPermaLink="false">evt_62bb72bfb8ff</guid>
-<pubDate>Tue, 29 Dec 2026 17:41:30 +0000</pubDate>
-<category>research</category>
-<description>Streaming vision-language models (VLMs) must retain visual evidence online before a query arrives under strict persistent-byte and active-token bounds. Prevailing caches adapt token eviction, cumulative attention, or prototype merging without isolating write rules from spatio-temporal granularity, readout formatting, and frozen decoder ceilings. We formulate post-projector visual-token memory under a hard dual-budget contract (&lt;= 2.00 MiB persistent state, 139:1 compression on 1,112-frame 224x224 streams; active readout B &lt;= 512 tokens) and introduce Set-Conditioned Event-Evidence Utility Memo — 来源：arxiv — 原文：https://arxiv.org/abs/2612.47016v1</description>
-</item>
-<item>
-<title>小米发布Xiaomi-Robotics-2，走向真实世界的通用机器人基座模型</title>
-<link>https://HuanMoovo.github.io/gecko/#/event/evt_3db5e5c34b8a</link>
-<guid isPermaLink="false">evt_3db5e5c34b8a</guid>
-<pubDate>Wed, 30 Dec 2026 07:52:09 +0000</pubDate>
-<category>robotics</category>
-<description>12月30日，小米发布国内首个“真实场景开箱即用”的通用机器人基座模型 — 来源：qbitai — 原文：https://www.qbitai.com/2026/12/520099.html</description>
-</item>
-<item>
-<title>Understanding and Predicting Majority Voting Scaling Dynamics: A Probabilistic Perspective</title>
-<link>https://HuanMoovo.github.io/gecko/#/event/evt_264c8acbd34d</link>
-<guid isPermaLink="false">evt_264c8acbd34d</guid>
-<pubDate>Tue, 29 Dec 2026 17:32:46 +0000</pubDate>
-<category>research</category>
-<description>Test-time scaling has been widely used to improve reasoning in large language models (LLMs) and multimodal LLMs. Existing studies mostly focus on scaling paradigms, whereas the effect of scaling configurations remains underexplored. In this paper, we systematically investigate majority voting scaling across 20 models, 5 prompting strategies, and 6 sampling parameter settings on 9 text-only benchmarks and 4 multimodal tasks. Our experiments reveal two counterintuitive phenomena: (1) configurations favored at small sample budgets can become suboptimal at larger budgets, and (2) under a fixed con — 来源：arxiv — 原文：https://arxiv.org/abs/2612.46804v1</description>
-</item>
-<item>
-<title>Beyond the Sampling Frontier: From Evolutionary Discoveries to Generalizable Capability</title>
-<link>https://HuanMoovo.github.io/gecko/#/event/evt_3e1b03628bb4</link>
-<guid isPermaLink="false">evt_3e1b03628bb4</guid>
-<pubDate>Tue, 29 Dec 2026 17:20:06 +0000</pubDate>
-<category>research</category>
-<description>Evolutionary search guided by verifiers can discover solutions to complex problems where standard sampling fails, but its benefits are typically transient and confined to inference-time execution on individual instances. We investigate whether this evolutionary process can be amortized--specifically, whether fine-tuning on solutions discovered by evolution enables cross-problem transfer to unseen hard tasks under direct generation. We first show that evolutionary search provides the greatest advantage on hard problems at the "sampling frontier" (i.e. problems unsolved with naive sampling) find — 来源：arxiv — 原文：https://arxiv.org/abs/2612.46850v1</description>
-</item>
-<item>
-<title>Hidden in the Picture: Can Agents Secretly Communicate Through Images?</title>
-<link>https://HuanMoovo.github.io/gecko/#/event/evt_26ca2c9e873c</link>
-<guid isPermaLink="false">evt_26ca2c9e873c</guid>
-<pubDate>Tue, 29 Dec 2026 17:22:08 +0000</pubDate>
-<category>foundation_models</category>
-<description>Agents built on vision-language models (VLMs) can generate images by writing graphics code and interpret images produced by other agents. We analyse whether such agents can secretly communicate through images without a pre-agreed encoding scheme. Senders hid short natural phrases or random strings of matching length in SVG drawings, either choosing their own encoding scheme (free choice) or using an encoding type we specified; each sender also provided notes describing how it encoded the message. In separate sessions, we asked receivers to look for hidden messages and, if they found one, to re — 来源：arxiv — 原文：https://arxiv.org/abs/2612.46990v1</description>
-</item>
-<item>
-<title>Towards Free-Breathing 3D Ultrasound Imaging: A Respiratory Motion-Aware Robotic Framework</title>
-<link>https://HuanMoovo.github.io/gecko/#/event/evt_692cf12be560</link>
-<guid isPermaLink="false">evt_692cf12be560</guid>
-<pubDate>Tue, 29 Dec 2026 17:15:08 +0000</pubDate>
-<category>research</category>
-<description>Robotic ultrasound (US) has shown considerable potential for clinical diagnosis and image-guided interventions. However, volumetric imaging of abdominal organs remains challenging due to tissue displacement and deformation induced by respiration and probe--tissue interaction. In this work, we present a respiratory motion-aware robotic US framework towards free-breathing three-dimensional (3D) imaging. Admittance-based control enables continuous compliant scanning, while force feedback serves as a respiratory surrogate for reference frame selection. Automatic anatomical segmentation supports hi — 来源：arxiv — 原文：https://arxiv.org/abs/2612.46984v1</description>
-</item>
-<item>
-<title>An Audited LLM Framework and Synthetic Text Dataset for Structuring Rectal Cancer MRI Narratives</title>
-<link>https://HuanMoovo.github.io/gecko/#/event/evt_2d4823d172f1</link>
-<guid isPermaLink="false">evt_2d4823d172f1</guid>
-<pubDate>Tue, 29 Dec 2026 17:11:26 +0000</pubDate>
-<category>research</category>
-<description>Objective: To develop an auditable framework and paired synthetic dataset for evaluating the conversion of rectal cancer MRI staging narratives into structured reports. Materials and Methods: A template based on European Society of Gastrointestinal and Abdominal Radiology recommendations, reviewed by a senior radiology resident, guided rule-based generation of structured records, of which 1,000 were selected by stratified sampling. To simulate reporting variation, the records incorporate conditional missing values, implicit nulls and unit conversions from cm to mm. Narratives were generated wi — 来源：arxiv — 原文：https://arxiv.org/abs/2612.46971v1</description>
-</item>
-<item>
-<title>From Queries to Missions: Learning When and What to Assess in Disaster Agents</title>
-<link>https://HuanMoovo.github.io/gecko/#/event/evt_fd33aba0ba3d</link>
-<guid isPermaLink="false">evt_fd33aba0ba3d</guid>
-<pubDate>Tue, 29 Dec 2026 17:11:04 +0000</pubDate>
-<category>research</category>
-<description>Existing geospatial-agent benchmarks largely evaluate how agents solve expert-specified problems. Yet the query has already determined which disaster impact warrants investigation. This leaves an upstream capability largely untested: whether an agent can identify assessments worth initiating when new observations arrive without a task-specific request. We formalize mission-driven disaster assessment, in which an agent selects a possibly empty set of assessments under a standing mission before gathering evidence and reporting findings. We introduce MiDA-Bench, a benchmark covering six assessmen — 来源：arxiv — 原文：https://arxiv.org/abs/2612.46636v1</description>
 </item>
 </channel>
 </rss>

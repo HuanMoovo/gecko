@@ -5,7 +5,7 @@
 <link>https://HuanMoovo.github.io/gecko/</link>
 <description>AI 前沿情报聚合 · 事件追踪 · 趋势雷达 · 每日智能报告（中/英/日）</description>
 <language>zh-cn</language>
-<lastBuildDate>Wed, 30 Dec 2026 18:55:08 +0000</lastBuildDate>
+<lastBuildDate>Thu, 31 Dec 2026 00:46:59 +0000</lastBuildDate>
 <atom:link href="https://HuanMoovo.github.io/gecko/data/feed.xml" rel="self" type="application/rss+xml"/>
 <item>
 <title>Constraining dust composition through resolved polarized, scattering phase functions of debris disks using irregularly shaped grains: a glitterin application of HR 4796A</title>
@@ -16,12 +16,28 @@
 <description>The dust scattering phase function and its polarization of the debris disk around HR~4796A have been difficult to explain using spherical grains. We utilize glitterin, which is a neural network trained on scattering of irregularly shaped grains and systematically analyze the effects of the complex refractive index (n+ik) and size distribution. We model the phase functions Z11* at i'-band (lambda=762 nm) and z'-band (lambda=909 nm) observed with the Magellan extreme adaptive optics instrument (MagAO-X). We also incorporate the phase function at K1-band (2.05 um) and its linear polarization frac — 来源：qbitai · google_ai_blog · hackernews · arxiv · verge_ai · techcrunch_ai — 原文：https://arxiv.org/abs/2612.45760v1</description>
 </item>
 <item>
+<title>Amazon SageMaker Optimized Generative AI inference recommendations are now available on your Amazon SageMaker HyperPod clusters</title>
+<link>https://HuanMoovo.github.io/gecko/#/event/evt_d7759425874d</link>
+<guid isPermaLink="false">evt_d7759425874d</guid>
+<pubDate>Wed, 30 Dec 2026 23:30:18 +0000</pubDate>
+<category>infrastructure</category>
+<description>Amazon SageMaker AI inference recommendations now run on your Amazon SageMaker HyperPod clusters. A recommendation job benchmarks candidate serving configurations on a node it adds to your cluster, against your own traffic, and returns a ranked, deployment-ready Kubernetes manifest for each one. — 来源：aws_ml — 原文：https://aws.amazon.com/blogs/machine-learning/amazon-sagemaker-optimized-generative-ai-inference-recommendations-are-now-available-on-your-amazon-sagemaker-hyperpod-clusters/</description>
+</item>
+<item>
 <title>From first sign-in to working app: AWS Quick User Group – Bengaluru</title>
 <link>https://HuanMoovo.github.io/gecko/#/event/evt_b24021b6f9c8</link>
 <guid isPermaLink="false">evt_b24021b6f9c8</guid>
 <pubDate>Wed, 30 Dec 2026 16:30:52 +0000</pubDate>
 <category>agents</category>
 <description>Recap of the first AWS Quick User Group meetup in India and the APAC region, held in Bengaluru on October 13, 2026. Ninety-nine attendees, most seeing agentic AI for the first time, each built a working app in one afternoon. See how a consultant uses AWS Quick each week, what beginners built, and how to start with the free web version and the self-paced workshop. — 来源：aws_ml · arxiv · github — 原文：https://aws.amazon.com/blogs/machine-learning/from-first-sign-in-to-working-app-aws-quick-user-group-bengaluru/</description>
+</item>
+<item>
+<title>How Senpex built a logistics MCP server on Amazon Bedrock AgentCore</title>
+<link>https://HuanMoovo.github.io/gecko/#/event/evt_27e5dd0797f3</link>
+<guid isPermaLink="false">evt_27e5dd0797f3</guid>
+<pubDate>Wed, 30 Dec 2026 19:26:23 +0000</pubDate>
+<category>agents</category>
+<description>Senpex, a last-mile delivery platform across the US and Canada, built a self-serve logistics agent on Amazon Bedrock AgentCore. Dispatchers now query live operational data in plain language, often in under 60 seconds, and driver performance reports generate automatically. See how New Math Data built the MCP server. — 来源：aws_ml — 原文：https://aws.amazon.com/blogs/machine-learning/how-senpex-built-a-logistics-mcp-server-on-amazon-bedrock-agentcore/</description>
 </item>
 <item>
 <title>Dropbox transforms product launch process with AWS Quick</title>
@@ -64,6 +80,14 @@
 <description>Most African languages have little or no text in web corpora. Where there is text, the pages are few, spread over many small websites, and often mislabelled by the language identification (LID) models used to build general crawls. To address this, we invited speakers of African languages to provide the addresses of websites that publish in their languages. Sixty-seven contributors from 18 countries supplied 737 URLs, and Common Crawl used 686 of them as seeds, returning an index of 28.75M pages on the hosts that the seed hosts link to. After filtering on URL metadata, we labelled the fetched p — 来源：techcrunch_ai · hackernews · arxiv — 原文：https://arxiv.org/abs/2612.46969v1</description>
 </item>
 <item>
+<title>How AI Agents are Transforming Healthcare | Dhruv Parthasarathy, Commure</title>
+<link>https://HuanMoovo.github.io/gecko/#/event/evt_29fab4f810db</link>
+<guid isPermaLink="false">evt_29fab4f810db</guid>
+<pubDate>Wed, 30 Dec 2026 22:45:31 +0000</pubDate>
+<category>agents</category>
+<description>Why General Catalyst bought a $515M hospital system as a test bed, how AI agents are taking over healthcare billing, and why insurance companies are fighting back with agents of their own — 来源：hackernews · github · latent_space — 原文：https://latent.space/p/how-ai-agents-are-transforming-healthcare-dhruv-parthasarathy-commure/</description>
+</item>
+<item>
 <title>[Dataset] nvidia/simready-central-library</title>
 <link>https://HuanMoovo.github.io/gecko/#/event/evt_55697b2014a8</link>
 <guid isPermaLink="false">evt_55697b2014a8</guid>
@@ -102,6 +126,14 @@
 <pubDate>Tue, 29 Dec 2026 17:48:57 +0000</pubDate>
 <category>research</category>
 <description>Many sequential processes share an early course and then split into distinct branches. Algorithms that learn such branching structure are widely used, but it is not known how much data they need, or when a learned split could have been told apart from a single unbranched course. We answer this in the setting where each observation's position along the progression (its progression time) is known. We show that a matched-filter summary loses no information, so that the timing of observations matters only through a single per-unit exposure $R$, and the problem is governed by the signal-to-noise ra — 来源：aws_ml · arxiv — 原文：https://arxiv.org/abs/2612.47037v1</description>
+</item>
+<item>
+<title>The 'No Claude' license hit 25,000 GitHub stars in 10 days, updated</title>
+<link>https://HuanMoovo.github.io/gecko/#/event/evt_66c9181689de</link>
+<guid isPermaLink="false">evt_66c9181689de</guid>
+<pubDate>Wed, 30 Dec 2026 20:18:17 +0000</pubDate>
+<category>foundation_models</category>
+<description>来源：verge_ai · hackernews — 原文：https://thenewstack.io/no-claude-license-mitnc/</description>
 </item>
 <item>
 <title>LLMs Propose, Data Decide: Separating Language-Guided Proposal from Data-Grounded Verification in Equation Discovery</title>
@@ -176,14 +208,6 @@
 <description>2026 was the year of fibermaxxing, Robert Pattinson's omnipresence, and the Knicks' historic championship run. It was also, undoubtedly, the year of AI security disasters - and the people trying to stop them. Starting in April, AI cybersecurity hiccups came fast and furious, with a new headline or disclosure every month, if not every week […] — 来源：verge_ai — 原文：https://www.theverge.com/ai-artificial-intelligence/1061417/ai-security-hugging-face-openai-anthropic</description>
 </item>
 <item>
-<title>PwP: Panoramas without Panoramas: Camera-Controlled 360$^\circ$ Video from Any View via Perspective-Only Adaptation</title>
-<link>https://HuanMoovo.github.io/gecko/#/event/evt_c66888541306</link>
-<guid isPermaLink="false">evt_c66888541306</guid>
-<pubDate>Tue, 29 Dec 2026 17:28:34 +0000</pubDate>
-<category>research</category>
-<description>Though diffusion models can generate 360$^\circ$ equirectangular projection (ERP) videos, adapting them to specific target domains, such as driving scenes, remains challenging due to the scarcity of 360$^\circ$ ERP videos in such domains, whereas calibrated perspective multi-view videos are abundant. We introduce PwP, a two-stage framework for 360$^\circ$ video generation that adapts to a target domain without complete target-domain panoramas. Stage I learns a panoramic prior from curated general-domain 360$^\circ$ videos and trains the model to generate complete ERP videos from partial initia — 来源：github · hackernews · arxiv — 原文：https://arxiv.org/abs/2612.46997v1</description>
-</item>
-<item>
 <title>A Living Bibliography of Learning Classifier Systems</title>
 <link>https://HuanMoovo.github.io/gecko/#/event/evt_06270a9fe0c3</link>
 <guid isPermaLink="false">evt_06270a9fe0c3</guid>
@@ -208,22 +232,6 @@
 <description>12 月 29 日，乐享科技旗下元点机器人在苏州举行M1人形机器人5000台量产下线交付仪式 — 来源：qbitai — 原文：https://www.qbitai.com/2026/12/520116.html</description>
 </item>
 <item>
-<title>PreciseGen: Enabling Precise Image Generation and Editing in Unified Multimodal Models</title>
-<link>https://HuanMoovo.github.io/gecko/#/event/evt_7d3b6aa2195a</link>
-<guid isPermaLink="false">evt_7d3b6aa2195a</guid>
-<pubDate>Tue, 29 Dec 2026 18:59:57 +0000</pubDate>
-<category>research</category>
-<description>Existing unified multimodal models (UMMs) struggle with fine-grained image generation and editing, such as multi-object composition and precise spatial manipulation. This limitation mainly stems from an internal capability disconnect: although the understanding tower exhibits strong visual grounding and planning, UMMs lack an effective mechanism to transfer these priors to the generation tower for precise synthesis. To bridge this gap, we propose PreciseGen, a Plan-and-Execute framework where the understanding tower constructs an explicit object-level plan of bounding box coordinates and capti — 来源：arxiv — 原文：https://arxiv.org/abs/2612.47191v1</description>
-</item>
-<item>
-<title>Toner: Improving Muon and AdamW with Input Geometry</title>
-<link>https://HuanMoovo.github.io/gecko/#/event/evt_7e50351c26fb</link>
-<guid isPermaLink="false">evt_7e50351c26fb</guid>
-<pubDate>Tue, 29 Dec 2026 18:55:38 +0000</pubDate>
-<category>research</category>
-<description>In transformers, layer inputs are strongly anisotropic: they have much larger components along a few directions than along the rest. Yet standard pretraining optimizers such as Muon and AdamW do not explicitly account for this input geometry. We introduce Toner, a lightweight preconditioning rule that uses each layer's running input second moment to construct updates in transformed coordinates where layer inputs are better conditioned and map them back to the original weights. Applied to Muon (MuonT), this places inverse powers of the input second moment before and after orthogonalization, pai — 来源：arxiv — 原文：https://arxiv.org/abs/2612.47176v1</description>
-</item>
-<item>
 <title>Imagine a World with an Evolving Panoramic Memory</title>
 <link>https://HuanMoovo.github.io/gecko/#/event/evt_adb3ce3374af</link>
 <guid isPermaLink="false">evt_adb3ce3374af</guid>
@@ -238,6 +246,14 @@
 <pubDate>Tue, 29 Dec 2026 18:59:33 +0000</pubDate>
 <category>research</category>
 <description>Generating persistent scenes across viewpoint changes in video world models requires memory that can reliably consolidate generated observations. Existing explicit 3D memories associate surfaces by noisy 3D proximity and suffer from false splits/merges and in-place overwriting, whereas retrieval-based memories lack consistent 3D surface alignment across novel views and accumulate drifted revisit observations that contaminate future rollouts. We present WorldBind, a video world model equipped with a hybrid surfel-anchored memory that couples explicit 3D surfel geometry with historical keyframe  — 来源：arxiv — 原文：https://arxiv.org/abs/2612.47186v1</description>
+</item>
+<item>
+<title>PreciseGen: Enabling Precise Image Generation and Editing in Unified Multimodal Models</title>
+<link>https://HuanMoovo.github.io/gecko/#/event/evt_7d3b6aa2195a</link>
+<guid isPermaLink="false">evt_7d3b6aa2195a</guid>
+<pubDate>Tue, 29 Dec 2026 18:59:57 +0000</pubDate>
+<category>research</category>
+<description>Existing unified multimodal models (UMMs) struggle with fine-grained image generation and editing, such as multi-object composition and precise spatial manipulation. This limitation mainly stems from an internal capability disconnect: although the understanding tower exhibits strong visual grounding and planning, UMMs lack an effective mechanism to transfer these priors to the generation tower for precise synthesis. To bridge this gap, we propose PreciseGen, a Plan-and-Execute framework where the understanding tower constructs an explicit object-level plan of bounding box coordinates and capti — 来源：arxiv — 原文：https://arxiv.org/abs/2612.47191v1</description>
 </item>
 <item>
 <title>Towards a Universal Sequence Embedding: A Multi-Domain, Multi-Task Benchmark for Self-Supervised Methods</title>
@@ -256,12 +272,12 @@
 <description>For a finite training set, the exact field of conditional flow matching, which networks approximate, memorises: its deterministic flow returns training examples almost surely. Which modifications of this field, by label noise, classifier-free guidance or compositional generation, move its endpoints off the training set? If every combined field gives all training examples positive weight, as under Gaussian label noise, then fixed positive mixtures and fixed affine combinations of two fields, guidance included, only change how often each example is returned; if a trained sampler copies less unde — 来源：arxiv — 原文：https://arxiv.org/abs/2612.47173v1</description>
 </item>
 <item>
-<title>WoRV-0: Native Robot Control with Memory and Reasoning from Simulated Demonstrations</title>
-<link>https://HuanMoovo.github.io/gecko/#/event/evt_639d88995af8</link>
-<guid isPermaLink="false">evt_639d88995af8</guid>
-<pubDate>Tue, 29 Dec 2026 18:51:40 +0000</pubDate>
-<category>foundation_models</category>
-<description>Frontier vision-language models (VLMs) can control robots through their native text interface even on tasks that require memory and reasoning. On RoboMME, zero-shot success reaches 92.1% for GPT-6 Astra but only 2.6-18.5% for the three open-weight robot control VLMs we evaluate. We introduce WoRV-0, a compact 9B VLM trained in simulation to remember, reason and act. It remembers evidence that is no longer visible, infers rules from the outcomes of its actions and controls the robot through Adaptive Keypose, a text-based action representation that specifies how to move and when to request feedb — 来源：arxiv — 原文：https://arxiv.org/abs/2612.47164v1</description>
+<title>Toner: Improving Muon and AdamW with Input Geometry</title>
+<link>https://HuanMoovo.github.io/gecko/#/event/evt_7e50351c26fb</link>
+<guid isPermaLink="false">evt_7e50351c26fb</guid>
+<pubDate>Tue, 29 Dec 2026 18:55:38 +0000</pubDate>
+<category>research</category>
+<description>In transformers, layer inputs are strongly anisotropic: they have much larger components along a few directions than along the rest. Yet standard pretraining optimizers such as Muon and AdamW do not explicitly account for this input geometry. We introduce Toner, a lightweight preconditioning rule that uses each layer's running input second moment to construct updates in transformed coordinates where layer inputs are better conditioned and map them back to the original weights. Applied to Muon (MuonT), this places inverse powers of the input second moment before and after orthogonalization, pai — 来源：arxiv — 原文：https://arxiv.org/abs/2612.47176v1</description>
 </item>
 <item>
 <title>StreamingR2V: Towards Long and Interactive Reference-to-Video Generation</title>
@@ -286,6 +302,14 @@
 <pubDate>Tue, 29 Dec 2026 18:48:09 +0000</pubDate>
 <category>foundation_models</category>
 <description>Automated multilabel thoracic disease classification has substantial clinical value, yet multimodal data and patient privacy constraints complicate AI deployment. We present a federated multimodal learning framework for classifying 14 thoracic conditions using chest X-rays, free-text radiology reports, and structured patient metadata from MIMIC-CXR-JPG, MIMIC-CXR, and MIMIC-IV. We systematically benchmark two embedding pipelines across seven federated aggregation strategies (FedAvg, SCAFFOLD, FedProx, FedNova, FedAdam, FedYogi, and FedAdagrad): a baseline combining independent unimodal encoder — 来源：arxiv — 原文：https://arxiv.org/abs/2612.47157v1</description>
+</item>
+<item>
+<title>WoRV-0: Native Robot Control with Memory and Reasoning from Simulated Demonstrations</title>
+<link>https://HuanMoovo.github.io/gecko/#/event/evt_639d88995af8</link>
+<guid isPermaLink="false">evt_639d88995af8</guid>
+<pubDate>Tue, 29 Dec 2026 18:51:40 +0000</pubDate>
+<category>foundation_models</category>
+<description>Frontier vision-language models (VLMs) can control robots through their native text interface even on tasks that require memory and reasoning. On RoboMME, zero-shot success reaches 92.1% for GPT-6 Astra but only 2.6-18.5% for the three open-weight robot control VLMs we evaluate. We introduce WoRV-0, a compact 9B VLM trained in simulation to remember, reason and act. It remembers evidence that is no longer visible, infers rules from the outcomes of its actions and controls the robot through Adaptive Keypose, a text-based action representation that specifies how to move and when to request feedb — 来源：arxiv — 原文：https://arxiv.org/abs/2612.47164v1</description>
 </item>
 <item>
 <title>Trojan Workers in Decentralized LLM Inference</title>
@@ -382,30 +406,6 @@
 <pubDate>Tue, 29 Dec 2026 18:15:40 +0000</pubDate>
 <category>research</category>
 <description>Reinforcement learning (RL) is a powerful tool for legged robot control, but suffers from a limited ability to generalize to task variations and a need for large amounts of data to achieve acceptable performance. Contemporary attempts to address these concerns often add extra complexity to the RL algorithm, which increases training time. In this work, we propose eRFFKooP, which employs fixed equivariant random Fourier features and closed-form Koopman approximation to reduce the number of samples and time required to train a successful policy. We accompany this framework with theoretical bounds — 来源：arxiv — 原文：https://arxiv.org/abs/2612.46728v1</description>
-</item>
-<item>
-<title>MixWorld: Sim-and-Real Co-Training for Robotic World Models</title>
-<link>https://HuanMoovo.github.io/gecko/#/event/evt_b57805988eb5</link>
-<guid isPermaLink="false">evt_b57805988eb5</guid>
-<pubDate>Tue, 29 Dec 2026 18:15:25 +0000</pubDate>
-<category>research</category>
-<description>Action-conditioned world models require training data spanning diverse interactions and camera viewpoints to generalize reliably, yet collecting such data at scale in the real world is challenging. Physics simulators offer a scalable alternative that can generate off-nominal interactions, such as retries and inter-object contacts, across diverse camera viewpoints. In this paper, we investigate whether large-scale simulation data can complement limited real-world data for training robotic world models. We present MixWorld, a family of world models jointly trained on real-world and simulated rob — 来源：arxiv — 原文：https://arxiv.org/abs/2612.47093v1</description>
-</item>
-<item>
-<title>Synthetic Corpus Callosum: Generative Affine Relays Beyond Plato's Key and the Rank of the World Conjecture</title>
-<link>https://HuanMoovo.github.io/gecko/#/event/evt_208fcfb074c7</link>
-<guid isPermaLink="false">evt_208fcfb074c7</guid>
-<pubDate>Tue, 29 Dec 2026 18:10:01 +0000</pubDate>
-<category>research</category>
-<description>Most interpretability methods inspect language models through collections of local probes or single-behavior interventions, making it difficult to study how a model's entire latent space supports ongoing computation. We introduce Synthetic Corpus Callosum, a generative affine relay that connects the early layers of one frozen language model to the upper layers of another through a single static affine map $z_t = Wx_t + b$. Using strictly causal cross-tokenizer alignment and full-vocabulary output KL distillation through the frozen reader, we bridge frozen models across distinct families, token — 来源：arxiv — 原文：https://arxiv.org/abs/2612.47086v1</description>
-</item>
-<item>
-<title>False Witnesses: When Irrelevant Facts Change Transformer Answers</title>
-<link>https://HuanMoovo.github.io/gecko/#/event/evt_907447067759</link>
-<guid isPermaLink="false">evt_907447067759</guid>
-<pubDate>Tue, 29 Dec 2026 18:09:46 +0000</pubDate>
-<category>research</category>
-<description>A true fact about the wrong entity can steer a transformer toward a wrong answer. We study this failure in a controlled two-step reasoning task that composes two independent random functions. The first maps the queried entity to an intermediate value, and the second maps this value to the final answer. An optional suggestion in the prompt proposes the intermediate value. We call a true first-step relation about another entity that matches an incorrect suggestion a false witness. Our equal-function test changes whether this relation is present while preserving every entity's correct final answe — 来源：arxiv — 原文：https://arxiv.org/abs/2612.47085v1</description>
 </item>
 </channel>
 </rss>

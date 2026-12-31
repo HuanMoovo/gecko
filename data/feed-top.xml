@@ -5,8 +5,32 @@
 <link>https://HuanMoovo.github.io/gecko/</link>
 <description>按事件热度筛选：独立来源越多越靠前（半衰期 18h）</description>
 <language>zh-cn</language>
-<lastBuildDate>Thu, 31 Dec 2026 11:48:23 +0000</lastBuildDate>
+<lastBuildDate>Thu, 31 Dec 2026 19:18:48 +0000</lastBuildDate>
 <atom:link href="https://HuanMoovo.github.io/gecko/data/feed-top.xml" rel="self" type="application/rss+xml"/>
+<item>
+<title>Samsung Account AIOps: Practical use cases and expanding autonomy with Amazon Bedrock AgentCore</title>
+<link>https://HuanMoovo.github.io/gecko/#/event/evt_b24021b6f9c8</link>
+<guid isPermaLink="false">evt_b24021b6f9c8</guid>
+<pubDate>Thu, 31 Dec 2026 15:38:20 +0000</pubDate>
+<category>agents</category>
+<description>Samsung Account's SRE team runs a multiagent AIOps system on Amazon Bedrock AgentCore to help operate a service used by about 2.1 billion people. In this second post, see how the system is used day to day, how the team's work has shifted toward agentic engineering, and how they're preparing for greater operational autonomy. — 来源：aws_ml · arxiv · github — 原文：https://aws.amazon.com/blogs/machine-learning/samsung-account-aiops-practical-use-cases-and-expanding-autonomy-with-amazon-bedrock-agentcore/</description>
+</item>
+<item>
+<title>Information-based feature unlearning: A quantum-inspired perspective on trustworthy AI</title>
+<link>https://HuanMoovo.github.io/gecko/#/event/evt_674dbfc108e9</link>
+<guid isPermaLink="false">evt_674dbfc108e9</guid>
+<pubDate>Thu, 31 Dec 2026 12:00:00 +0000</pubDate>
+<category>research</category>
+<description>Machine learning systems increasingly influence high-impact decisions where accuracy alone is insufficient. To be trustworthy, AI requires transparency, bias control, and auditable evidence about learned decision mechanisms. We introduce Tensor Networks (TNs) as an information-based approach to explainable AI that provides model-intrinsic access to feature relevance and learned correlations, complementing conventional post-hoc explanation methods. Building on previous TN applications to feature analysis, model reduction, and robustness, we develop a framework for feature unlearning and removal — 来源：techcrunch_ai · hackernews · arxiv · verge_ai — 原文：https://arxiv.org/abs/2612.48861v1</description>
+</item>
+<item>
+<title>openbmb/MiniCPM-o-5_5-gguf</title>
+<link>https://HuanMoovo.github.io/gecko/#/event/evt_e855b228c703</link>
+<guid isPermaLink="false">evt_e855b228c703</guid>
+<pubDate>Thu, 31 Dec 2026 16:39:25 +0000</pubDate>
+<category>open_source</category>
+<description>Hugging Face 模型 · any-to-any · 下载 32,101 · 收藏 177 — 来源：huggingface — 原文：https://huggingface.co/openbmb/MiniCPM-o-5_5-gguf</description>
+</item>
 <item>
 <title>Constraining dust composition through resolved polarized, scattering phase functions of debris disks using irregularly shaped grains: a glitterin application of HR 4796A</title>
 <link>https://HuanMoovo.github.io/gecko/#/event/evt_2011e13531eb</link>
@@ -16,12 +40,20 @@
 <description>The dust scattering phase function and its polarization of the debris disk around HR~4796A have been difficult to explain using spherical grains. We utilize glitterin, which is a neural network trained on scattering of irregularly shaped grains and systematically analyze the effects of the complex refractive index (n+ik) and size distribution. We model the phase functions Z11* at i'-band (lambda=762 nm) and z'-band (lambda=909 nm) observed with the Magellan extreme adaptive optics instrument (MagAO-X). We also incorporate the phase function at K1-band (2.05 um) and its linear polarization frac — 来源：qbitai · google_ai_blog · hackernews · arxiv · verge_ai · techcrunch_ai — 原文：https://arxiv.org/abs/2612.45760v1</description>
 </item>
 <item>
-<title>From first sign-in to working app: AWS Quick User Group – Bengaluru</title>
-<link>https://HuanMoovo.github.io/gecko/#/event/evt_b24021b6f9c8</link>
-<guid isPermaLink="false">evt_b24021b6f9c8</guid>
-<pubDate>Wed, 30 Dec 2026 16:30:52 +0000</pubDate>
-<category>agents</category>
-<description>Recap of the first AWS Quick User Group meetup in India and the APAC region, held in Bengaluru on October 13, 2026. Ninety-nine attendees, most seeing agentic AI for the first time, each built a working app in one afternoon. See how a consultant uses AWS Quick each week, what beginners built, and how to start with the free web version and the self-paced workshop. — 来源：aws_ml · arxiv · github — 原文：https://aws.amazon.com/blogs/machine-learning/from-first-sign-in-to-working-app-aws-quick-user-group-bengaluru/</description>
+<title>Agnes-AI/Agnes-3.1-Flash</title>
+<link>https://HuanMoovo.github.io/gecko/#/event/evt_a1eb48b0f7ec</link>
+<guid isPermaLink="false">evt_a1eb48b0f7ec</guid>
+<pubDate>Thu, 31 Dec 2026 10:28:01 +0000</pubDate>
+<category>open_source</category>
+<description>Hugging Face 模型 · image-text-to-text · 下载 0 · 收藏 130 — 来源：huggingface — 原文：https://huggingface.co/Agnes-AI/Agnes-3.1-Flash</description>
+</item>
+<item>
+<title>Generic Identification in Tree-Shaped Structural Causal Models: A Complete Graphical Criterion</title>
+<link>https://HuanMoovo.github.io/gecko/#/event/evt_06270a9fe0c3</link>
+<guid isPermaLink="false">evt_06270a9fe0c3</guid>
+<pubDate>Thu, 31 Dec 2026 16:34:00 +0000</pubDate>
+<category>research</category>
+<description>In a linear structural causal model, every directed edge carries a direct causal effect, and confounding is modeled by correlated error terms (bidirected edges). An effect is generically identifiable if, for almost all parameter values, it can be recovered from the covariances of the observed variables. For models whose directed edges form a tree, recent randomized polynomial-time algorithms decide whether an effect generically has one, two, or infinitely many solutions, i.e., values consistent with these covariances. However, they rely on polynomial identity testing and do not explain why an  — 来源：hackernews · arxiv — 原文：https://arxiv.org/abs/2612.49087v1</description>
 </item>
 <item>
 <title>[AINews] Alibaba ships the #3 Image model (and the #1 TTS model): Qwen Image 3.5 and Qwen Audio 4... but no longer open</title>
@@ -48,6 +80,14 @@
 <description>来源：techcrunch_ai · huggingface · hackernews — 原文：https://www.phoronix.com/review/nvidia-nouveau-eoy2026</description>
 </item>
 <item>
+<title>In-Place Updating of Neural Network Weights in NOR Flash Memory Without Erase Operations</title>
+<link>https://HuanMoovo.github.io/gecko/#/event/evt_e3ed796d4381</link>
+<guid isPermaLink="false">evt_e3ed796d4381</guid>
+<pubDate>Wed, 30 Dec 2026 17:59:30 +0000</pubDate>
+<category>research</category>
+<description>Neural networks deployed on microcontrollers often need to be updated to remain accurate for new users and new classes. However, a program operation in NOR flash can only clear bits, whereas setting a bit requires a complete 4 KB block to be erased. Installing a retrained network usually means erasing almost every block of the previous version. In this paper, we propose InPlace, a training method in which the server knows the bytes stored on the device and restricts training to weight values that can be reached by clearing bits. At most 10% of the weights change per update. In addition, a smal — 来源：arxiv · verge_ai — 原文：https://arxiv.org/abs/2612.48998v1</description>
+</item>
+<item>
 <title>Video-as-Code: Compressing Videos into Executable Scene Programs</title>
 <link>https://HuanMoovo.github.io/gecko/#/event/evt_ffbca88e2857</link>
 <guid isPermaLink="false">evt_ffbca88e2857</guid>
@@ -72,6 +112,22 @@
 <description>After making its debut on the Pixel 10 last year, Google is now scrapping the Camera Coach feature that's designed to help you take better photos. In an email sent to Pixel users, Google says Camera Coach will be automatically removed from the Camera app on Pixel 10 and Pixel 11 devices on January 31st, […] — 来源：google_ai_blog · verge_ai · hackernews — 原文：https://www.theverge.com/tech/1063485/google-pixel-ai-removes-camera-coach-feature</description>
 </item>
 <item>
+<title>I stopped letting coding agents pretend to be me</title>
+<link>https://HuanMoovo.github.io/gecko/#/event/evt_29fab4f810db</link>
+<guid isPermaLink="false">evt_29fab4f810db</guid>
+<pubDate>Thu, 31 Dec 2026 14:46:00 +0000</pubDate>
+<category>agents</category>
+<description>来源：hackernews · github · latent_space — 原文：https://www.alexghr.me/blog/coding-agent-identity/</description>
+</item>
+<item>
+<title>Guarantees for Receding-Horizon Logical Planning Integrated with Model Predictive Control</title>
+<link>https://HuanMoovo.github.io/gecko/#/event/evt_8618b92c0e47</link>
+<guid isPermaLink="false">evt_8618b92c0e47</guid>
+<pubDate>Wed, 30 Dec 2026 17:57:10 +0000</pubDate>
+<category>research</category>
+<description>Background A controller may reach every requested pose while the planner fails to finish the task. Even when the task succeeds, the cost of correcting an inaccurate motion can change which plan is prefer- able. Objectives We ask when receding-horizon logical planning coupled to model predictive control (MPC) reaches a verified goal and how much more execution can cost than the best certified plan under the same action budget and execution rules. Methods We use a fuzzy representation of the measured state and an estimate of the closed-loop sensitivity to correct the MPC parameters for a selecte — 来源：hackernews · arxiv — 原文：https://arxiv.org/abs/2612.48647v1</description>
+</item>
+<item>
 <title>Anisotropic Gaussian Follow-the-Perturbed-Leader for Structured Online Learning</title>
 <link>https://HuanMoovo.github.io/gecko/#/event/evt_57bae59f8608</link>
 <guid isPermaLink="false">evt_57bae59f8608</guid>
@@ -86,6 +142,14 @@
 <pubDate>Wed, 30 Dec 2026 18:57:17 +0000</pubDate>
 <category>research</category>
 <description>Vehicle perception sensors require accurate calibration for multi-modal sensor fusion. In practice, such sensors undergo end-of-line calibration. However, mechanical displacement, vibration, and temperature variations can affect their calibration during vehicle operation. Therefore, we consider continuous self-calibration under natural driving conditions. State-of-the-art methods often rely on deep learning, but the training domain can limit their generalization capability. Modeling the risk of such black-box algorithms in terms of a vehicle's operational design domain remains an open question — 来源：arxiv — 原文：https://arxiv.org/abs/2612.49116v1</description>
+</item>
+<item>
+<title>Air-Ground Cooperative Perception of Off-Road Traversability for GNSS-Denied Environments without Prior Maps</title>
+<link>https://HuanMoovo.github.io/gecko/#/event/evt_eed82cfbc6d3</link>
+<guid isPermaLink="false">evt_eed82cfbc6d3</guid>
+<pubDate>Wed, 30 Dec 2026 18:58:13 +0000</pubDate>
+<category>research</category>
+<description>An aerial robot can see a track hidden from a ground robot. We study air-ground cooperative perception without a prior terrain map or reliable satellite positioning. To choose a path, the ground robot must locate the track relative to its wheels. Aerial scans and position updates share a limited radio link. Timing and relative position errors can shift the track on the map. To save bandwidth, the ground robot derives registration features from the same aerial semantic point cloud it uses to map traversability. It matches tree trunks and other shared surfaces to estimate rotation and correct th — 来源：arxiv — 原文：https://arxiv.org/abs/2612.48133v1</description>
 </item>
 <item>
 <title>FocusBranch 2: Fast Few-Pixel Robustness Verification on GPUs</title>
@@ -104,12 +168,12 @@
 <description>Graph neural network (GNN) simulators predict the motion of rigid objects in contact by encoding a scene as a graph of interacting mesh or object nodes and processing it with message passing. This encode-process-decode pipeline is shared by several published methods, but only as separate codebases, if publicly available at all, which makes them hard to compare and benchmark. We present GraphSim, a PyTorch library in which these GNN models share one common pipeline with interchangeable graph building methods and decoding specifications. The models can therefore be directly compared and serve as — 来源：arxiv — 原文：https://arxiv.org/abs/2612.49119v1</description>
 </item>
 <item>
-<title>An Optimal Memory Lower Bound for Learning Parity with Noise</title>
+<title>Causality-Inspired Learning for Synthetic Lethality Prediction in Human Cancers via Functional Perturbation Responses</title>
 <link>https://HuanMoovo.github.io/gecko/#/event/evt_640c757301d2</link>
 <guid isPermaLink="false">evt_640c757301d2</guid>
 <pubDate>Wed, 30 Dec 2026 18:52:30 +0000</pubDate>
 <category>research</category>
-<description>In the parity learning problem, an unknown vector $x\in\mathbb{F}_2^n$ is to be recovered from a stream of random linear equations in $x$. In a seminal paper, Raz (FOCS 2016) proved that every learner requires $Ω(n^2)$ bits of memory or $2^{Ω(n)}$ equations. Garg, Kothari, Liu, and Raz (RANDOM 2021) considered the fundamental problem of learning parity with noise, where each equation is correct with probability $(1+ε)/2$. They proved a lower bound of $Ω(n^2/ε)$ bits of memory or $2^{Ω(n)}$ equations, and they conjectured that the memory requirement is in fact $Ω(n^2/ε^2)$. We prove this conjec — 来源：arxiv — 原文：https://arxiv.org/abs/2612.49123v1</description>
+<description>Synthetic lethality (SL) is a promising strategy for targeted cancer therapy, but experimental screening is costly and SL annotations remain incomplete, making it difficult for existing prediction methods to distinguish hidden SL pairs from non-SL ones. We adopt a causal perspective to derive a valid and distribution-free Boole--Fréchet (BF) lower bound on the SL probability of a gene pair from single- and double-gene perturbation responses, thereby helping distinguish some hidden SL pairs from genuine non-SL pairs. However, this conservative bound can be zero or nearly zero even for true SL p — 来源：arxiv — 原文：https://arxiv.org/abs/2612.49010v1</description>
 </item>
 <item>
 <title>FidOpt: A frictionless research exchange for biomedical imaging</title>
@@ -120,12 +184,28 @@
 <description>To compare a new method with the state of the art in biomedical image analysis, researchers gather datasets, write a unique preprocessing pipeline, pick splits, reimplement metrics and generate baselines. Every paper does this again, and a little differently: of the 111 papers on image registration and synthesis at MICCAI 2024 and 2025, we found only eight that use even one dataset with the same split as another paper on the same task. Results produce more doubt than trust. Progress built from previous results is severely impaired. While code and data are now commonly shared, reproducibility i — 来源：arxiv — 原文：https://arxiv.org/abs/2612.48856v1</description>
 </item>
 <item>
+<title>Cooked Data, Clean Report: Language Models Vouch for Fabricated Research Results</title>
+<link>https://HuanMoovo.github.io/gecko/#/event/evt_98c043c19e4b</link>
+<guid isPermaLink="false">evt_98c043c19e4b</guid>
+<pubDate>Wed, 30 Dec 2026 18:43:50 +0000</pubDate>
+<category>research</category>
+<description>Language models are increasingly used to check scientific papers. When a model reports that it has checked a results table and found nothing wrong, how much is that worth? We test 14 current models on 240 fabricated and 120 genuine results tables. In each fabricated table we planted flaws of a known kind and kept everything else consistent. Models solve 70.8% of the items in which the numbers contradict each other. They solve 5.4% of those in which every number is possible but the table as a whole is too regular for independent experiments, for example because one column equals another plus a  — 来源：arxiv — 原文：https://arxiv.org/abs/2612.49090v1</description>
+</item>
+<item>
 <title>CD-Spec: Lossless Cross-Block Self-Speculative Decoding for Continuous Diffusion Language Models</title>
 <link>https://HuanMoovo.github.io/gecko/#/event/evt_264c8acbd34d</link>
 <guid isPermaLink="false">evt_264c8acbd34d</guid>
 <pubDate>Wed, 30 Dec 2026 18:37:51 +0000</pubDate>
 <category>research</category>
 <description>Continuous diffusion and flow language models (CDLMs) achieve strong reasoning, coding, and instruction-following performance through iterative bidirectional refinement. However, in blockwise generation, waiting for each block to finish all $T$ refinement steps before starting the next limits decoding speed, while shortcuts that skip steps or alter the sampler can compromise generation quality. We find that a block's interim predicted token sequence often matches its final output well before step $T$, even as its continuous state continues to evolve. We propose a training-free, algorithmically — 来源：arxiv — 原文：https://arxiv.org/abs/2612.49068v1</description>
+</item>
+<item>
+<title>EviMap: Measured Evidence as Memory for Self-Improving LLM Agent Harnesses</title>
+<link>https://HuanMoovo.github.io/gecko/#/event/evt_04c5358995e1</link>
+<guid isPermaLink="false">evt_04c5358995e1</guid>
+<pubDate>Wed, 30 Dec 2026 18:41:28 +0000</pubDate>
+<category>research</category>
+<description>When an agent solves a task after an edit to its harness, would it have succeeded anyway? We independently retest 63 apparent fixes on OfficeQA. In 23 cases, all prior attempts had failed. Even in this group, the original harnesses achieve a mean pass rate of 31.9% over six new trials per case. We introduce EviMap, a shared memory for optimizing the prompts, tools, and control logic of language agents. EviMap uses task histories to guide edits and assesses overall gains separately from individual fixes. Across three searches per method, EviMap improves mean test accuracy over the Meta-Harness  — 来源：arxiv — 原文：https://arxiv.org/abs/2612.48915v1</description>
 </item>
 <item>
 <title>Executable Financial Reasoning in the FinReason Cup: Program Induction and Rule-Based Audit Verification</title>
@@ -136,116 +216,28 @@
 <description>Template-generated reasoning benchmarks can state in each question the calculation it expects. We present an executable-reasoning pipeline for such benchmarks that calls no language model at prediction time. It identifies each question's template from its number-masked text, induces an exact-arithmetic program from the released solved instances, ships only components that reproduce every released gold value, and checks components on unlabelled draws against reference programs for the stated calculation. Unreleased templates receive programs transcribed with AI assistance and reviewed by the au — 来源：arxiv — 原文：https://arxiv.org/abs/2612.49058v1</description>
 </item>
 <item>
+<title>Concept Trajectories for Auditing Undesirable Behavior in Long-Form Generation</title>
+<link>https://HuanMoovo.github.io/gecko/#/event/evt_49dd1c7836ac</link>
+<guid isPermaLink="false">evt_49dd1c7836ac</guid>
+<pubDate>Wed, 30 Dec 2026 18:36:41 +0000</pubDate>
+<category>research</category>
+<description>Large language models (LLMs) can exhibit undesirable behaviors during long-form generation, yet it remains difficult to audit how behavior-associated signals unfold over the response. Most existing evaluations for undesirable behavior operate at the output level and provide limited evidence about when behavior-associated latent states appear and which internal concepts contribute to the behavior. We introduce CTA, a framework that provides audit evidence for long-form generation through concept trajectories. CTA maps word hidden states to a concept dictionary, scores local concept patterns, an — 来源：arxiv — 原文：https://arxiv.org/abs/2612.49062v1</description>
+</item>
+<item>
+<title>Learning with empirical measures: practical transformers with universality guarantees</title>
+<link>https://HuanMoovo.github.io/gecko/#/event/evt_d839a2951d49</link>
+<guid isPermaLink="false">evt_d839a2951d49</guid>
+<pubDate>Wed, 30 Dec 2026 18:32:42 +0000</pubDate>
+<category>research</category>
+<description>We propose the Quantile Transformer, a transformer-based architecture for learning with empirical measures. This architecture alleviates the computational burden of existing transformer layers for this task, which either require all-to-all particle interactions or rely on expensive optimal transport subprocedures. For measures on $\mathbb R$, we encode each empirical measure as a finite-dimensional token derived from order statistics and establish universal approximation guarantees for continuous maps on compact classes. For measures on $\mathbb R^d$, we extend both the construction and the un — 来源：arxiv — 原文：https://arxiv.org/abs/2612.49054v1</description>
+</item>
+<item>
 <title>Image Generation Is Not Pixel Reconstruction</title>
 <link>https://HuanMoovo.github.io/gecko/#/event/evt_ee695cd491ed</link>
 <guid isPermaLink="false">evt_ee695cd491ed</guid>
 <pubDate>Wed, 30 Dec 2026 18:31:58 +0000</pubDate>
 <category>generative</category>
 <description>Most latent image generators model representations learned for pixel reconstruction, preserving image-specific fine details. Yet image generation is not pixel reconstruction, as many realizations of these details remain plausible once global scene structure is established. Leaving fine details unspecified allows a generative prior to operate on a coarser representation, reducing the number of tokens processed at each sampling step. How much spatial structure should a prior supply for a stochastic decoder to render diverse, scene-consistent images in one forward pass? Guided by the principle ge — 来源：arxiv — 原文：https://arxiv.org/abs/2612.49053v1</description>
-</item>
-<item>
-<title>Asking or Confirming? How People and Simulated Users Answer AI Agents' Clarifying Questions</title>
-<link>https://HuanMoovo.github.io/gecko/#/event/evt_8abadda022c3</link>
-<guid isPermaLink="false">evt_8abadda022c3</guid>
-<pubDate>Wed, 30 Dec 2026 18:24:34 +0000</pubDate>
-<category>foundation_models</category>
-<description>AI agents built on large language models (LLMs) stop to ask clarifying questions when a request is underspecified. Often the question is a multiple-choice menu. The agent writes the options itself, usually puts its favourite first, and may mark it as recommended. So is the agent asking or confirming? We study the answers to 21,289 such questions that agents put to more than 3,000 people in two public logs, SWE-chat and Agent Arena. Developers working with coding agents take the agent's first option in 59% of the questions. They answer something else in 31% and leave 10% open. For general users — 来源：arxiv — 原文：https://arxiv.org/abs/2612.49042v1</description>
-</item>
-<item>
-<title>Judge the Image, Not the Words: Label-Free Self-Distillation against Text Bias in VLM Quality Judges</title>
-<link>https://HuanMoovo.github.io/gecko/#/event/evt_07ce925c1c74</link>
-<guid isPermaLink="false">evt_07ce925c1c74</guid>
-<pubDate>Wed, 30 Dec 2026 18:14:25 +0000</pubDate>
-<category>research</category>
-<description>Vision-language models increasingly judge image quality, yet the image rarely comes alone: prompts, captions and text inside the picture come with it. We show that this text largely decides the score. On five open judges, one line of negative description lowers the score of the same image by 1.3 to 2.0 points on a 1-5 scale, a caption printed into the picture works just as well, and a quality description that a person wrote for another image lowers agreement with human opinion by 0.25 to 0.47 SRCC. Yet the judges see the defects the text denies: they answer yes/no questions about them correctl — 来源：arxiv — 原文：https://arxiv.org/abs/2612.49023v1</description>
-</item>
-<item>
-<title>A generative language-model route from compositions to DFT-tested magnetic candidates in the Ce-Co-Fe-Cu system</title>
-<link>https://HuanMoovo.github.io/gecko/#/event/evt_94002eb33dfa</link>
-<guid isPermaLink="false">evt_94002eb33dfa</guid>
-<pubDate>Wed, 30 Dec 2026 17:58:47 +0000</pubDate>
-<category>research</category>
-<description>Cerium, the most abundant rare earth, is mined in surplus. We ask which compositions of cerium with cobalt, iron, and copper carry a net magnetic moment, and in which crystal structures. A generative language model proposes compositions, and CIF-LLaMA, a fine-tuned Llama 3, writes their structures from the cell composition alone. A universal potential and a magnetism screen reduce 167,823 valid structures to 371 for density functional theory (DFT). DFT reproduced the potential's energies to 0.011 eV/atom on average, and 90% of the 371 reach the DFT moment of ferromagnetic CeFe$_2$. Thirteen co — 来源：arxiv — 原文：https://arxiv.org/abs/2612.48995v1</description>
-</item>
-<item>
-<title>Reprise: Adapting Post-Trained Reasoning Language Models for Looping</title>
-<link>https://HuanMoovo.github.io/gecko/#/event/evt_c503476fae1a</link>
-<guid isPermaLink="false">evt_c503476fae1a</guid>
-<pubDate>Wed, 30 Dec 2026 18:00:00 +0000</pubDate>
-<category>research</category>
-<description>Looping offers a parameter-efficient approach for scaling language models. Through repeatedly applying a range of layers in latent space, the computational depth of the model can be expanded without increasing the model size. However, prior work primarily focuses on either training looped language models from scratch or adapting pre-trained base models. Training from scratch requires enormous computational resources, while adapting base models fails to meet the performance of post-trained models. Instead, we present Reprise, a novel approach to convert existing language models into looped mode — 来源：arxiv — 原文：https://arxiv.org/abs/2612.48999v1</description>
-</item>
-<item>
-<title>Large Language Models as Short-Answer Markers: Reference Answers, Rater Bias and the Human Agreement Ceiling on Public Benchmarks</title>
-<link>https://HuanMoovo.github.io/gecko/#/event/evt_27841687e7bc</link>
-<guid isPermaLink="false">evt_27841687e7bc</guid>
-<pubDate>Wed, 30 Dec 2026 17:58:45 +0000</pubDate>
-<category>foundation_models</category>
-<description>Short answers have traditionally been marked manually, which is slow and varies between markers. Large language models (LLMs) are increasingly used to automate this task, yet their agreement with human markers is rarely compared with the agreement between human markers, adjusted for trivial answers or examined for systematic rater effects. Six rater configurations of five LLMs (Claude Opus 5.5, GPT-5.6, Gemini 4 at two thinking levels, Kimi K3 and Llama 4 Maverick) marked 935 substantive answers from two public computer-science short-answer datasets, with and without a reference answer. Agreem — 来源：github · arxiv — 原文：https://arxiv.org/abs/2612.48971v1</description>
-</item>
-<item>
-<title>LOOM: A General-Purpose Data System Design for Pushing Verifiable Environments to the Capability Frontier</title>
-<link>https://HuanMoovo.github.io/gecko/#/event/evt_643c6bd5a44d</link>
-<guid isPermaLink="false">evt_643c6bd5a44d</guid>
-<pubDate>Wed, 30 Dec 2026 17:56:30 +0000</pubDate>
-<category>research</category>
-<description>Agents increasingly handle end-to-end engineering tasks across model development, from data preparation and environment setup to training and evaluation. What agents can learn from execution feedback depends on what we can verify. Existing verifiable data pipelines couple an environment, task generator, and grader to one capability or benchmark, limiting reuse, while mining only historical records narrows the tasks derivable from real environments. Expanding verifiable capabilities is therefore central to agent training data. We present LOOM, a general-purpose data system for verifiable tasks  — 来源：arxiv — 原文：https://arxiv.org/abs/2612.48987v1</description>
-</item>
-<item>
-<title>How Robust are Diffusion Classifiers to Data Poisoning Attacks?</title>
-<link>https://HuanMoovo.github.io/gecko/#/event/evt_4cfa680c50cd</link>
-<guid isPermaLink="false">evt_4cfa680c50cd</guid>
-<pubDate>Wed, 30 Dec 2026 17:44:21 +0000</pubDate>
-<category>research</category>
-<description>Diffusion classifiers (DCs) classify based on class-conditional reconstruction errors and have demonstrated promising robustness to test-time adversarial attacks. However, their robustness to training-time poisoning has been unexplored beyond specific settings. In this work, we initiate a systematic study of the robustness of DCs to data poisoning. We first evaluate DCs against targeted clean-label, backdoor, and indiscriminate poisoning attacks using accuracy-matched ResNets as a baseline. We find that both targeted clean-label and backdoor attacks are considerably less successful when applie — 来源：arxiv — 原文：https://arxiv.org/abs/2612.48958v1</description>
-</item>
-<item>
-<title>ProtoGuard: Safe and Token-Efficient LLM Agent Interaction Through Formal Protocols</title>
-<link>https://HuanMoovo.github.io/gecko/#/event/evt_455f961bd0b6</link>
-<guid isPermaLink="false">evt_455f961bd0b6</guid>
-<pubDate>Wed, 30 Dec 2026 17:33:06 +0000</pubDate>
-<category>agents</category>
-<description>LLM agent teams are commonly coordinated through workflow graphs, yet structural and input/output type checks do not ensure interaction safety: agents may deadlock, fail to propagate decisions, or act prematurely. Even with a sound interaction plan, runtime deviations remain possible. We introduce ProtoGuard, a framework that specifies multi-agent interactions as formal protocols and connects static validation with runtime governance. Building on multiparty session types (MPST), which provide rigorous guarantees of communication safety and progress, ProtoGuard uses an LLM to draft a global pro — 来源：arxiv — 原文：https://arxiv.org/abs/2612.48936v1</description>
-</item>
-<item>
-<title>PAMPA: Photos And Multilingual Polygon Annotations</title>
-<link>https://HuanMoovo.github.io/gecko/#/event/evt_377a9f14b363</link>
-<guid isPermaLink="false">evt_377a9f14b363</guid>
-<pubDate>Wed, 30 Dec 2026 17:15:18 +0000</pubDate>
-<category>research</category>
-<description>Vision-language models (VLMs) are gaining traction across many computer vision applications, including remote sensing (RS). However, most existing geocoded text datasets used for RS-VLMs stem from either captions of very high resolution imagery or land cover maps, limiting their vocabulary and geographic coverage. We introduce PAMPA, an open, multilingual release of 118M geolocated texts describing the Earth's surface. Its first component is a corpus of 99.9M sentences in 88 languages tied to 2.60M OpenStreetMap polygons, drawn from websites, Wikipedia and Wikivoyage articles along with mapper — 来源：arxiv — 原文：https://arxiv.org/abs/2612.48898v1</description>
-</item>
-<item>
-<title>HEP-JEPA2: Dissecting Self-supervised Latent Prediction for Collider Physics</title>
-<link>https://HuanMoovo.github.io/gecko/#/event/evt_8a95564b332f</link>
-<guid isPermaLink="false">evt_8a95564b332f</guid>
-<pubDate>Wed, 30 Dec 2026 17:12:17 +0000</pubDate>
-<category>research</category>
-<description>Self-supervised pretraining on unlabelled jets promises a single encoder for many collider tasks, trained without simulated labels. Joint-embedding predictive architectures (JEPAs) predict the representations of hidden particles from visible ones; because the targets come from the model itself, the prediction task and targets decide what the encoder learns. Here we dissect this behaviour on jets and introduce HEP-JEPA2. Starting from the HEP-JEPA task applied to single particles, we vary one choice at a time and probe what the encoder and teacher retain. We query hidden particles by momentum r — 来源：arxiv — 原文：https://arxiv.org/abs/2612.48890v1</description>
-</item>
-<item>
-<title>HE-FastSAC: Heterogeneous Training Objectives for Massively Parallel Off-Policy Reinforcement Learning</title>
-<link>https://HuanMoovo.github.io/gecko/#/event/evt_3561cb1df91f</link>
-<guid isPermaLink="false">evt_3561cb1df91f</guid>
-<pubDate>Wed, 30 Dec 2026 17:05:50 +0000</pubDate>
-<category>research</category>
-<description>Off-policy reinforcement learning has recently emerged as an alternative to on-policy methods on massively parallel simulators, since reusing replay-buffer data improves sample efficiency. Current recipes in this regime optimize actor and critic under a single training objective, whose hyperparameters are tuned per task or per benchmark suite. In this paper, we present HE-FastSAC, which instead trains a population of policies under heterogeneous training objectives in a single run, with minimal overhead. To this end, we partition the parallel environments into groups, each with its own target  — 来源：arxiv — 原文：https://arxiv.org/abs/2612.48879v1</description>
-</item>
-<item>
-<title>What Improves a Native Vector Illustration Generator? An Empirical Study of a Set-Flow Model Developed under 43 Blind Pairwise Tests</title>
-<link>https://HuanMoovo.github.io/gecko/#/event/evt_099c36b51a1a</link>
-<guid isPermaLink="false">evt_099c36b51a1a</guid>
-<pubDate>Wed, 30 Dec 2026 16:52:13 +0000</pubDate>
-<category>research</category>
-<description>We present DreamDraw v40, an open text-to-vector generator that produces layered, editable colour SVG illustrations natively: a 420M-parameter transformer generates an unordered set of path tokens by rectified flow, with no raster model, tracing or templates at generation time. Its training data are flat illustrations drawn offline by an openly licensed raster teacher, then vectorized and filtered. On MMSVG-Bench a vision-language judge finds 32% of its drawings clear, against 15% for OmniSVG-8B, a 20 times larger network ($p&lt;.001$). In a blind study with 12 independent raters and 200 prompts, — 来源：arxiv — 原文：https://arxiv.org/abs/2612.48847v1</description>
-</item>
-<item>
-<title>GaIR-Agent: Gaussian Inverse Rendering via Closed-Loop Reasoning and Physical Refinement</title>
-<link>https://HuanMoovo.github.io/gecko/#/event/evt_df2eaaa90625</link>
-<guid isPermaLink="false">evt_df2eaaa90625</guid>
-<pubDate>Wed, 30 Dec 2026 16:41:39 +0000</pubDate>
-<category>research</category>
-<description>Recovering editable materials and illumination from 3D Gaussian scenes is challenging because photometric fitting can entangle these factors, while dense material supervision incurs substantial generation costs. We propose GaIR-Agent, the first agentic framework for Gaussian inverse rendering, which couples visual reasoning with physically based optimization to adapt supervision and fitting to scene evidence. A Scene Analysis Agent initializes illumination and groups related views for joint material-target generation. An Evaluator Agent diagnoses attribute-specific defects through explicit sco — 来源：arxiv — 原文：https://arxiv.org/abs/2612.48566v1</description>
 </item>
 </channel>
 </rss>

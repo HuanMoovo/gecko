@@ -5,7 +5,7 @@
 <link>https://HuanMoovo.github.io/gecko/</link>
 <description>按事件热度筛选：独立来源越多越靠前（半衰期 18h）</description>
 <language>zh-cn</language>
-<lastBuildDate>Thu, 31 Dec 2026 19:18:48 +0000</lastBuildDate>
+<lastBuildDate>Fri, 01 Jan 2027 01:03:43 +0000</lastBuildDate>
 <atom:link href="https://HuanMoovo.github.io/gecko/data/feed-top.xml" rel="self" type="application/rss+xml"/>
 <item>
 <title>Samsung Account AIOps: Practical use cases and expanding autonomy with Amazon Bedrock AgentCore</title>
@@ -40,6 +40,14 @@
 <description>The dust scattering phase function and its polarization of the debris disk around HR~4796A have been difficult to explain using spherical grains. We utilize glitterin, which is a neural network trained on scattering of irregularly shaped grains and systematically analyze the effects of the complex refractive index (n+ik) and size distribution. We model the phase functions Z11* at i'-band (lambda=762 nm) and z'-band (lambda=909 nm) observed with the Magellan extreme adaptive optics instrument (MagAO-X). We also incorporate the phase function at K1-band (2.05 um) and its linear polarization frac — 来源：qbitai · google_ai_blog · hackernews · arxiv · verge_ai · techcrunch_ai — 原文：https://arxiv.org/abs/2612.45760v1</description>
 </item>
 <item>
+<title>unkernel</title>
+<link>https://HuanMoovo.github.io/gecko/#/event/evt_49dd1c7836ac</link>
+<guid isPermaLink="false">evt_49dd1c7836ac</guid>
+<pubDate>Thu, 31 Dec 2026 23:47:39 +0000</pubDate>
+<category>infrastructure</category>
+<description>unkernel unkernel describes itself as "a real Linux kernel, compiled to WebAssembly". It's a new project from Pooya Parsa , who has serious open source credentials as maintainer/creator of Nitro , H3 , and UnJS . I've previously experimented with v86 for running Linux in WebAssembly, but that project emulates an entire computer where unkernel offers a smaller and faster mechanism where syscalls are handled directly by the kernel running as native WASM. The project launched in November but is already attracting a flurry of activity. It works great in a browser, but I'm also excited about its po — 来源：arxiv · simonwillison — 原文：https://simonwillison.net/2026/Dec/31/unkernel/</description>
+</item>
+<item>
 <title>Agnes-AI/Agnes-3.1-Flash</title>
 <link>https://HuanMoovo.github.io/gecko/#/event/evt_a1eb48b0f7ec</link>
 <guid isPermaLink="false">evt_a1eb48b0f7ec</guid>
@@ -54,6 +62,22 @@
 <pubDate>Thu, 31 Dec 2026 16:34:00 +0000</pubDate>
 <category>research</category>
 <description>In a linear structural causal model, every directed edge carries a direct causal effect, and confounding is modeled by correlated error terms (bidirected edges). An effect is generically identifiable if, for almost all parameter values, it can be recovered from the covariances of the observed variables. For models whose directed edges form a tree, recent randomized polynomial-time algorithms decide whether an effect generically has one, two, or infinitely many solutions, i.e., values consistent with these covariances. However, they rely on polynomial identity testing and do not explain why an  — 来源：hackernews · arxiv — 原文：https://arxiv.org/abs/2612.49087v1</description>
+</item>
+<item>
+<title>Google treated consent as a 'speed bump' in the AI race – a $1B miscalculation</title>
+<link>https://HuanMoovo.github.io/gecko/#/event/evt_1710eb37c656</link>
+<guid isPermaLink="false">evt_1710eb37c656</guid>
+<pubDate>Thu, 31 Dec 2026 19:27:22 +0000</pubDate>
+<category>industry</category>
+<description>来源：google_ai_blog · verge_ai · hackernews — 原文：https://www.theguardian.com/technology/2026/dec/31/google-ai-schools-consent</description>
+</item>
+<item>
+<title>inclusionAI/GroovaMusic</title>
+<link>https://HuanMoovo.github.io/gecko/#/event/evt_c23014ebce97</link>
+<guid isPermaLink="false">evt_c23014ebce97</guid>
+<pubDate>Thu, 31 Dec 2026 06:07:47 +0000</pubDate>
+<category>open_source</category>
+<description>Hugging Face 模型 · text-to-audio · 下载 23 · 收藏 88 — 来源：huggingface — 原文：https://huggingface.co/inclusionAI/GroovaMusic</description>
 </item>
 <item>
 <title>[AINews] Alibaba ships the #3 Image model (and the #1 TTS model): Qwen Image 3.5 and Qwen Audio 4... but no longer open</title>
@@ -78,166 +102,6 @@
 <pubDate>Thu, 31 Dec 2026 11:13:53 +0000</pubDate>
 <category>industry</category>
 <description>来源：techcrunch_ai · huggingface · hackernews — 原文：https://www.phoronix.com/review/nvidia-nouveau-eoy2026</description>
-</item>
-<item>
-<title>In-Place Updating of Neural Network Weights in NOR Flash Memory Without Erase Operations</title>
-<link>https://HuanMoovo.github.io/gecko/#/event/evt_e3ed796d4381</link>
-<guid isPermaLink="false">evt_e3ed796d4381</guid>
-<pubDate>Wed, 30 Dec 2026 17:59:30 +0000</pubDate>
-<category>research</category>
-<description>Neural networks deployed on microcontrollers often need to be updated to remain accurate for new users and new classes. However, a program operation in NOR flash can only clear bits, whereas setting a bit requires a complete 4 KB block to be erased. Installing a retrained network usually means erasing almost every block of the previous version. In this paper, we propose InPlace, a training method in which the server knows the bytes stored on the device and restricts training to weight values that can be reached by clearing bits. At most 10% of the weights change per update. In addition, a smal — 来源：arxiv · verge_ai — 原文：https://arxiv.org/abs/2612.48998v1</description>
-</item>
-<item>
-<title>Video-as-Code: Compressing Videos into Executable Scene Programs</title>
-<link>https://HuanMoovo.github.io/gecko/#/event/evt_ffbca88e2857</link>
-<guid isPermaLink="false">evt_ffbca88e2857</guid>
-<pubDate>Wed, 30 Dec 2026 18:27:02 +0000</pubDate>
-<category>research</category>
-<description>Computer graphics can render an entire video from a compact description of a moving scene. Recent advances in large language models (LLMs) enable coding agents to interpret visual scenes and generate code to recreate them. What if we used code to compress video? We present Video-as-Code (VaC), in which a coding agent first writes a program to reconstruct the scene in 3D and then compresses the program and its data under a given bit budget. We introduce a two-level optimization framework in which the agent revises the program structure and allocates bits, while gradients refine continuous scene — 来源：github · arxiv · simonwillison — 原文：https://arxiv.org/abs/2612.49045v1</description>
-</item>
-<item>
-<title>California outlaws free AI tools that won't tag your pictures</title>
-<link>https://HuanMoovo.github.io/gecko/#/event/evt_f775a3644901</link>
-<guid isPermaLink="false">evt_f775a3644901</guid>
-<pubDate>Thu, 31 Dec 2026 08:00:01 +0000</pubDate>
-<category>industry</category>
-<description>来源：aws_ml · arxiv · hackernews — 原文：https://reclaimthenet.org/california-outlaws-ai-tools-without-image-tagging</description>
-</item>
-<item>
-<title>Google pulls yet another Pixel AI feature that it hyped at launch</title>
-<link>https://HuanMoovo.github.io/gecko/#/event/evt_1710eb37c656</link>
-<guid isPermaLink="false">evt_1710eb37c656</guid>
-<pubDate>Wed, 30 Dec 2026 11:00:48 +0000</pubDate>
-<category>industry</category>
-<description>After making its debut on the Pixel 10 last year, Google is now scrapping the Camera Coach feature that's designed to help you take better photos. In an email sent to Pixel users, Google says Camera Coach will be automatically removed from the Camera app on Pixel 10 and Pixel 11 devices on January 31st, […] — 来源：google_ai_blog · verge_ai · hackernews — 原文：https://www.theverge.com/tech/1063485/google-pixel-ai-removes-camera-coach-feature</description>
-</item>
-<item>
-<title>I stopped letting coding agents pretend to be me</title>
-<link>https://HuanMoovo.github.io/gecko/#/event/evt_29fab4f810db</link>
-<guid isPermaLink="false">evt_29fab4f810db</guid>
-<pubDate>Thu, 31 Dec 2026 14:46:00 +0000</pubDate>
-<category>agents</category>
-<description>来源：hackernews · github · latent_space — 原文：https://www.alexghr.me/blog/coding-agent-identity/</description>
-</item>
-<item>
-<title>Guarantees for Receding-Horizon Logical Planning Integrated with Model Predictive Control</title>
-<link>https://HuanMoovo.github.io/gecko/#/event/evt_8618b92c0e47</link>
-<guid isPermaLink="false">evt_8618b92c0e47</guid>
-<pubDate>Wed, 30 Dec 2026 17:57:10 +0000</pubDate>
-<category>research</category>
-<description>Background A controller may reach every requested pose while the planner fails to finish the task. Even when the task succeeds, the cost of correcting an inaccurate motion can change which plan is prefer- able. Objectives We ask when receding-horizon logical planning coupled to model predictive control (MPC) reaches a verified goal and how much more execution can cost than the best certified plan under the same action budget and execution rules. Methods We use a fuzzy representation of the measured state and an estimate of the closed-loop sensitivity to correct the MPC parameters for a selecte — 来源：hackernews · arxiv — 原文：https://arxiv.org/abs/2612.48647v1</description>
-</item>
-<item>
-<title>Anisotropic Gaussian Follow-the-Perturbed-Leader for Structured Online Learning</title>
-<link>https://HuanMoovo.github.io/gecko/#/event/evt_57bae59f8608</link>
-<guid isPermaLink="false">evt_57bae59f8608</guid>
-<pubDate>Wed, 30 Dec 2026 18:23:46 +0000</pubDate>
-<category>research</category>
-<description>In online learning with a finite set of actions in $\mathbb{R}^d$ and linear rewards, follow-the-perturbed-leader (FTPL) is oracle-efficient, requiring a single linear optimisation per round, but its regret is well understood mainly when the perturbations are independent across coordinates. We present a regret bound for Gaussian FTPL with an arbitrary covariance, in terms of a novel measure of the mutual compatibility of the covariance and the action and reward sets. Using our bound, we show that for maximum matchings of the complete graph on $2m+1$ vertices with rewards determined predominant — 来源：qbitai · arxiv — 原文：https://arxiv.org/abs/2612.49037v1</description>
-</item>
-<item>
-<title>Towards Generalizable and Explainable End-to-End Sensor Self-Calibration for Safer Vehicle Perception</title>
-<link>https://HuanMoovo.github.io/gecko/#/event/evt_4540db4cc39b</link>
-<guid isPermaLink="false">evt_4540db4cc39b</guid>
-<pubDate>Wed, 30 Dec 2026 18:57:17 +0000</pubDate>
-<category>research</category>
-<description>Vehicle perception sensors require accurate calibration for multi-modal sensor fusion. In practice, such sensors undergo end-of-line calibration. However, mechanical displacement, vibration, and temperature variations can affect their calibration during vehicle operation. Therefore, we consider continuous self-calibration under natural driving conditions. State-of-the-art methods often rely on deep learning, but the training domain can limit their generalization capability. Modeling the risk of such black-box algorithms in terms of a vehicle's operational design domain remains an open question — 来源：arxiv — 原文：https://arxiv.org/abs/2612.49116v1</description>
-</item>
-<item>
-<title>Air-Ground Cooperative Perception of Off-Road Traversability for GNSS-Denied Environments without Prior Maps</title>
-<link>https://HuanMoovo.github.io/gecko/#/event/evt_eed82cfbc6d3</link>
-<guid isPermaLink="false">evt_eed82cfbc6d3</guid>
-<pubDate>Wed, 30 Dec 2026 18:58:13 +0000</pubDate>
-<category>research</category>
-<description>An aerial robot can see a track hidden from a ground robot. We study air-ground cooperative perception without a prior terrain map or reliable satellite positioning. To choose a path, the ground robot must locate the track relative to its wheels. Aerial scans and position updates share a limited radio link. Timing and relative position errors can shift the track on the map. To save bandwidth, the ground robot derives registration features from the same aerial semantic point cloud it uses to map traversability. It matches tree trunks and other shared surfaces to estimate rotation and correct th — 来源：arxiv — 原文：https://arxiv.org/abs/2612.48133v1</description>
-</item>
-<item>
-<title>FocusBranch 2: Fast Few-Pixel Robustness Verification on GPUs</title>
-<link>https://HuanMoovo.github.io/gecko/#/event/evt_3752de9f245e</link>
-<guid isPermaLink="false">evt_3752de9f245e</guid>
-<pubDate>Wed, 30 Dec 2026 18:52:48 +0000</pubDate>
-<category>research</category>
-<description>Changing a few pixels can be enough to flip an image classifier's prediction. Proving that no such perturbation exists is a combinatorial problem: even for five pixels, an MNIST image has over $10^{12}$ sets of pixels to rule out. FocusBranch tackles this problem by branch-and-bound over nodes, i.e., sets of perturbed images, and verifies more instances than earlier tools. However, its evaluation took hundreds of GPU-hours and still left 12% of the instances unresolved. We present FocusBranch 2, a re-engineered implementation that accelerates every stage of the verification process. (1) For se — 来源：arxiv — 原文：https://arxiv.org/abs/2612.49125v1</description>
-</item>
-<item>
-<title>GraphSim: A Library for GNN-based Rigid-Body Physics Prediction</title>
-<link>https://HuanMoovo.github.io/gecko/#/event/evt_fd33aba0ba3d</link>
-<guid isPermaLink="false">evt_fd33aba0ba3d</guid>
-<pubDate>Wed, 30 Dec 2026 18:51:43 +0000</pubDate>
-<category>research</category>
-<description>Graph neural network (GNN) simulators predict the motion of rigid objects in contact by encoding a scene as a graph of interacting mesh or object nodes and processing it with message passing. This encode-process-decode pipeline is shared by several published methods, but only as separate codebases, if publicly available at all, which makes them hard to compare and benchmark. We present GraphSim, a PyTorch library in which these GNN models share one common pipeline with interchangeable graph building methods and decoding specifications. The models can therefore be directly compared and serve as — 来源：arxiv — 原文：https://arxiv.org/abs/2612.49119v1</description>
-</item>
-<item>
-<title>Causality-Inspired Learning for Synthetic Lethality Prediction in Human Cancers via Functional Perturbation Responses</title>
-<link>https://HuanMoovo.github.io/gecko/#/event/evt_640c757301d2</link>
-<guid isPermaLink="false">evt_640c757301d2</guid>
-<pubDate>Wed, 30 Dec 2026 18:52:30 +0000</pubDate>
-<category>research</category>
-<description>Synthetic lethality (SL) is a promising strategy for targeted cancer therapy, but experimental screening is costly and SL annotations remain incomplete, making it difficult for existing prediction methods to distinguish hidden SL pairs from non-SL ones. We adopt a causal perspective to derive a valid and distribution-free Boole--Fréchet (BF) lower bound on the SL probability of a gene pair from single- and double-gene perturbation responses, thereby helping distinguish some hidden SL pairs from genuine non-SL pairs. However, this conservative bound can be zero or nearly zero even for true SL p — 来源：arxiv — 原文：https://arxiv.org/abs/2612.49010v1</description>
-</item>
-<item>
-<title>FidOpt: A frictionless research exchange for biomedical imaging</title>
-<link>https://HuanMoovo.github.io/gecko/#/event/evt_ea15d001afbe</link>
-<guid isPermaLink="false">evt_ea15d001afbe</guid>
-<pubDate>Wed, 30 Dec 2026 18:47:21 +0000</pubDate>
-<category>research</category>
-<description>To compare a new method with the state of the art in biomedical image analysis, researchers gather datasets, write a unique preprocessing pipeline, pick splits, reimplement metrics and generate baselines. Every paper does this again, and a little differently: of the 111 papers on image registration and synthesis at MICCAI 2024 and 2025, we found only eight that use even one dataset with the same split as another paper on the same task. Results produce more doubt than trust. Progress built from previous results is severely impaired. While code and data are now commonly shared, reproducibility i — 来源：arxiv — 原文：https://arxiv.org/abs/2612.48856v1</description>
-</item>
-<item>
-<title>Cooked Data, Clean Report: Language Models Vouch for Fabricated Research Results</title>
-<link>https://HuanMoovo.github.io/gecko/#/event/evt_98c043c19e4b</link>
-<guid isPermaLink="false">evt_98c043c19e4b</guid>
-<pubDate>Wed, 30 Dec 2026 18:43:50 +0000</pubDate>
-<category>research</category>
-<description>Language models are increasingly used to check scientific papers. When a model reports that it has checked a results table and found nothing wrong, how much is that worth? We test 14 current models on 240 fabricated and 120 genuine results tables. In each fabricated table we planted flaws of a known kind and kept everything else consistent. Models solve 70.8% of the items in which the numbers contradict each other. They solve 5.4% of those in which every number is possible but the table as a whole is too regular for independent experiments, for example because one column equals another plus a  — 来源：arxiv — 原文：https://arxiv.org/abs/2612.49090v1</description>
-</item>
-<item>
-<title>CD-Spec: Lossless Cross-Block Self-Speculative Decoding for Continuous Diffusion Language Models</title>
-<link>https://HuanMoovo.github.io/gecko/#/event/evt_264c8acbd34d</link>
-<guid isPermaLink="false">evt_264c8acbd34d</guid>
-<pubDate>Wed, 30 Dec 2026 18:37:51 +0000</pubDate>
-<category>research</category>
-<description>Continuous diffusion and flow language models (CDLMs) achieve strong reasoning, coding, and instruction-following performance through iterative bidirectional refinement. However, in blockwise generation, waiting for each block to finish all $T$ refinement steps before starting the next limits decoding speed, while shortcuts that skip steps or alter the sampler can compromise generation quality. We find that a block's interim predicted token sequence often matches its final output well before step $T$, even as its continuous state continues to evolve. We propose a training-free, algorithmically — 来源：arxiv — 原文：https://arxiv.org/abs/2612.49068v1</description>
-</item>
-<item>
-<title>EviMap: Measured Evidence as Memory for Self-Improving LLM Agent Harnesses</title>
-<link>https://HuanMoovo.github.io/gecko/#/event/evt_04c5358995e1</link>
-<guid isPermaLink="false">evt_04c5358995e1</guid>
-<pubDate>Wed, 30 Dec 2026 18:41:28 +0000</pubDate>
-<category>research</category>
-<description>When an agent solves a task after an edit to its harness, would it have succeeded anyway? We independently retest 63 apparent fixes on OfficeQA. In 23 cases, all prior attempts had failed. Even in this group, the original harnesses achieve a mean pass rate of 31.9% over six new trials per case. We introduce EviMap, a shared memory for optimizing the prompts, tools, and control logic of language agents. EviMap uses task histories to guide edits and assesses overall gains separately from individual fixes. Across three searches per method, EviMap improves mean test accuracy over the Meta-Harness  — 来源：arxiv — 原文：https://arxiv.org/abs/2612.48915v1</description>
-</item>
-<item>
-<title>Executable Financial Reasoning in the FinReason Cup: Program Induction and Rule-Based Audit Verification</title>
-<link>https://HuanMoovo.github.io/gecko/#/event/evt_ef1feef8e6af</link>
-<guid isPermaLink="false">evt_ef1feef8e6af</guid>
-<pubDate>Wed, 30 Dec 2026 18:34:34 +0000</pubDate>
-<category>research</category>
-<description>Template-generated reasoning benchmarks can state in each question the calculation it expects. We present an executable-reasoning pipeline for such benchmarks that calls no language model at prediction time. It identifies each question's template from its number-masked text, induces an exact-arithmetic program from the released solved instances, ships only components that reproduce every released gold value, and checks components on unlabelled draws against reference programs for the stated calculation. Unreleased templates receive programs transcribed with AI assistance and reviewed by the au — 来源：arxiv — 原文：https://arxiv.org/abs/2612.49058v1</description>
-</item>
-<item>
-<title>Concept Trajectories for Auditing Undesirable Behavior in Long-Form Generation</title>
-<link>https://HuanMoovo.github.io/gecko/#/event/evt_49dd1c7836ac</link>
-<guid isPermaLink="false">evt_49dd1c7836ac</guid>
-<pubDate>Wed, 30 Dec 2026 18:36:41 +0000</pubDate>
-<category>research</category>
-<description>Large language models (LLMs) can exhibit undesirable behaviors during long-form generation, yet it remains difficult to audit how behavior-associated signals unfold over the response. Most existing evaluations for undesirable behavior operate at the output level and provide limited evidence about when behavior-associated latent states appear and which internal concepts contribute to the behavior. We introduce CTA, a framework that provides audit evidence for long-form generation through concept trajectories. CTA maps word hidden states to a concept dictionary, scores local concept patterns, an — 来源：arxiv — 原文：https://arxiv.org/abs/2612.49062v1</description>
-</item>
-<item>
-<title>Learning with empirical measures: practical transformers with universality guarantees</title>
-<link>https://HuanMoovo.github.io/gecko/#/event/evt_d839a2951d49</link>
-<guid isPermaLink="false">evt_d839a2951d49</guid>
-<pubDate>Wed, 30 Dec 2026 18:32:42 +0000</pubDate>
-<category>research</category>
-<description>We propose the Quantile Transformer, a transformer-based architecture for learning with empirical measures. This architecture alleviates the computational burden of existing transformer layers for this task, which either require all-to-all particle interactions or rely on expensive optimal transport subprocedures. For measures on $\mathbb R$, we encode each empirical measure as a finite-dimensional token derived from order statistics and establish universal approximation guarantees for continuous maps on compact classes. For measures on $\mathbb R^d$, we extend both the construction and the un — 来源：arxiv — 原文：https://arxiv.org/abs/2612.49054v1</description>
-</item>
-<item>
-<title>Image Generation Is Not Pixel Reconstruction</title>
-<link>https://HuanMoovo.github.io/gecko/#/event/evt_ee695cd491ed</link>
-<guid isPermaLink="false">evt_ee695cd491ed</guid>
-<pubDate>Wed, 30 Dec 2026 18:31:58 +0000</pubDate>
-<category>generative</category>
-<description>Most latent image generators model representations learned for pixel reconstruction, preserving image-specific fine details. Yet image generation is not pixel reconstruction, as many realizations of these details remain plausible once global scene structure is established. Leaving fine details unspecified allows a generative prior to operate on a coarser representation, reducing the number of tokens processed at each sampling step. How much spatial structure should a prior supply for a stochastic decoder to render diverse, scene-consistent images in one forward pass? Guided by the principle ge — 来源：arxiv — 原文：https://arxiv.org/abs/2612.49053v1</description>
 </item>
 </channel>
 </rss>

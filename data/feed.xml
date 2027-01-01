@@ -5,7 +5,7 @@
 <link>https://HuanMoovo.github.io/gecko/</link>
 <description>AI 前沿情报聚合 · 事件追踪 · 趋势雷达 · 每日智能报告（中/英/日）</description>
 <language>zh-cn</language>
-<lastBuildDate>Thu, 31 Dec 2026 19:18:48 +0000</lastBuildDate>
+<lastBuildDate>Fri, 01 Jan 2027 01:03:43 +0000</lastBuildDate>
 <atom:link href="https://HuanMoovo.github.io/gecko/data/feed.xml" rel="self" type="application/rss+xml"/>
 <item>
 <title>Samsung Account AIOps: Practical use cases and expanding autonomy with Amazon Bedrock AgentCore</title>
@@ -22,6 +22,22 @@
 <pubDate>Thu, 31 Dec 2026 17:56:15 +0000</pubDate>
 <category>industry</category>
 <description>Amazon EBS Adaptive Volumes (gp3a and io2a) bill storage on the data you store, not the capacity you provision, so migrated volumes can keep their on-premises sizes without paying for empty space. AWS Transform recommends the right EBS volume type for each workload during a migration assessment and migrates it onto adaptive volumes. — 来源：aws_ml — 原文：https://aws.amazon.com/blogs/machine-learning/reduce-block-storage-costs-with-amazon-ebs-adaptive-volumes-and-aws-transform/</description>
+</item>
+<item>
+<title>bulletphysics/bullet4 — Bullet Physics SDK: real-time collision detection and multi-physics simulation for VR, games, visual effects, robotics,</title>
+<link>https://HuanMoovo.github.io/gecko/#/event/evt_263f6db0f127</link>
+<guid isPermaLink="false">evt_263f6db0f127</guid>
+<pubDate>Thu, 31 Dec 2026 23:44:39 +0000</pubDate>
+<category>open_source</category>
+<description>Bullet Physics SDK: real-time collision detection and multi-physics simulation for VR, games, visual effects, robotics, machine learning etc. · topics: computer-animation, game-development, kinematics, pybullet, reinforcement-learning, robotics · ⭐ 15,039 · C++ — 来源：github — 原文：https://github.com/bulletphysics/bullet4</description>
+</item>
+<item>
+<title>riverai-org/River-1-Base</title>
+<link>https://HuanMoovo.github.io/gecko/#/event/evt_5249928fe810</link>
+<guid isPermaLink="false">evt_5249928fe810</guid>
+<pubDate>Thu, 31 Dec 2026 22:41:14 +0000</pubDate>
+<category>open_source</category>
+<description>Hugging Face 模型 · text-generation · 下载 0 · 收藏 181 — 来源：huggingface — 原文：https://huggingface.co/riverai-org/River-1-Base</description>
 </item>
 <item>
 <title>Information-based feature unlearning: A quantum-inspired perspective on trustworthy AI</title>
@@ -48,6 +64,14 @@
 <description>The dust scattering phase function and its polarization of the debris disk around HR~4796A have been difficult to explain using spherical grains. We utilize glitterin, which is a neural network trained on scattering of irregularly shaped grains and systematically analyze the effects of the complex refractive index (n+ik) and size distribution. We model the phase functions Z11* at i'-band (lambda=762 nm) and z'-band (lambda=909 nm) observed with the Magellan extreme adaptive optics instrument (MagAO-X). We also incorporate the phase function at K1-band (2.05 um) and its linear polarization frac — 来源：qbitai · google_ai_blog · hackernews · arxiv · verge_ai · techcrunch_ai — 原文：https://arxiv.org/abs/2612.45760v1</description>
 </item>
 <item>
+<title>unkernel</title>
+<link>https://HuanMoovo.github.io/gecko/#/event/evt_49dd1c7836ac</link>
+<guid isPermaLink="false">evt_49dd1c7836ac</guid>
+<pubDate>Thu, 31 Dec 2026 23:47:39 +0000</pubDate>
+<category>infrastructure</category>
+<description>unkernel unkernel describes itself as "a real Linux kernel, compiled to WebAssembly". It's a new project from Pooya Parsa , who has serious open source credentials as maintainer/creator of Nitro , H3 , and UnJS . I've previously experimented with v86 for running Linux in WebAssembly, but that project emulates an entire computer where unkernel offers a smaller and faster mechanism where syscalls are handled directly by the kernel running as native WASM. The project launched in November but is already attracting a flurry of activity. It works great in a browser, but I'm also excited about its po — 来源：arxiv · simonwillison — 原文：https://simonwillison.net/2026/Dec/31/unkernel/</description>
+</item>
+<item>
 <title>Agnes-AI/Agnes-3.1-Flash</title>
 <link>https://HuanMoovo.github.io/gecko/#/event/evt_a1eb48b0f7ec</link>
 <guid isPermaLink="false">evt_a1eb48b0f7ec</guid>
@@ -64,12 +88,36 @@
 <description>In a linear structural causal model, every directed edge carries a direct causal effect, and confounding is modeled by correlated error terms (bidirected edges). An effect is generically identifiable if, for almost all parameter values, it can be recovered from the covariances of the observed variables. For models whose directed edges form a tree, recent randomized polynomial-time algorithms decide whether an effect generically has one, two, or infinitely many solutions, i.e., values consistent with these covariances. However, they rely on polynomial identity testing and do not explain why an  — 来源：hackernews · arxiv — 原文：https://arxiv.org/abs/2612.49087v1</description>
 </item>
 <item>
+<title>Google treated consent as a 'speed bump' in the AI race – a $1B miscalculation</title>
+<link>https://HuanMoovo.github.io/gecko/#/event/evt_1710eb37c656</link>
+<guid isPermaLink="false">evt_1710eb37c656</guid>
+<pubDate>Thu, 31 Dec 2026 19:27:22 +0000</pubDate>
+<category>industry</category>
+<description>来源：google_ai_blog · verge_ai · hackernews — 原文：https://www.theguardian.com/technology/2026/dec/31/google-ai-schools-consent</description>
+</item>
+<item>
+<title>inclusionAI/GroovaMusic</title>
+<link>https://HuanMoovo.github.io/gecko/#/event/evt_c23014ebce97</link>
+<guid isPermaLink="false">evt_c23014ebce97</guid>
+<pubDate>Thu, 31 Dec 2026 06:07:47 +0000</pubDate>
+<category>open_source</category>
+<description>Hugging Face 模型 · text-to-audio · 下载 23 · 收藏 88 — 来源：huggingface — 原文：https://huggingface.co/inclusionAI/GroovaMusic</description>
+</item>
+<item>
 <title>Amazon SageMaker Optimized Generative AI inference recommendations are now available on your Amazon SageMaker HyperPod clusters</title>
 <link>https://HuanMoovo.github.io/gecko/#/event/evt_d7759425874d</link>
 <guid isPermaLink="false">evt_d7759425874d</guid>
 <pubDate>Wed, 30 Dec 2026 23:30:18 +0000</pubDate>
 <category>infrastructure</category>
 <description>Amazon SageMaker AI inference recommendations now run on your Amazon SageMaker HyperPod clusters. A recommendation job benchmarks candidate serving configurations on a node it adds to your cluster, against your own traffic, and returns a ranked, deployment-ready Kubernetes manifest for each one. — 来源：aws_ml — 原文：https://aws.amazon.com/blogs/machine-learning/amazon-sagemaker-optimized-generative-ai-inference-recommendations-are-now-available-on-your-amazon-sagemaker-hyperpod-clusters/</description>
+</item>
+<item>
+<title>AI is coming up with math that even experts find strange</title>
+<link>https://HuanMoovo.github.io/gecko/#/event/evt_c0d9030908fd</link>
+<guid isPermaLink="false">evt_c0d9030908fd</guid>
+<pubDate>Thu, 31 Dec 2026 19:27:58 +0000</pubDate>
+<category>industry</category>
+<description>AI may be coming up with ideas of its own now, including a strange new kind of math. — 来源：techcrunch_ai — 原文：https://techcrunch.com/2026/12/31/ai-is-coming-up-with-math-that-even-experts-find-strange/</description>
 </item>
 <item>
 <title>[AINews] Alibaba ships the #3 Image model (and the #1 TTS model): Qwen Image 3.5 and Qwen Audio 4... but no longer open</title>
@@ -144,12 +192,12 @@
 <description>来源：aws_ml · arxiv · hackernews — 原文：https://reclaimthenet.org/california-outlaws-ai-tools-without-image-tagging</description>
 </item>
 <item>
-<title>Google pulls yet another Pixel AI feature that it hyped at launch</title>
-<link>https://HuanMoovo.github.io/gecko/#/event/evt_1710eb37c656</link>
-<guid isPermaLink="false">evt_1710eb37c656</guid>
-<pubDate>Wed, 30 Dec 2026 11:00:48 +0000</pubDate>
-<category>industry</category>
-<description>After making its debut on the Pixel 10 last year, Google is now scrapping the Camera Coach feature that's designed to help you take better photos. In an email sent to Pixel users, Google says Camera Coach will be automatically removed from the Camera app on Pixel 10 and Pixel 11 devices on January 31st, […] — 来源：google_ai_blog · verge_ai · hackernews — 原文：https://www.theverge.com/tech/1063485/google-pixel-ai-removes-camera-coach-feature</description>
+<title>Claude Shannon: Scientific Aspects of Juggling (1993) [pdf]</title>
+<link>https://HuanMoovo.github.io/gecko/#/event/evt_66c9181689de</link>
+<guid isPermaLink="false">evt_66c9181689de</guid>
+<pubDate>Thu, 31 Dec 2026 22:05:00 +0000</pubDate>
+<category>foundation_models</category>
+<description>来源：verge_ai · hackernews — 原文：https://www.jonglage.net/theorie/notation/siteswap-avancee/refs/Claude%20Shannon%20-%20Scientific%20Aspects%20of%20Juggling.pdf</description>
 </item>
 <item>
 <title>I stopped letting coding agents pretend to be me</title>
@@ -176,6 +224,14 @@
 <description>In online learning with a finite set of actions in $\mathbb{R}^d$ and linear rewards, follow-the-perturbed-leader (FTPL) is oracle-efficient, requiring a single linear optimisation per round, but its regret is well understood mainly when the perturbations are independent across coordinates. We present a regret bound for Gaussian FTPL with an arbitrary covariance, in terms of a novel measure of the mutual compatibility of the covariance and the action and reward sets. Using our bound, we show that for maximum matchings of the complete graph on $2m+1$ vertices with rewards determined predominant — 来源：qbitai · arxiv — 原文：https://arxiv.org/abs/2612.49037v1</description>
 </item>
 <item>
+<title>Towards Generalizable and Explainable End-to-End Sensor Self-Calibration for Safer Vehicle Perception</title>
+<link>https://HuanMoovo.github.io/gecko/#/event/evt_4540db4cc39b</link>
+<guid isPermaLink="false">evt_4540db4cc39b</guid>
+<pubDate>Wed, 30 Dec 2026 18:57:17 +0000</pubDate>
+<category>research</category>
+<description>Vehicle perception sensors require accurate calibration for multi-modal sensor fusion. In practice, such sensors undergo end-of-line calibration. However, mechanical displacement, vibration, and temperature variations can affect their calibration during vehicle operation. Therefore, we consider continuous self-calibration under natural driving conditions. State-of-the-art methods often rely on deep learning, but the training domain can limit their generalization capability. Modeling the risk of such black-box algorithms in terms of a vehicle's operational design domain remains an open question — 来源：arxiv — 原文：https://arxiv.org/abs/2612.49116v1</description>
+</item>
+<item>
 <title>AnthroVLA: Towards Human-Like Whole-Body Intelligence</title>
 <link>https://HuanMoovo.github.io/gecko/#/event/evt_ef033978f8a0</link>
 <guid isPermaLink="false">evt_ef033978f8a0</guid>
@@ -190,38 +246,6 @@
 <pubDate>Wed, 30 Dec 2026 18:59:37 +0000</pubDate>
 <category>research</category>
 <description>Motor decoders translate brain activity into movement, yet recorded neural populations rarely share a fixed correspondence across individuals or remain stable over time. As a result, even large pretrained motor decoders require fine-tuning or new unit embeddings whenever a subject, task or session changes. Here we introduce PANEA, a motor decoder that generalizes to novel brains across species without fine-tuning. By combining in-context estimation with population functional inversion, PANEA adapts to new subjects without any weight updates. Given a few calibration trials pairing neural activi — 来源：arxiv — 原文：https://arxiv.org/abs/2612.49156v1</description>
-</item>
-<item>
-<title>Threat Protection Configuration for AI-Assisted Programming</title>
-<link>https://HuanMoovo.github.io/gecko/#/event/evt_916cd66d0dd8</link>
-<guid isPermaLink="false">evt_916cd66d0dd8</guid>
-<pubDate>Wed, 30 Dec 2026 18:58:26 +0000</pubDate>
-<category>research</category>
-<description>AI coding assistants reduce programming effort, but over-reliance on them can bypass the attention, understanding, and judgment that programmers would otherwise exercise when writing code themselves. A programmer prompting an AI may reasonably want to finish the task at hand with little effort, even when longer-term goals, such as learning and software quality, call for more. Other stakeholders, such as instructors, mentors, and team leads, often share these goals but have little direct control over how the AI is used. We investigate how stakeholders can articulate their concerns as threat mod — 来源：arxiv — 原文：https://arxiv.org/abs/2612.49152v1</description>
-</item>
-<item>
-<title>Towards Generalizable and Explainable End-to-End Sensor Self-Calibration for Safer Vehicle Perception</title>
-<link>https://HuanMoovo.github.io/gecko/#/event/evt_4540db4cc39b</link>
-<guid isPermaLink="false">evt_4540db4cc39b</guid>
-<pubDate>Wed, 30 Dec 2026 18:57:17 +0000</pubDate>
-<category>research</category>
-<description>Vehicle perception sensors require accurate calibration for multi-modal sensor fusion. In practice, such sensors undergo end-of-line calibration. However, mechanical displacement, vibration, and temperature variations can affect their calibration during vehicle operation. Therefore, we consider continuous self-calibration under natural driving conditions. State-of-the-art methods often rely on deep learning, but the training domain can limit their generalization capability. Modeling the risk of such black-box algorithms in terms of a vehicle's operational design domain remains an open question — 来源：arxiv — 原文：https://arxiv.org/abs/2612.49116v1</description>
-</item>
-<item>
-<title>Do We Need Agents at Test Time? Rethinking Agentic Vision-and-Language Navigation</title>
-<link>https://HuanMoovo.github.io/gecko/#/event/evt_812e5b2467f8</link>
-<guid isPermaLink="false">evt_812e5b2467f8</guid>
-<pubDate>Wed, 30 Dec 2026 18:55:11 +0000</pubDate>
-<category>agents</category>
-<description>Does adaptive navigation require a planning agent at test time? Existing agentic vision-and-language navigation (VLN) methods rely on online reasoning to orchestrate skills, verify task progress, and recover from deviations. We observe that, while navigation tasks vary, much of their decision logic is shared across instructions and environments. This motivates \textbf{A2G} (\textbf{A}gents to \textbf{G}raphs), a framework that shifts agentic reasoning from online decision-making to offline policy construction. A2G compiles navigation experience into a reusable, executable policy graph through  — 来源：arxiv — 原文：https://arxiv.org/abs/2612.49133v1</description>
-</item>
-<item>
-<title>Center Then Whiten: Benchmarking Frozen ViTs on Dense Matching</title>
-<link>https://HuanMoovo.github.io/gecko/#/event/evt_28b9ea6eb191</link>
-<guid isPermaLink="false">evt_28b9ea6eb191</guid>
-<pubDate>Wed, 30 Dec 2026 18:55:18 +0000</pubDate>
-<category>research</category>
-<description>Finding the same point in two views of a scene is a natural test of a vision model. Yet cosine matching with frozen vision transformers can favor unrelated points simply because they occupy the same image location. Consider how DINOv2 and DINOv3 compare on two dense matching benchmarks, NAVI and SPair-71k. DINOv3 scores slightly higher on both if we extract its features before final normalization and lower if we extract them afterward. Subtracting each location's mean feature over unlabeled images removes both reversals. Even then, rescaling one feature axis can change a match. We prove that w — 来源：arxiv — 原文：https://arxiv.org/abs/2612.49134v1</description>
 </item>
 <item>
 <title>Evaluating Compression Techniques for 3D Gaussian Splatting-based Immersive Scene Streaming over 5G/B5G Networks</title>
@@ -248,12 +272,28 @@
 <description>An aerial robot can see a track hidden from a ground robot. We study air-ground cooperative perception without a prior terrain map or reliable satellite positioning. To choose a path, the ground robot must locate the track relative to its wheels. Aerial scans and position updates share a limited radio link. Timing and relative position errors can shift the track on the map. To save bandwidth, the ground robot derives registration features from the same aerial semantic point cloud it uses to map traversability. It matches tree trunks and other shared surfaces to estimate rotation and correct th — 来源：arxiv — 原文：https://arxiv.org/abs/2612.48133v1</description>
 </item>
 <item>
+<title>Threat Protection Configuration for AI-Assisted Programming</title>
+<link>https://HuanMoovo.github.io/gecko/#/event/evt_916cd66d0dd8</link>
+<guid isPermaLink="false">evt_916cd66d0dd8</guid>
+<pubDate>Wed, 30 Dec 2026 18:58:26 +0000</pubDate>
+<category>research</category>
+<description>AI coding assistants reduce programming effort, but over-reliance on them can bypass the attention, understanding, and judgment that programmers would otherwise exercise when writing code themselves. A programmer prompting an AI may reasonably want to finish the task at hand with little effort, even when longer-term goals, such as learning and software quality, call for more. Other stakeholders, such as instructors, mentors, and team leads, often share these goals but have little direct control over how the AI is used. We investigate how stakeholders can articulate their concerns as threat mod — 来源：arxiv — 原文：https://arxiv.org/abs/2612.49152v1</description>
+</item>
+<item>
 <title>FocusBranch 2: Fast Few-Pixel Robustness Verification on GPUs</title>
 <link>https://HuanMoovo.github.io/gecko/#/event/evt_3752de9f245e</link>
 <guid isPermaLink="false">evt_3752de9f245e</guid>
 <pubDate>Wed, 30 Dec 2026 18:52:48 +0000</pubDate>
 <category>research</category>
 <description>Changing a few pixels can be enough to flip an image classifier's prediction. Proving that no such perturbation exists is a combinatorial problem: even for five pixels, an MNIST image has over $10^{12}$ sets of pixels to rule out. FocusBranch tackles this problem by branch-and-bound over nodes, i.e., sets of perturbed images, and verifies more instances than earlier tools. However, its evaluation took hundreds of GPU-hours and still left 12% of the instances unresolved. We present FocusBranch 2, a re-engineered implementation that accelerates every stage of the verification process. (1) For se — 来源：arxiv — 原文：https://arxiv.org/abs/2612.49125v1</description>
+</item>
+<item>
+<title>Do We Need Agents at Test Time? Rethinking Agentic Vision-and-Language Navigation</title>
+<link>https://HuanMoovo.github.io/gecko/#/event/evt_812e5b2467f8</link>
+<guid isPermaLink="false">evt_812e5b2467f8</guid>
+<pubDate>Wed, 30 Dec 2026 18:55:11 +0000</pubDate>
+<category>agents</category>
+<description>Does adaptive navigation require a planning agent at test time? Existing agentic vision-and-language navigation (VLN) methods rely on online reasoning to orchestrate skills, verify task progress, and recover from deviations. We observe that, while navigation tasks vary, much of their decision logic is shared across instructions and environments. This motivates \textbf{A2G} (\textbf{A}gents to \textbf{G}raphs), a framework that shifts agentic reasoning from online decision-making to offline policy construction. A2G compiles navigation experience into a reusable, executable policy graph through  — 来源：arxiv — 原文：https://arxiv.org/abs/2612.49133v1</description>
 </item>
 <item>
 <title>QMimic: Simple and Fast Humanoid Motion Tracking with Model-Free Off-Policy Reinforcement Learning</title>
@@ -286,6 +326,14 @@
 <pubDate>Wed, 30 Dec 2026 18:51:43 +0000</pubDate>
 <category>research</category>
 <description>Graph neural network (GNN) simulators predict the motion of rigid objects in contact by encoding a scene as a graph of interacting mesh or object nodes and processing it with message passing. This encode-process-decode pipeline is shared by several published methods, but only as separate codebases, if publicly available at all, which makes them hard to compare and benchmark. We present GraphSim, a PyTorch library in which these GNN models share one common pipeline with interchangeable graph building methods and decoding specifications. The models can therefore be directly compared and serve as — 来源：arxiv — 原文：https://arxiv.org/abs/2612.49119v1</description>
+</item>
+<item>
+<title>Center Then Whiten: Benchmarking Frozen ViTs on Dense Matching</title>
+<link>https://HuanMoovo.github.io/gecko/#/event/evt_28b9ea6eb191</link>
+<guid isPermaLink="false">evt_28b9ea6eb191</guid>
+<pubDate>Wed, 30 Dec 2026 18:55:18 +0000</pubDate>
+<category>research</category>
+<description>Finding the same point in two views of a scene is a natural test of a vision model. Yet cosine matching with frozen vision transformers can favor unrelated points simply because they occupy the same image location. Consider how DINOv2 and DINOv3 compare on two dense matching benchmarks, NAVI and SPair-71k. DINOv3 scores slightly higher on both if we extract its features before final normalization and lower if we extract them afterward. Subtracting each location's mean feature over unlabeled images removes both reversals. Even then, rescaling one feature axis can change a match. We prove that w — 来源：arxiv — 原文：https://arxiv.org/abs/2612.49134v1</description>
 </item>
 <item>
 <title>Learning When to Forget at Long Contexts</title>
@@ -328,14 +376,6 @@
 <description>Top-1 mixture-of-experts routers are commonly regularized by the Switch auxiliary loss $L_{\rm sw}=N\sum_i f_iP_i$, which couples hard expert frequencies $f$ with mean soft routing probabilities $P$. It is widely believed that the loss attains its minimum value of 1 under uniform routing. We show that this claim is false. We prove the sharp infimum $\inf L_{\rm sw}=\frac{N}{\lfloor(N+1)^2/4\rfloor}=\frac{4+o(1)}{N}\quad(N\geq3)$. The bound is approached by routing all tokens evenly among roughly half the experts, leaving the rest unused. For each token, the routing probabilities approach a uni — 来源：arxiv — 原文：https://arxiv.org/abs/2612.49105v1</description>
 </item>
 <item>
-<title>A Unified 3D Generation Model for the Agent Era</title>
-<link>https://HuanMoovo.github.io/gecko/#/event/evt_3710a706d086</link>
-<guid isPermaLink="false">evt_3710a706d086</guid>
-<pubDate>Wed, 30 Dec 2026 18:43:11 +0000</pubDate>
-<category>agents</category>
-<description>In the agent era, 3D creation is increasingly shifting from single-pass synthesis toward closed-loop workflows that flexibly compose generation, inspection, and modification. Existing 3D generative systems, however, typically rely on specialized models trained for individual stages of a predefined workflow. We introduce TRELLIS.3, a unified 3D generative foundation model that decouples model training from workflow design. We formulate diverse 3D operations as conditional geometry generation within a designated spatial domain, guided by semantic references, 3D spatial cues, and clean geometric  — 来源：arxiv — 原文：https://arxiv.org/abs/2612.49085v1</description>
-</item>
-<item>
 <title>RestoreJev: Learning Agentic Image Restoration with System One Decisions</title>
 <link>https://HuanMoovo.github.io/gecko/#/event/evt_4bac1e545ea1</link>
 <guid isPermaLink="false">evt_4bac1e545ea1</guid>
@@ -360,52 +400,12 @@
 <description>Language models are increasingly used to check scientific papers. When a model reports that it has checked a results table and found nothing wrong, how much is that worth? We test 14 current models on 240 fabricated and 120 genuine results tables. In each fabricated table we planted flaws of a known kind and kept everything else consistent. Models solve 70.8% of the items in which the numbers contradict each other. They solve 5.4% of those in which every number is possible but the table as a whole is too regular for independent experiments, for example because one column equals another plus a  — 来源：arxiv — 原文：https://arxiv.org/abs/2612.49090v1</description>
 </item>
 <item>
-<title>CD-Spec: Lossless Cross-Block Self-Speculative Decoding for Continuous Diffusion Language Models</title>
-<link>https://HuanMoovo.github.io/gecko/#/event/evt_264c8acbd34d</link>
-<guid isPermaLink="false">evt_264c8acbd34d</guid>
-<pubDate>Wed, 30 Dec 2026 18:37:51 +0000</pubDate>
-<category>research</category>
-<description>Continuous diffusion and flow language models (CDLMs) achieve strong reasoning, coding, and instruction-following performance through iterative bidirectional refinement. However, in blockwise generation, waiting for each block to finish all $T$ refinement steps before starting the next limits decoding speed, while shortcuts that skip steps or alter the sampler can compromise generation quality. We find that a block's interim predicted token sequence often matches its final output well before step $T$, even as its continuous state continues to evolve. We propose a training-free, algorithmically — 来源：arxiv — 原文：https://arxiv.org/abs/2612.49068v1</description>
-</item>
-<item>
-<title>EviMap: Measured Evidence as Memory for Self-Improving LLM Agent Harnesses</title>
-<link>https://HuanMoovo.github.io/gecko/#/event/evt_04c5358995e1</link>
-<guid isPermaLink="false">evt_04c5358995e1</guid>
-<pubDate>Wed, 30 Dec 2026 18:41:28 +0000</pubDate>
-<category>research</category>
-<description>When an agent solves a task after an edit to its harness, would it have succeeded anyway? We independently retest 63 apparent fixes on OfficeQA. In 23 cases, all prior attempts had failed. Even in this group, the original harnesses achieve a mean pass rate of 31.9% over six new trials per case. We introduce EviMap, a shared memory for optimizing the prompts, tools, and control logic of language agents. EviMap uses task histories to guide edits and assesses overall gains separately from individual fixes. Across three searches per method, EviMap improves mean test accuracy over the Meta-Harness  — 来源：arxiv — 原文：https://arxiv.org/abs/2612.48915v1</description>
-</item>
-<item>
-<title>Executable Financial Reasoning in the FinReason Cup: Program Induction and Rule-Based Audit Verification</title>
-<link>https://HuanMoovo.github.io/gecko/#/event/evt_ef1feef8e6af</link>
-<guid isPermaLink="false">evt_ef1feef8e6af</guid>
-<pubDate>Wed, 30 Dec 2026 18:34:34 +0000</pubDate>
-<category>research</category>
-<description>Template-generated reasoning benchmarks can state in each question the calculation it expects. We present an executable-reasoning pipeline for such benchmarks that calls no language model at prediction time. It identifies each question's template from its number-masked text, induces an exact-arithmetic program from the released solved instances, ships only components that reproduce every released gold value, and checks components on unlabelled draws against reference programs for the stated calculation. Unreleased templates receive programs transcribed with AI assistance and reviewed by the au — 来源：arxiv — 原文：https://arxiv.org/abs/2612.49058v1</description>
-</item>
-<item>
-<title>Concept Trajectories for Auditing Undesirable Behavior in Long-Form Generation</title>
-<link>https://HuanMoovo.github.io/gecko/#/event/evt_49dd1c7836ac</link>
-<guid isPermaLink="false">evt_49dd1c7836ac</guid>
-<pubDate>Wed, 30 Dec 2026 18:36:41 +0000</pubDate>
-<category>research</category>
-<description>Large language models (LLMs) can exhibit undesirable behaviors during long-form generation, yet it remains difficult to audit how behavior-associated signals unfold over the response. Most existing evaluations for undesirable behavior operate at the output level and provide limited evidence about when behavior-associated latent states appear and which internal concepts contribute to the behavior. We introduce CTA, a framework that provides audit evidence for long-form generation through concept trajectories. CTA maps word hidden states to a concept dictionary, scores local concept patterns, an — 来源：arxiv — 原文：https://arxiv.org/abs/2612.49062v1</description>
-</item>
-<item>
-<title>Learning with empirical measures: practical transformers with universality guarantees</title>
-<link>https://HuanMoovo.github.io/gecko/#/event/evt_d839a2951d49</link>
-<guid isPermaLink="false">evt_d839a2951d49</guid>
-<pubDate>Wed, 30 Dec 2026 18:32:42 +0000</pubDate>
-<category>research</category>
-<description>We propose the Quantile Transformer, a transformer-based architecture for learning with empirical measures. This architecture alleviates the computational burden of existing transformer layers for this task, which either require all-to-all particle interactions or rely on expensive optimal transport subprocedures. For measures on $\mathbb R$, we encode each empirical measure as a finite-dimensional token derived from order statistics and establish universal approximation guarantees for continuous maps on compact classes. For measures on $\mathbb R^d$, we extend both the construction and the un — 来源：arxiv — 原文：https://arxiv.org/abs/2612.49054v1</description>
-</item>
-<item>
-<title>Return to the Rules: Black-Box LLMs Synthesizing Self-Evolving White-Box Decision Strategies on AI-Esport Bench</title>
-<link>https://HuanMoovo.github.io/gecko/#/event/evt_59650becea2c</link>
-<guid isPermaLink="false">evt_59650becea2c</guid>
-<pubDate>Wed, 30 Dec 2026 18:29:12 +0000</pubDate>
-<category>research</category>
-<description>Deep reinforcement learning produces strong game players that are hard to audit or repair, while hand-written rules are inspectable yet bounded by manual authoring complexity. We study Return to the Rules as an offline decision-optimization paradigm in program space: building on pretrained priors, a coding agent writes, tests, and evolves a standalone rule policy through local practice and log inspection, then freezes the code for real-time play with zero LLM calls. AI-Esport Bench evaluates submitted policies in direct relative competition across seven games in four genres and 124,568 matches — 来源：arxiv — 原文：https://arxiv.org/abs/2612.49047v1</description>
+<title>40k ChatGPT credits vanished eight hours before the end of 2026</title>
+<link>https://HuanMoovo.github.io/gecko/#/event/evt_4ec137916908</link>
+<guid isPermaLink="false">evt_4ec137916908</guid>
+<pubDate>Fri, 01 Jan 2027 00:19:34 +0000</pubDate>
+<category>foundation_models</category>
+<description>Big sadge. In September or so OpenAI granted 62,500 credits to Pro subscribers with an expiration date of 12&amp;#x2F;31. Naturally, I assumed that meant the end of the day!!!&lt;p&gt;At 4 PM PST, my remaining 40,000 credits vanished and a bunch of tasks I had running in the background abruptly stopped.&lt;p&gt;Also when I last checked, i had 40% of my weekly usage still remaining. That is also now at 0%&lt;p&gt;Was this a bug&amp;#x2F;unintended UTC cutoff? I imagine most customers expected to be able to use their credits through the end of December 31st... — 来源：hackernews — 原文：https://news.ycombinator.com/item?id=51140704</description>
 </item>
 </channel>
 </rss>

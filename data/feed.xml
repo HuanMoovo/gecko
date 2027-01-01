@@ -5,8 +5,24 @@
 <link>https://HuanMoovo.github.io/gecko/</link>
 <description>AI 前沿情报聚合 · 事件追踪 · 趋势雷达 · 每日智能报告（中/英/日）</description>
 <language>zh-cn</language>
-<lastBuildDate>Fri, 01 Jan 2027 12:00:44 +0000</lastBuildDate>
+<lastBuildDate>Fri, 01 Jan 2027 21:54:56 +0000</lastBuildDate>
 <atom:link href="https://HuanMoovo.github.io/gecko/data/feed.xml" rel="self" type="application/rss+xml"/>
+<item>
+<title>[Dataset] WaltonFuture/Riemann-8K-SFT</title>
+<link>https://HuanMoovo.github.io/gecko/#/event/evt_ab5930aa91bc</link>
+<guid isPermaLink="false">evt_ab5930aa91bc</guid>
+<pubDate>Fri, 01 Jan 2027 15:09:49 +0000</pubDate>
+<category>research</category>
+<description>Hugging Face 数据集 · 下载 2,591 · 收藏 255 — 来源：huggingface — 原文：https://huggingface.co/datasets/WaltonFuture/Riemann-8K-SFT</description>
+</item>
+<item>
+<title>Whose Line Is It Anyway? LLM-Mediated Interaction Design in Dramamancer</title>
+<link>https://HuanMoovo.github.io/gecko/#/event/evt_29fab4f810db</link>
+<guid isPermaLink="false">evt_29fab4f810db</guid>
+<pubDate>Fri, 01 Jan 2027 13:40:26 +0000</pubDate>
+<category>research</category>
+<description>Incorporating LLM-driven agents into software can increase its flexibility---but the innumerable interaction trajectories made possible in open-ended human-agent interactions are difficult for interaction designers to anticipate and constrain. We investigate LLM-mediated open-endedness, and how designers create strategies to manage it, through a study of Dramamancer: a platform for playing and authoring LLM-driven interactive narratives. We analyze traces and themes from an 8-month public deployment and a 2-month first-person engagement as a community of practice with 7 authors, including 3 au — 来源：hackernews · github · latent_space · arxiv — 原文：https://arxiv.org/abs/2612.50896v1</description>
+</item>
 <item>
 <title>ecogpt/preemptive-prompter</title>
 <link>https://HuanMoovo.github.io/gecko/#/event/evt_84d1a4f8f830</link>
@@ -24,12 +40,44 @@
 <description>Hugging Face 模型 · model · 下载 25 · 收藏 104 — 来源：huggingface — 原文：https://huggingface.co/pewdsiepie/Ajax-9B-GGUF</description>
 </item>
 <item>
+<title>Meet the new tech laws of 2027</title>
+<link>https://HuanMoovo.github.io/gecko/#/event/evt_f775a3644901</link>
+<guid isPermaLink="false">evt_f775a3644901</guid>
+<pubDate>Fri, 01 Jan 2027 13:00:00 +0000</pubDate>
+<category>industry</category>
+<description>As of today, AI and social media users in many states are living under new rules meant to limit online mental health hazards, rising energy costs, undisclosed AI deepfakes, and more. The laws include bans on algorithmic social media feeds for kids, demands for transparency for frontier AI model companies, and restrictions on how AI […] — 来源：aws_ml · arxiv · hackernews · verge_ai — 原文：https://www.theverge.com/policy/1062472/state-tech-ai-laws-2027</description>
+</item>
+<item>
+<title>Plaud says a hacker may have accessed your private recordings and conversations</title>
+<link>https://HuanMoovo.github.io/gecko/#/event/evt_8091b7a6b484</link>
+<guid isPermaLink="false">evt_8091b7a6b484</guid>
+<pubDate>Fri, 01 Jan 2027 21:08:31 +0000</pubDate>
+<category>industry</category>
+<description>Has someone ever recorded you with a Plaud AI voice recorder? It's possible that a hacker now has a complete recording, transcription, and / or AI summary of things you said. Plaud just announced a data breach, one where a hacker actually accessed the data. Plaud is one of the most popular brands of standalone […] — 来源：verge_ai — 原文：https://www.theverge.com/tech/1064085/plaud-data-breach-december-2026-ai-recorder</description>
+</item>
+<item>
+<title>How to regain control of your feed if you’re sticking with social media</title>
+<link>https://HuanMoovo.github.io/gecko/#/event/evt_ade22c93c6bf</link>
+<guid isPermaLink="false">evt_ade22c93c6bf</guid>
+<pubDate>Fri, 01 Jan 2027 18:00:00 +0000</pubDate>
+<category>industry</category>
+<description>Quitting social media is easier said than done. But, if you're tired of your feeds and aren't ready to give up social media altogether, you can take steps to reclaim your feed and make it work for you again. — 来源：techcrunch_ai — 原文：https://techcrunch.com/2027/01/01/social-medias-next-evolution-user-controlled-algorithms/</description>
+</item>
+<item>
 <title>Samsung Account AIOps: Practical use cases and expanding autonomy with Amazon Bedrock AgentCore</title>
 <link>https://HuanMoovo.github.io/gecko/#/event/evt_b24021b6f9c8</link>
 <guid isPermaLink="false">evt_b24021b6f9c8</guid>
 <pubDate>Thu, 31 Dec 2026 15:38:20 +0000</pubDate>
 <category>agents</category>
 <description>Samsung Account's SRE team runs a multiagent AIOps system on Amazon Bedrock AgentCore to help operate a service used by about 2.1 billion people. In this second post, see how the system is used day to day, how the team's work has shifted toward agentic engineering, and how they're preparing for greater operational autonomy. — 来源：aws_ml · arxiv · github — 原文：https://aws.amazon.com/blogs/machine-learning/samsung-account-aiops-practical-use-cases-and-expanding-autonomy-with-amazon-bedrock-agentcore/</description>
+</item>
+<item>
+<title>Sycophancy as Reweighting: An Interpretable Model of How LLMs Yield to Users</title>
+<link>https://HuanMoovo.github.io/gecko/#/event/evt_49dd1c7836ac</link>
+<guid isPermaLink="false">evt_49dd1c7836ac</guid>
+<pubDate>Thu, 31 Dec 2026 23:47:39 +0000</pubDate>
+<category>foundation_models</category>
+<description>LLM sycophancy refers to the tendency of large language models (LLMs) to change their answers to agree with users. Due to the stochastic nature of LLM outputs, sycophancy itself is probabilistic. In particular, our preliminary analysis reveals that LLM sycophancy is anchored to the LLM's own initial answer distribution. Based on this finding, we introduce a two-stage probabilistic model that decomposes the influence of user suggestions through a reweighting factor on the LLM's initial answer distribution. The model separates the tendency to reconsider an initial answer, the preference for reta — 来源：arxiv · simonwillison — 原文：https://arxiv.org/abs/2612.50619v1</description>
 </item>
 <item>
 <title>Reduce block storage costs with Amazon EBS Adaptive Volumes and AWS Transform</title>
@@ -56,12 +104,36 @@
 <description>Hugging Face 模型 · text-generation · 下载 0 · 收藏 181 — 来源：huggingface — 原文：https://huggingface.co/riverai-org/River-1-Base</description>
 </item>
 <item>
+<title>ARM-FAT: Adaptive veRtex Mixup Federated Adversarial Training Against Adversarial Attacks</title>
+<link>https://HuanMoovo.github.io/gecko/#/event/evt_e3ed796d4381</link>
+<guid isPermaLink="false">evt_e3ed796d4381</guid>
+<pubDate>Thu, 31 Dec 2026 18:50:58 +0000</pubDate>
+<category>research</category>
+<description>The growing concerns regarding data privacy have propelled Federated Learning (FL) as a leading distributed machine learning paradigm, eliminating the need for centralized data pools. However, the distributed and heterogeneous nature of FL systems introduces critical security vulnerabilities, particularly rendering them highly susceptible to adversarial attacks. To address these threats, this study proposes a novel defense mechanism named Adaptive veRtex Mixup Federated Adversarial Training (ARM-FAT). Building upon the AVmixup algorithm, the proposed ARM-FAT method integrates a clean data repr — 来源：arxiv · verge_ai — 原文：https://arxiv.org/abs/2612.51060v1</description>
+</item>
+<item>
+<title>Continuum Robot Dynamics: Unifying Structures, Coriolis Factorizations, and Efficient Algorithms</title>
+<link>https://HuanMoovo.github.io/gecko/#/event/evt_8618b92c0e47</link>
+<guid isPermaLink="false">evt_8618b92c0e47</guid>
+<pubDate>Thu, 31 Dec 2026 18:19:14 +0000</pubDate>
+<category>research</category>
+<description>A prominent dynamic modeling paradigm for soft and continuum robots is based on parameterizing the Cosserat strain variables in terms of basis functions (known as the geometric variable-strain (GVS) approach). With the basis-function coefficients as generalized coordinates, this approach derives the dynamics by projecting the continuous Newton-Euler equations for a Cosserat rod into the generalized coordinate space. In this paper, we show that the same variable-strain dynamic model arises using only the Euler-Lagrange equation, and that the continuous Newton-Euler form is recovered by applying — 来源：hackernews · arxiv — 原文：https://arxiv.org/abs/2612.50983v1</description>
+</item>
+<item>
 <title>WorldRW: Consistent Long-Range World Generation by Learning to Read and Write an Online 3D Gaussian Scene</title>
 <link>https://HuanMoovo.github.io/gecko/#/event/evt_b2cbb5b0916d</link>
 <guid isPermaLink="false">evt_b2cbb5b0916d</guid>
 <pubDate>Thu, 31 Dec 2026 18:59:43 +0000</pubDate>
 <category>research</category>
 <description>Video world models can turn a single image into a long, camera-controlled exploration, but keeping the generated world consistent as it is extended remains difficult. This requires a memory of what has been generated, yet existing memories either hold no explicit scene or are accumulated from per-frame predictions of limited fidelity, and the errors that enter them early are rarely corrected. A 3D Gaussian scene, in contrast, provides an explicit, dense 3D prior and is differentiably renderable, so revising it can be learned directly from images. Building on this, we present WorldRW, a video w — 来源：arxiv — 原文：https://arxiv.org/abs/2612.51197v1</description>
+</item>
+<item>
+<title>FIRST: Faithful, Interactive, Realistic, Simulation-ready Twins</title>
+<link>https://HuanMoovo.github.io/gecko/#/event/evt_a9a7d79119b5</link>
+<guid isPermaLink="false">evt_a9a7d79119b5</guid>
+<pubDate>Thu, 31 Dec 2026 18:59:55 +0000</pubDate>
+<category>research</category>
+<description>Interactive digital twins must remain faithful to the captured world, even under physics and object rearrangement. Yet existing methods alter the observed geometry and appearance, leave objects incomplete, or produce physically unstable scenes. We present FIRST, a framework that reconstructs faithful, photorealistic, and simulation-ready indoor digital twins from a single RGB video. Our key idea is to preserve observed surfaces while completing unseen regions consistently with their surroundings. We reconstruct instance-level meshes and Gaussian splats, and build a Structure Graph encoding phy — 来源：arxiv — 原文：https://arxiv.org/abs/2612.51199v1</description>
 </item>
 <item>
 <title>Silent Influence: How Minimal Inter-Agent Context Shapes LLM Behavior</title>
@@ -88,12 +160,28 @@
 <description>Long video generation requires models to maintain visual fidelity, temporal coherence, and semantic consistency across many scenes. Diffusion Transformers provide strong generative backbones, but scaling them to long durations remains difficult because full attention over the entire video history is prohibitively expensive. Recent approaches based on neural memories offer a more scalable alternative, yet they can still struggle to retain and reuse relevant information from earlier video segments, leading to degraded coherence over long horizons. Motivated by this gap, We present Clio, a scalab — 来源：arxiv — 原文：https://arxiv.org/abs/2612.51179v1</description>
 </item>
 <item>
-<title>High-dimensional Bayesian Inversion with Black-box Simulators</title>
+<title>FRAC: Global-Local Evidence Fusion With Relation-Aware Signed Residual Correction for Low-Altitude Referring Remote Sensing Image Segmentation</title>
 <link>https://HuanMoovo.github.io/gecko/#/event/evt_e7d256d3e8b7</link>
 <guid isPermaLink="false">evt_e7d256d3e8b7</guid>
 <pubDate>Thu, 31 Dec 2026 18:53:58 +0000</pubDate>
 <category>research</category>
-<description>Efficient black-box simulation models are fundamental in hydrology and subsurface characterization due to their accuracy in mimicking complex subsurface processes. However, they do not provide practical ways to compute derivatives, making them incompatible with current state-of-the-art derivative-based Bayesian inference techniques such as advanced MCMC methods, like Hamiltonian Monte Carlo, or methods that parameterize the posterior (Variational Inference). We address this critical issue by introducing a modular approach that combines black-box variational inference (BBVI) with deep generativ — 来源：arxiv — 原文：https://arxiv.org/abs/2612.51164v1</description>
+<description>Referring remote sensing image segmentation in low-altitude drone imagery requires both scene-level disambiguation and fine boundary delineation under small targets, oblique viewpoints, and cluttered backgrounds. Whole-image inference preserves global context but blurs small-target contours; crop-based inference sharpens local structure yet risks contextual drift. However, even spatially adaptive global-local fusion remains a pointwise convex combination and cannot correct shared errors, where all predictions fall on the wrong side of the decision threshold. We propose Fusion with Relation-Awa — 来源：arxiv — 原文：https://arxiv.org/abs/2612.50793v1</description>
+</item>
+<item>
+<title>DreamOne: Video-Only Dreaming Enables Self-Improving Unified World-Action Models</title>
+<link>https://HuanMoovo.github.io/gecko/#/event/evt_bbcf95e083cb</link>
+<guid isPermaLink="false">evt_bbcf95e083cb</guid>
+<pubDate>Thu, 31 Dec 2026 18:58:47 +0000</pubDate>
+<category>research</category>
+<description>We aim to unlock the full potential of world-action models (WAMs) in transferring their rich video knowledge of physical interactions and language grounding to robotic actions, particularly for generalization to unseen tasks. Our approach builds on two insights: (1) adapting WAMs to imagine successful video futures can also improve their action predictions, and (2) the correctness of imagined videos is easier to assess than that of actions, as it can be directly evaluated through multimodal understanding without physical execution. Building on these insights, we present DreamOne, a test-time s — 来源：arxiv — 原文：https://arxiv.org/abs/2612.51192v1</description>
+</item>
+<item>
+<title>Low-count Whole-body PET Denoising with a Residual-scaled Diffusion Bridge (ReSPET)</title>
+<link>https://HuanMoovo.github.io/gecko/#/event/evt_cf8feb73424b</link>
+<guid isPermaLink="false">evt_cf8feb73424b</guid>
+<pubDate>Thu, 31 Dec 2026 18:55:33 +0000</pubDate>
+<category>research</category>
+<description>Objective: Low-count positron emission tomography (PET) reduces radiation dose or scan time but degrades image quality and quantification. Many diffusion-based denoisers start sampling from pure Gaussian noise and use the low-count image only as a conditioning input. ReSPET is a residual-scaled diffusion bridge for recovering full-count whole-body PET images: sampling starts from the low-count image itself, and the injected noise is scaled by the pixel-wise residual between the low-count and full-count images, a heuristic proxy for spatially varying degradation. Approach: ReSPET learns the con — 来源：arxiv — 原文：https://arxiv.org/abs/2612.51173v1</description>
 </item>
 <item>
 <title>Agreement Is Not Enough: Model-Refined Segmentation Benchmarks Can Favor the Refiner's Family</title>
@@ -102,14 +190,6 @@
 <pubDate>Thu, 31 Dec 2026 18:49:35 +0000</pubDate>
 <category>research</category>
 <description>Foundation models increasingly refine the labels of vision benchmarks. Because the refined labels agree better with careful human annotation, changes in model rankings are interpreted as corrections. We show that this inference can fail: a benchmark can move closer to careful annotation and still favor the family of the model that refined it. COCO has been repaired twice, by annotators (Sama-COCO) and with SAM (COCO-ReM), and both repairs bring its masks closer to the independently drawn masks of LVIS. Only the human repair also brings the model rankings closer. The repair with SAM eliminates  — 来源：arxiv — 原文：https://arxiv.org/abs/2612.50800v1</description>
-</item>
-<item>
-<title>Derived rigid bodies in global-coordinate multibody DAEs: hybrid relative-coordinate embedding and single-sweep analytical RNEA linearization</title>
-<link>https://HuanMoovo.github.io/gecko/#/event/evt_f43fc09746c3</link>
-<guid isPermaLink="false">evt_f43fc09746c3</guid>
-<pubDate>Thu, 31 Dec 2026 18:46:39 +0000</pubDate>
-<category>research</category>
-<description>Global-coordinate differential-algebraic equation (DAE) solvers couple rigid bodies, structural finite elements, contact, and nonholonomic constraints through local interfaces, yet articulated subassemblies introduce large sets of joint coordinates and multipliers. Eliminating tree joints reduces system dimension but couples each descendant to a moving support, where repeated marker queries and numerical differentiation can absorb the linear-solve savings. This paper develops a derived rigid body (DRB) formulation that embeds relative-coordinate subtrees as standard elements attached to any gl — 来源：arxiv — 原文：https://arxiv.org/abs/2612.51133v1</description>
 </item>
 <item>
 <title>I-Init: IMU-Only Initialization for Learning Inertial Odometry</title>
@@ -136,6 +216,14 @@
 <description>World models that plan from images usually need an action label for every step of every episode. LaFreeWM needs labels for only a few: it trains a compact encoder and latent dynamics model end to end on unlabeled video and learns real actions afterwards. An inverse model names the change between two frames with a discrete code, which takes the place of the action and teaches the encoder to keep track of the agent. With labels for 1% of the episodes, LaFreeWM solves 75% of planning tasks across four benchmarks. The LeWM baseline, trained on labeled episodes alone, reaches 64 to 66%, even with a — 来源：arxiv — 原文：https://arxiv.org/abs/2612.51122v1</description>
 </item>
 <item>
+<title>Derived rigid bodies in global-coordinate multibody DAEs: hybrid relative-coordinate embedding and single-sweep analytical RNEA linearization</title>
+<link>https://HuanMoovo.github.io/gecko/#/event/evt_f43fc09746c3</link>
+<guid isPermaLink="false">evt_f43fc09746c3</guid>
+<pubDate>Thu, 31 Dec 2026 18:46:39 +0000</pubDate>
+<category>research</category>
+<description>Global-coordinate differential-algebraic equation (DAE) solvers couple rigid bodies, structural finite elements, contact, and nonholonomic constraints through local interfaces, yet articulated subassemblies introduce large sets of joint coordinates and multipliers. Eliminating tree joints reduces system dimension but couples each descendant to a moving support, where repeated marker queries and numerical differentiation can absorb the linear-solve savings. This paper develops a derived rigid body (DRB) formulation that embeds relative-coordinate subtrees as standard elements attached to any gl — 来源：arxiv — 原文：https://arxiv.org/abs/2612.51133v1</description>
+</item>
+<item>
 <title>Understanding State Tracking in Multimodal LLMs: A Study of Final-State Sufficiency in Graph Reasoning</title>
 <link>https://HuanMoovo.github.io/gecko/#/event/evt_9908da9813ea</link>
 <guid isPermaLink="false">evt_9908da9813ea</guid>
@@ -152,12 +240,20 @@
 <description>Outcome-supervised reinforcement learning with verifiable rewards (RLVR) improves reasoning without critics, yet uniform credit fails under perturbed premises by conflating prompt-coupled steps with boilerplate and triggering negative-sample entropy explosion, while chain-of-thought (CoT) grading risks obfuscation. We make two intertwined contributions. First, we prove the Zero-Reward-Free-Bias Theorem: under outcome-independent rewards, sign symmetry is necessary and sufficient for conditional advantage neutrality and gives zero expected pre-optimizer on-policy gradient (off-policy PPO clippi — 来源：arxiv — 原文：https://arxiv.org/abs/2612.51113v1</description>
 </item>
 <item>
-<title>It Takes Two: Learning from Replayed Robot Failures via Proactive and Reactive Takeovers</title>
-<link>https://HuanMoovo.github.io/gecko/#/event/evt_bbcf95e083cb</link>
-<guid isPermaLink="false">evt_bbcf95e083cb</guid>
-<pubDate>Thu, 31 Dec 2026 18:41:57 +0000</pubDate>
+<title>Modeling Longitudinal Patient States with an EHR World Model</title>
+<link>https://HuanMoovo.github.io/gecko/#/event/evt_dca70c5d8990</link>
+<guid isPermaLink="false">evt_dca70c5d8990</guid>
+<pubDate>Thu, 31 Dec 2026 18:39:54 +0000</pubDate>
 <category>research</category>
-<description>A failed trial reveals where a vision-language-action (VLA) policy struggles but offers no example of a better action. We introduce RoboITT, a post-training method that replays a failed trial at two points. A proactive takeover teaches prevention before the first visible error. A reactive takeover teaches recovery at error onset. We reset and replay to the selected state. In simulation, the frozen policy or a program supplies new actions. On hardware, the policy or a human takes over. We mask replayed actions and local defects, train on the remaining segments alongside demonstrations and earli — 来源：arxiv — 原文：https://arxiv.org/abs/2612.51119v1</description>
+<description>Medical world models offer a framework for representing evolving patient states and anticipating future clinical outcomes. Longitudinal electronic health records (EHRs) provide a rich foundation for this goal, but their long, irregular event sequences and heterogeneous measurements complicate patient-state modeling. Here we introduce EHR-State, an EHR world model with more than 1B parameters that learns transferable patient-state representations from longitudinal clinical event sequences. EHR-State combines a semantics-aware event tokenizer with a causal Transformer to integrate longitudinal i — 来源：arxiv — 原文：https://arxiv.org/abs/2612.51114v1</description>
+</item>
+<item>
+<title>Post-linearization physical-state realization for constrained rigid-flexible multibody systems at moving operating points</title>
+<link>https://HuanMoovo.github.io/gecko/#/event/evt_5061024fe74c</link>
+<guid isPermaLink="false">evt_5061024fe74c</guid>
+<pubDate>Thu, 31 Dec 2026 18:38:42 +0000</pubDate>
+<category>research</category>
+<description>Multibody solvers linearize constrained rigid-flexible systems in independent states selected by numerical pivoting or tangent-space orthogonalization. At moving operating points of rolling vehicles or spinning rotorcraft, state transformations vary along the trajectory, so valid linearizations can report divergent frozen spectra or miss self-excited instabilities. This paper develops a post-linearization theory and procedure realizing exported linearizations in user-specified physical variables without modifying solver code. Compatibility conditions pair frozen-readout exports with cross-time — 来源：arxiv — 原文：https://arxiv.org/abs/2612.51110v1</description>
 </item>
 <item>
 <title>Scaffolding Compression, Not Latent Composition: Controlled GRPO Token Squeezing on a Variable-Loop Transformer</title>
@@ -208,6 +304,14 @@
 <description>PrefixSplat is a training-free level-of-detail algorithm for 3D Gaussian splatting. Its goal is to preserve more visible detail at the same rendering budget, using a single scene shared by many cameras, as in autonomous vehicles and drones. Sensor simulation for driving, aerial autonomy, and robotics renders city-scale scenes through wide-angle and telephoto cameras at the same time. Many level-of-detail methods retrain each scene, store separate levels, or apply one scene-wide cutoff. PrefixSplat orders the original splats once per spatial block. Every camera reads from the start of a block a — 来源：arxiv — 原文：https://arxiv.org/abs/2612.51054v1</description>
 </item>
 <item>
+<title>When Does Scheduling Help? Rules, Fixed Periods and a Learning Agent for Delta-CRDT Synchronization on Battery-Constrained Replicas</title>
+<link>https://HuanMoovo.github.io/gecko/#/event/evt_33e3882869e0</link>
+<guid isPermaLink="false">evt_33e3882869e0</guid>
+<pubDate>Fri, 01 Jan 2027 06:41:29 +0000</pubDate>
+<category>research</category>
+<description>Phones and other battery-powered devices that share data without a dependable network must decide when to send as well as what. Delta-state CRDTs reduce what replicas exchange but leave the timing open. We compare four ways to choose it: immediate synchronization, a fixed period that counts contacts, a rule-based controller (BW-$δ$Sync) that reads bandwidth, connectivity, battery, pending size and urgency, and an agent on each device that learns its own period. A simulator models five replicas sharing a grow-only set in five synthetic scenarios with 200 seeds each; devices switch off at empty  — 来源：arxiv · github — 原文：https://arxiv.org/abs/2612.51079v1</description>
+</item>
+<item>
 <title>Information-based feature unlearning: A quantum-inspired perspective on trustworthy AI</title>
 <link>https://HuanMoovo.github.io/gecko/#/event/evt_674dbfc108e9</link>
 <guid isPermaLink="false">evt_674dbfc108e9</guid>
@@ -224,28 +328,20 @@
 <description>Long-term memory systems have moved well beyond single-step retrieval, yet the retriever remains virtually the only reusable component, leaving strong mechanisms across systems unable to work together. We propose RED, a framework partitioning memory access by consumed inputs and output purpose into three independently designable, reusable units: Retrieve (R), Expand (E), and Decide (D). Changing the design unit requires evaluation to change in step: rather than relying mainly on question-answering (QA) accuracy, which entangles stages, we measure candidate-pool and final-delivery completeness  — 来源：arxiv — 原文：https://arxiv.org/abs/2612.51072v1</description>
 </item>
 <item>
-<title>PersonalOSWorld: Benchmarking Persistent Personal Agents in Real Computer Environments</title>
-<link>https://HuanMoovo.github.io/gecko/#/event/evt_26ca2c9e873c</link>
-<guid isPermaLink="false">evt_26ca2c9e873c</guid>
-<pubDate>Thu, 31 Dec 2026 18:23:48 +0000</pubDate>
-<category>research</category>
-<description>AI agents are increasingly expected to act as persistent personal stewards rather than single-episode task solvers, yet existing benchmarks either test history-free single-session GUIs or abstract personal life into text and mock APIs. We introduce PersonalOSWorld, an executable benchmark for evaluating persistent personal agents in real computer environments. Built over 46 persistent personal worlds (each seeded with roughly a year of evolving cross-application history across 12+ coupled desktop and web applications), PersonalOSWorld comprises 102 multi-session tasks spanning 4-8 sessions wit — 来源：arxiv — 原文：https://arxiv.org/abs/2612.51073v1</description>
-</item>
-<item>
-<title>When Does Scheduling Help? Rules, Fixed Periods and a Learning Agent for Delta-CRDT Synchronization on Battery-Constrained Replicas</title>
-<link>https://HuanMoovo.github.io/gecko/#/event/evt_33e3882869e0</link>
-<guid isPermaLink="false">evt_33e3882869e0</guid>
-<pubDate>Fri, 01 Jan 2027 06:41:29 +0000</pubDate>
-<category>research</category>
-<description>Phones and other battery-powered devices that share data without a dependable network must decide when to send as well as what. Delta-state CRDTs reduce what replicas exchange but leave the timing open. We compare four ways to choose it: immediate synchronization, a fixed period that counts contacts, a rule-based controller (BW-$δ$Sync) that reads bandwidth, connectivity, battery, pending size and urgency, and an agent on each device that learns its own period. A simulator models five replicas sharing a grow-only set in five synthetic scenarios with 200 seeds each; devices switch off at empty  — 来源：arxiv · github — 原文：https://arxiv.org/abs/2612.51079v1</description>
-</item>
-<item>
 <title>TANDEM: An MLLM-Guided Policy for Tactile-Informed Manipulation Beyond Demonstrations</title>
 <link>https://HuanMoovo.github.io/gecko/#/event/evt_8d8783a11b24</link>
 <guid isPermaLink="false">evt_8d8783a11b24</guid>
 <pubDate>Thu, 31 Dec 2026 18:22:28 +0000</pubDate>
 <category>foundation_models</category>
 <description>General-purpose multimodal large language models (MLLMs) offer spatial reasoning for manipulation beyond task demonstrations, unlocking new opportunities to generalize the fine-grained control capabilities of learned tactile policies. However, combining these capabilities requires resolving two challenges: direct MLLM corrections can introduce configurations unfamiliar to the execution policy, and high-level spatial guidance leaves contact-dependent actions unspecified. We introduce TANDEM, an MLLM-guided policy that aligns high-level guidance with learned manipulation skills and refines its e — 来源：arxiv — 原文：https://arxiv.org/abs/2612.51071v1</description>
+</item>
+<item>
+<title>PersonalOSWorld: Benchmarking Persistent Personal Agents in Real Computer Environments</title>
+<link>https://HuanMoovo.github.io/gecko/#/event/evt_26ca2c9e873c</link>
+<guid isPermaLink="false">evt_26ca2c9e873c</guid>
+<pubDate>Thu, 31 Dec 2026 18:23:48 +0000</pubDate>
+<category>research</category>
+<description>AI agents are increasingly expected to act as persistent personal stewards rather than single-episode task solvers, yet existing benchmarks either test history-free single-session GUIs or abstract personal life into text and mock APIs. We introduce PersonalOSWorld, an executable benchmark for evaluating persistent personal agents in real computer environments. Built over 46 persistent personal worlds (each seeded with roughly a year of evolving cross-application history across 12+ coupled desktop and web applications), PersonalOSWorld comprises 102 multi-session tasks spanning 4-8 sessions wit — 来源：arxiv — 原文：https://arxiv.org/abs/2612.51073v1</description>
 </item>
 <item>
 <title>Evolving Physics Simulators via Next-Frame Prediction with Agent Swarms</title>
@@ -264,6 +360,14 @@
 <description>This paper presents CarryMPC, a nonlinear model predictive control (NMPC) framework based on control barrier functions (CBFs) for cooperative loco-manipulation by two humanoid robots carrying a shared payload with both hands. The robots and payload are modeled as a networked kinematic system with rigid grasp constraints, which the proposed discrete-time model preserves exactly. Using only a payload reference, a centralized NMPC coordinates the pelvis and hand motions of both robots, while CBFs promote obstacle avoidance for the payload, hands, and bases, as well as feasible arm postures. Local — 来源：arxiv — 原文：https://arxiv.org/abs/2612.51062v1</description>
 </item>
 <item>
+<title>Fighting Goodhart's Law: Measuring Generalization Surprise in AI</title>
+<link>https://HuanMoovo.github.io/gecko/#/event/evt_a00491a239ea</link>
+<guid isPermaLink="false">evt_a00491a239ea</guid>
+<pubDate>Thu, 31 Dec 2026 18:16:51 +0000</pubDate>
+<category>research</category>
+<description>AI evaluation shapes users', researchers', and policymakers' expectations of AI systems, yet the evaluation literature often overlooks evaluating AI systems' difficult-to-predict generalization. To address this, we introduce generalization surprise, a metric approximating how surprised people would be by an AI system's performance on a new problem, given reported evaluation results. Using a model of human expectations, we evaluate five families of AI systems on a new suite of 81 diverse benchmarks, GeneralBench, and demonstrate our metric's useful properties. First, generalization surprise can — 来源：arxiv — 原文：https://arxiv.org/abs/2612.51058v1</description>
+</item>
+<item>
 <title>SuperMem: Omni-Native Super-Hypergraph Memory for LLM Agents</title>
 <link>https://HuanMoovo.github.io/gecko/#/event/evt_41e9af3e7175</link>
 <guid isPermaLink="false">evt_41e9af3e7175</guid>
@@ -280,132 +384,28 @@
 <description>World action models generate robot actions together with future video, conditioning both on a language instruction. We ask where released models use the instruction. For the Cosmos 3 policy post-trained on DROID (Nano), we combine attention measurements on 26,747 inference calls with controlled interventions on the 120 tasks of RoboLab. Removing the instruction, or replacing it with a task-neutral sentence, drops success below 2%. Padding the default instruction to the length of a more specific one leaves success unchanged while the specific instruction raises it. In Nano, attention mass avera — 来源：arxiv — 原文：https://arxiv.org/abs/2612.51037v1</description>
 </item>
 <item>
+<title>Circular Topological Transforms: Geometric Chirality with Completeness</title>
+<link>https://HuanMoovo.github.io/gecko/#/event/evt_e1d4e6d13457</link>
+<guid isPermaLink="false">evt_e1d4e6d13457</guid>
+<pubDate>Thu, 31 Dec 2026 18:12:25 +0000</pubDate>
+<category>research</category>
+<description>Geometric graphs such as point clouds, 3D shapes, and molecular conformations require representations that are both (1) \emph{$\operatorname{SE}(n)$-complete}, that representations agree if and only if they differ only by translations and rotations, and (2) \emph{chirality-aware}, that distinct geometries and their mirror images remain distinguishable. Existing approaches do not provide both properties at scale. Many $\operatorname{SE}(n)$-invariant geometric networks are limited by geometric Weisfeiler--Leman expressivity and capture chirality only locally, while popular topological direction — 来源：arxiv — 原文：https://arxiv.org/abs/2612.51048v1</description>
+</item>
+<item>
+<title>Performant and transportable risk models for coronary heart disease from EHR data</title>
+<link>https://HuanMoovo.github.io/gecko/#/event/evt_d839a2951d49</link>
+<guid isPermaLink="false">evt_d839a2951d49</guid>
+<pubDate>Thu, 31 Dec 2026 18:08:00 +0000</pubDate>
+<category>research</category>
+<description>Clinical guidelines recommend risk scores to guide preventive care for coronary heart disease (CHD). The current approach for building risk scores, which produced widely used ones such as Framingham, PCE, and the recent PREVENT, relies on experts to impose constraints on the set of inputs to the score and the survival curve that is estimated. These constraints exclude informative features and may limit performance when the underlying assumptions do not hold. We introduce COronary heart Disease risk Evaluation with Transformers (CODET), a score built by relaxing the expert-imposed constraints.  — 来源：arxiv — 原文：https://arxiv.org/abs/2612.51038v1</description>
+</item>
+<item>
 <title>CFG-DAgger: Learning from Corrections, Steering Away from Mistakes</title>
 <link>https://HuanMoovo.github.io/gecko/#/event/evt_065fa9f5a9bb</link>
 <guid isPermaLink="false">evt_065fa9f5a9bb</guid>
 <pubDate>Thu, 31 Dec 2026 18:02:38 +0000</pubDate>
 <category>research</category>
 <description>Vision-language-action (VLA) flow policies fine-tuned by imitation drift into uncovered states. Interactive methods like HG-DAgger imitate expert corrections while discarding failed autonomous rollouts, whereas critic-based methods like RECAP retain failures at the cost of critic overhead and noisy advantage labels under high failure rates. We show that teleoperation-free failed rollouts yield nearly free gains when expert corrections are scarce. Our \collection{} protocol marks a pre-failure branch point on every failure to extract a local negative deviation, reserving teleoperated correction — 来源：arxiv — 原文：https://arxiv.org/abs/2612.51021v1</description>
-</item>
-<item>
-<title>Houston, We Have a Maybe: Reliable And Resource-Aware Uncertainty In Orbit</title>
-<link>https://HuanMoovo.github.io/gecko/#/event/evt_3e1b03628bb4</link>
-<guid isPermaLink="false">evt_3e1b03628bb4</guid>
-<pubDate>Thu, 31 Dec 2026 17:54:48 +0000</pubDate>
-<category>research</category>
-<description>Satellites increasingly run deep networks onboard, yet these models cannot tell when their own predictions are wrong. Uncertainty quantification (UQ) can flag such errors, but most methods multiply inference cost, while onboard compute, energy, and processing time are constrained by the mission. We introduce a deployment-oriented framework that evaluates UQ methods jointly on uncertainty quality and measured onboard cost, and retains those that preserve task performance within a mission budget. We apply it to cloud segmentation of thermal infrared imagery from a commercial satellite constellat — 来源：arxiv — 原文：https://arxiv.org/abs/2612.51007v1</description>
-</item>
-<item>
-<title>When Does Prediction Help Planning? A Survey of World Models for Language Agents</title>
-<link>https://HuanMoovo.github.io/gecko/#/event/evt_c612cfd3471e</link>
-<guid isPermaLink="false">evt_c612cfd3471e</guid>
-<pubDate>Thu, 31 Dec 2026 17:53:49 +0000</pubDate>
-<category>agents</category>
-<description>Language agents use world models to anticipate the consequences of actions, plan, and learn policies. It remains unclear how reliably predictive fidelity guides model selection. We classify 126 studies by world model construction, utilization, and application domain. We examine prediction metrics and conduct an exploratory synthesis of 1,431 pairwise comparisons from 41 studies. After excluding pairs in which exactly one variant is the study's proposed method, we find that predictive fidelity and downstream performance favor the same variant in 75% of untied comparisons on average across 26 st — 来源：arxiv — 原文：https://arxiv.org/abs/2612.51004v1</description>
-</item>
-<item>
-<title>DeepSeg Human-Curated PDAC (DHCP): A Human-Curated Benchmark Dataset for Image Segmentation Tasks</title>
-<link>https://HuanMoovo.github.io/gecko/#/event/evt_a791deb4d8a3</link>
-<guid isPermaLink="false">evt_a791deb4d8a3</guid>
-<pubDate>Thu, 31 Dec 2026 17:54:14 +0000</pubDate>
-<category>research</category>
-<description>Digital pathology has the potential to transform clinical practice by enabling quantitative, reproducible characterization of tissue architecture from hematoxylin and eosin (H&amp;E) stained whole-slide images (WSIs). However, progress in semantic segmentation -- a key step for many downstream analyses -- has been limited by the scarcity of large, densely annotated, and expertly curated datasets. This limitation is particularly acute in pancreatic ductal adenocarcinoma (PDAC), a highly lethal cancer type where accurate characterization of tumor architecture is critical for understanding disease pr — 来源：arxiv — 原文：https://arxiv.org/abs/2612.51005v1</description>
-</item>
-<item>
-<title>OmniPlex-RL: Context Compaction for Native Omni-Modal Agentic Reinforcement Learning</title>
-<link>https://HuanMoovo.github.io/gecko/#/event/evt_fe240e7ccd5b</link>
-<guid isPermaLink="false">evt_fe240e7ccd5b</guid>
-<pubDate>Thu, 31 Dec 2026 17:49:27 +0000</pubDate>
-<category>research</category>
-<description>Omni-modal agents answer questions from text corpora, knowledge bases, long documents and audio-video streams, reading their evidence natively as pixels, pages, frames and sound. Existing methods improve what such agents look at with active perception and reinforcement learning (RL) and what they keep with context compaction, but still face challenges in window saturation before the call budget, evidence lost to compaction, and credit assignment across folds. To address these challenges, we propose OmniPlex-RL, a native omni-modal agent trained by single-rollout RL. It introduces segments that — 来源：arxiv — 原文：https://arxiv.org/abs/2612.50992v1</description>
-</item>
-<item>
-<title>Neural Space Programming: Compiling Natural Language into Biological Neural System</title>
-<link>https://HuanMoovo.github.io/gecko/#/event/evt_f636d3282d9e</link>
-<guid isPermaLink="false">evt_f636d3282d9e</guid>
-<pubDate>Thu, 31 Dec 2026 17:44:51 +0000</pubDate>
-<category>foundation_models</category>
-<description>We introduce Neural Space Programming (NSP), in which frontier large language models (LLMs) translate written behavioral descriptions into standalone simulated biological neural systems. The LLM writes compact wiring code for neurons and synapses, compiled once into a static network that acts independently in simulation. Without gradient training, frontier GPT and Gemini models synthesize complete neural systems across odor learning, 2D navigation, and six-legged walking, averaging 87.2% and 75.7% task accuracy. Under the same biological constraints, gradient and reinforcement learning average — 来源：arxiv — 原文：https://arxiv.org/abs/2612.50985v1</description>
-</item>
-<item>
-<title>From Pixels to Features: Rethinking Visual Compression for Multimodal Embeddings</title>
-<link>https://HuanMoovo.github.io/gecko/#/event/evt_a670f3f67311</link>
-<guid isPermaLink="false">evt_a670f3f67311</guid>
-<pubDate>Thu, 31 Dec 2026 17:46:29 +0000</pubDate>
-<category>research</category>
-<description>Multimodal embedding models encode images, text, and documents into a shared space, but long visual sequences impose substantial encoding costs. Pruning methods that require attention maps, class tokens, or a paired retrieval query restrict compression to particular architectures or input configurations. We analyze visual redundancy across pixel and feature spaces and show that local token structure and cross-layer information transfer shape embedding stability. These findings motivate DuaCE, a training-free method that combines adaptive image resolution with local feature summaries and comple — 来源：arxiv — 原文：https://arxiv.org/abs/2612.50987v1</description>
-</item>
-<item>
-<title>Before Declaring a Winner in LLM Evaluation: The Power Limits of Two Aggregate Scores</title>
-<link>https://HuanMoovo.github.io/gecko/#/event/evt_a6cf5145f5eb</link>
-<guid isPermaLink="false">evt_a6cf5145f5eb</guid>
-<pubDate>Thu, 31 Dec 2026 17:42:53 +0000</pubDate>
-<category>research</category>
-<description>When two language models are evaluated on the same benchmark subset, their scores generally do not reveal how often exactly one model succeeds. We quantify how omitting this disagreement count limits the probability of identifying the full-benchmark winner. For a prespecified pair evaluated on a uniform sample drawn without replacement, we derive a finite-sample upper bound on the power of any test that uses only the two success totals and controls the probability of a false declaration at 2.5% in each direction. Under local alternatives, a strict power gap between paired and two-score tests c — 来源：arxiv — 原文：https://arxiv.org/abs/2612.50984v1</description>
-</item>
-<item>
-<title>Learning While Preserving Old Predictions</title>
-<link>https://HuanMoovo.github.io/gecko/#/event/evt_4b8620243c69</link>
-<guid isPermaLink="false">evt_4b8620243c69</guid>
-<pubDate>Thu, 31 Dec 2026 17:40:33 +0000</pubDate>
-<category>research</category>
-<description>Which weights should a model change while preserving its scores on selected old examples? We compare two update spaces at equal weight displacement. On handwritten digits, replacing one of eight protected images reverses the optimal new training loss ranking in 2,337 of 8,960 comparisons at distance 0.2. Across reversals, the smaller of the two winning margins has median 0.00257 nat. The median relative margin is 9.4%. For linear update spaces, affine scores and convex loss we bound the gain difference throughout an interval. A three-line test identifies 1,676 persistent reversals over [0.2, 1 — 来源：arxiv — 原文：https://arxiv.org/abs/2612.50977v1</description>
-</item>
-<item>
-<title>Robust-RSI: Fault Repair in Autonomous Model Training for Recursive Self-Improvement</title>
-<link>https://HuanMoovo.github.io/gecko/#/event/evt_643c6bd5a44d</link>
-<guid isPermaLink="false">evt_643c6bd5a44d</guid>
-<pubDate>Thu, 31 Dec 2026 17:40:15 +0000</pubDate>
-<category>research</category>
-<description>Autonomous model training offers a promising path toward recursive self-improvement (RSI). As agents train stronger models, the training pipelines behind them become the foundation for subsequent rounds, carrying forward any unnoticed faults. Does optimizing for model performance also lead agents to correct faults in the training pipelines they inherit? We introduce \textbf{Robust-RSI}, a benchmark comprising 116 executable training environments across four post-training paradigms. Agents take over existing training pipelines without knowing whether or where they contain faults. Alongside mode — 来源：arxiv — 原文：https://arxiv.org/abs/2612.50976v1</description>
-</item>
-<item>
-<title>Learning What to Improve: Group-Level Gap Detection for Self-Evolving Agents</title>
-<link>https://HuanMoovo.github.io/gecko/#/event/evt_295343a75bb8</link>
-<guid isPermaLink="false">evt_295343a75bb8</guid>
-<pubDate>Thu, 31 Dec 2026 17:38:41 +0000</pubDate>
-<category>research</category>
-<description>Self-evolving agents update themselves from experience, but doing so presupposes a signal (e.g., a reward, test, or evaluator) that already states what the agent should improve. This signal is harder to obtain when an agent serves a group rather than a single user: evidence for a shortfall is often distributed across several people and conversations, so no single turn or complaint reveals it in full. We study the resulting problem of discovering this target from a group's activity itself, which we call group-level gap detection. We address it by learning a gap definition, a readable, revisable — 来源：arxiv — 原文：https://arxiv.org/abs/2612.50973v1</description>
-</item>
-<item>
-<title>Physical RSI Gym: An Evaluation Framework for Physical Recursive-Self-Improvement</title>
-<link>https://HuanMoovo.github.io/gecko/#/event/evt_3e67837722db</link>
-<guid isPermaLink="false">evt_3e67837722db</guid>
-<pubDate>Thu, 31 Dec 2026 17:39:32 +0000</pubDate>
-<category>research</category>
-<description>Recent advances in physical recursive self-improvement (RSI) have demonstrated the potential of robot-use agent (RUA) to improve autonomously through physical interaction. However, systematic evaluation remains challenging because existing methods typically rely on their own frameworks. Moreover, prior evaluations primarily focus on task performance, overlooking how agents improve and whether prior experience facilitates further improvement. In this paper, we introduce Physical RSI Gym, a unified framework that decouples physical RSI methods from their supporting infrastructure. This decouplin — 来源：arxiv — 原文：https://arxiv.org/abs/2612.50975v1</description>
-</item>
-<item>
-<title>Allowable Heating Ratio: A Measurable Criterion for the Reentry Corridor of Reusable Spacecraft</title>
-<link>https://HuanMoovo.github.io/gecko/#/event/evt_c19eb838316b</link>
-<guid isPermaLink="false">evt_c19eb838316b</guid>
-<pubDate>Thu, 31 Dec 2026 17:41:18 +0000</pubDate>
-<category>research</category>
-<description>A spacecraft returning from orbit must stay within a reentry corridor, and limits on heating and load set its lower boundary. The corridor is usually drawn for new tiles. A tile that has flown has spent part of its life, and its surface may have changed so that the same flow heats it more. This paper defines the allowable heating ratio, the largest factor by which the heat flux on a used tile may exceed that on a new tile before the corridor closes. One formula combines the instantaneous limit with the accumulated history of the tile, and the ratio reached in flight can be measured from the su — 来源：arxiv — 原文：https://arxiv.org/abs/2612.50978v1</description>
-</item>
-<item>
-<title>Forgedit-XL: Selective Cross-Attention Forgetting from Noised Latents for Text-Guided Image Editing</title>
-<link>https://HuanMoovo.github.io/gecko/#/event/evt_a10072ff9598</link>
-<guid isPermaLink="false">evt_a10072ff9598</guid>
-<pubDate>Thu, 31 Dec 2026 17:36:48 +0000</pubDate>
-<category>research</category>
-<description>Text-guided image editing requires modifying an input image according to complex textual instructions while faithfully preserving unedited regions and subject identity. In this paper, we present \textbf{Forgedit-XL}, a unified diffusion editing framework built on Stable Diffusion XL (SDXL) that resolves the tension between reconstruction fidelity and editability. Rather than fine-tuning the full denoising backbone or sampling from uninformative Gaussian noise, Forgedit-XL learns lightweight reference cross-attention projections across all cross-attention layers of a frozen SDXL UNet, then appl — 来源：arxiv — 原文：https://arxiv.org/abs/2612.50970v1</description>
-</item>
-<item>
-<title>Decision Boundaries and Selective Risk in Reasoning Verification</title>
-<link>https://HuanMoovo.github.io/gecko/#/event/evt_c1008df2f079</link>
-<guid isPermaLink="false">evt_c1008df2f079</guid>
-<pubDate>Thu, 31 Dec 2026 17:38:21 +0000</pubDate>
-<category>research</category>
-<description>A reasoning verifier may confidently reject a correct proof even when it ranks every correct proof above every flawed one. We study policies that defer verdicts nearest a score threshold and trust both tails. Moving the threshold changes which verdicts are wrong and when errors enter the risk-coverage curve. At a smooth Bayes crossing, the direct penalty in area under this curve (AURC) is cubic in the displacement. Under stronger regularity, reordering has a linear effect whenever the two tails differ in weighted Bayes error. Reordering accounts for 79.5%--98.3% of the observed AURC reduction  — 来源：arxiv — 原文：https://arxiv.org/abs/2612.50972v1</description>
-</item>
-<item>
-<title>Tangra: Adaptive Bidirectional Activation Compression for Attention-FFN Disaggregated MoE Serving</title>
-<link>https://HuanMoovo.github.io/gecko/#/event/evt_52c947640e4f</link>
-<guid isPermaLink="false">evt_52c947640e4f</guid>
-<pubDate>Thu, 31 Dec 2026 17:30:56 +0000</pubDate>
-<category>infrastructure</category>
-<description>Attention-FFN disaggregation (AFD) serves mixture-of-experts (MoE) models by partitioning attention and feed-forward network (FFN) execution onto separate GPU pools. In every MoE layer, activations traverse the network to the FFN pool, and expert outputs return. Most prior activation-compression schemes either compress only the forward path or enforce a single static precision. Both approaches forfeit latency savings for two reasons: first, the forward and return directions exhibit asymmetric tolerance to quantization error; second, boundary payload sizes fluctuate by up to 32$\times$ between  — 来源：arxiv — 原文：https://arxiv.org/abs/2612.50965v1</description>
 </item>
 </channel>
 </rss>

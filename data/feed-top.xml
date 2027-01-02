@@ -5,15 +5,23 @@
 <link>https://HuanMoovo.github.io/gecko/</link>
 <description>按事件热度筛选：独立来源越多越靠前（半衰期 18h）</description>
 <language>zh-cn</language>
-<lastBuildDate>Fri, 01 Jan 2027 21:54:56 +0000</lastBuildDate>
+<lastBuildDate>Sat, 02 Jan 2027 04:17:41 +0000</lastBuildDate>
 <atom:link href="https://HuanMoovo.github.io/gecko/data/feed-top.xml" rel="self" type="application/rss+xml"/>
 <item>
-<title>Whose Line Is It Anyway? LLM-Mediated Interaction Design in Dramamancer</title>
+<title>opensandbox-group/OpenSandbox — Secure, Fast, and Extensible Sandbox runtime for AI agents.</title>
 <link>https://HuanMoovo.github.io/gecko/#/event/evt_29fab4f810db</link>
 <guid isPermaLink="false">evt_29fab4f810db</guid>
-<pubDate>Fri, 01 Jan 2027 13:40:26 +0000</pubDate>
-<category>research</category>
-<description>Incorporating LLM-driven agents into software can increase its flexibility---but the innumerable interaction trajectories made possible in open-ended human-agent interactions are difficult for interaction designers to anticipate and constrain. We investigate LLM-mediated open-endedness, and how designers create strategies to manage it, through a study of Dramamancer: a platform for playing and authoring LLM-driven interactive narratives. We analyze traces and themes from an 8-month public deployment and a 2-month first-person engagement as a community of practice with 7 authors, including 3 au — 来源：hackernews · github · latent_space · arxiv — 原文：https://arxiv.org/abs/2612.50896v1</description>
+<pubDate>Sat, 02 Jan 2027 02:56:08 +0000</pubDate>
+<category>open_source</category>
+<description>Secure, Fast, and Extensible Sandbox runtime for AI agents. · topics: aaif, ai, ai-agent, ai-infra, kubernetes, sandbox · ⭐ 18,745 · Go — 来源：hackernews · github · latent_space · arxiv — 原文：https://github.com/opensandbox-group/OpenSandbox</description>
+</item>
+<item>
+<title>Gemini 4 Neon is in a sustained nerf</title>
+<link>https://HuanMoovo.github.io/gecko/#/event/evt_2011e13531eb</link>
+<guid isPermaLink="false">evt_2011e13531eb</guid>
+<pubDate>Sat, 02 Jan 2027 01:39:18 +0000</pubDate>
+<category>foundation_models</category>
+<description>来源：qbitai · google_ai_blog · hackernews · arxiv · verge_ai · techcrunch_ai — 原文：https://www.nerfcheck.com</description>
 </item>
 <item>
 <title>ecogpt/preemptive-prompter</title>
@@ -32,20 +40,12 @@
 <description>As of today, AI and social media users in many states are living under new rules meant to limit online mental health hazards, rising energy costs, undisclosed AI deepfakes, and more. The laws include bans on algorithmic social media feeds for kids, demands for transparency for frontier AI model companies, and restrictions on how AI […] — 来源：aws_ml · arxiv · hackernews · verge_ai — 原文：https://www.theverge.com/policy/1062472/state-tech-ai-laws-2027</description>
 </item>
 <item>
-<title>Samsung Account AIOps: Practical use cases and expanding autonomy with Amazon Bedrock AgentCore</title>
-<link>https://HuanMoovo.github.io/gecko/#/event/evt_b24021b6f9c8</link>
-<guid isPermaLink="false">evt_b24021b6f9c8</guid>
-<pubDate>Thu, 31 Dec 2026 15:38:20 +0000</pubDate>
-<category>agents</category>
-<description>Samsung Account's SRE team runs a multiagent AIOps system on Amazon Bedrock AgentCore to help operate a service used by about 2.1 billion people. In this second post, see how the system is used day to day, how the team's work has shifted toward agentic engineering, and how they're preparing for greater operational autonomy. — 来源：aws_ml · arxiv · github — 原文：https://aws.amazon.com/blogs/machine-learning/samsung-account-aiops-practical-use-cases-and-expanding-autonomy-with-amazon-bedrock-agentcore/</description>
-</item>
-<item>
-<title>Sycophancy as Reweighting: An Interpretable Model of How LLMs Yield to Users</title>
-<link>https://HuanMoovo.github.io/gecko/#/event/evt_49dd1c7836ac</link>
-<guid isPermaLink="false">evt_49dd1c7836ac</guid>
-<pubDate>Thu, 31 Dec 2026 23:47:39 +0000</pubDate>
+<title>How Hungry Is AI? Benchmarking Energy, Water, Carbon Footprint of LLM Inference</title>
+<link>https://HuanMoovo.github.io/gecko/#/event/evt_d7759425874d</link>
+<guid isPermaLink="false">evt_d7759425874d</guid>
+<pubDate>Fri, 01 Jan 2027 21:59:08 +0000</pubDate>
 <category>foundation_models</category>
-<description>LLM sycophancy refers to the tendency of large language models (LLMs) to change their answers to agree with users. Due to the stochastic nature of LLM outputs, sycophancy itself is probabilistic. In particular, our preliminary analysis reveals that LLM sycophancy is anchored to the LLM's own initial answer distribution. Based on this finding, we introduce a two-stage probabilistic model that decomposes the influence of user suggestions through a reweighting factor on the LLM's initial answer distribution. The model separates the tendency to reconsider an initial answer, the preference for reta — 来源：arxiv · simonwillison — 原文：https://arxiv.org/abs/2612.50619v1</description>
+<description>来源：aws_ml · hackernews — 原文：https://cacm.acm.org/research/how-hungry-is-ai-benchmarking-energy-water-and-carbon-footprint-of-llm-inference/</description>
 </item>
 </channel>
 </rss>
